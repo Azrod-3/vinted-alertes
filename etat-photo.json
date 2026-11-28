@@ -1,8 +1,5 @@
 {
  "vues": [
-  "10986292343",
-  "10986293218",
-  "10986289717",
   "10986284940",
   "10986286345",
   "10986300710",
@@ -3999,7 +3996,10 @@
   "11006068125",
   "11006107897",
   "11006097521",
-  "11005833629"
+  "11005833629",
+  "11006118786",
+  "11006108271",
+  "11006100675"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4989,36 +4989,6 @@
    "mediane": null,
    "echantillon": 68,
    "coteTropBasse": 25
-  },
-  "modele:canon 145 ixus|2@3075": {
-   "date": 1795716885451,
-   "mediane": 133,
-   "echantillon": 72,
-   "dispersion": 0.19,
-   "fourchette": [
-    89,
-    180
-   ],
-   "exemples": [
-    {
-     "id": 8367324239,
-     "prix": 133
-    },
-    {
-     "id": 9388577826,
-     "prix": 132
-    },
-    {
-     "id": 9518348699,
-     "prix": 132
-    },
-    {
-     "id": 8103527862,
-     "prix": 134.09
-    }
-   ],
-   "niveau": "modèle",
-   "lissee": true
   },
   "modele:kodak m35|2@3076": {
    "date": 1795871806786,
@@ -6100,13 +6070,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:minolta 303 analoge|1@3076": {
-   "date": 1795716886198,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:zenit 12xp helios 44m 6|1@3076": {
    "date": 1795716886975,
@@ -29539,6 +29502,35 @@
    "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:minolta spiegelreflexcamera|2@3076": {
+   "date": 1795889685936,
+   "mediane": 42,
+   "echantillon": 15,
+   "dispersion": 1.67,
+   "fourchette": [
+    18,
+    135
+   ],
+   "exemples": [
+    {
+     "id": 9269251452,
+     "prix": 42
+    },
+    {
+     "id": 10292853850,
+     "prix": 40
+    },
+    {
+     "id": 10769794330,
+     "prix": 32
+    },
+    {
+     "id": 10734779423,
+     "prix": 30
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -32751,8 +32743,8 @@
    "vu": 1795682556140
   },
   "37400012": {
-   "n": 29,
-   "vu": 1795889300855
+   "n": 30,
+   "vu": 1795889685100
   },
   "37400177": {
    "n": 7,
@@ -33659,8 +33651,8 @@
    "vu": 1793974180225
   },
   "45905133": {
-   "n": 154,
-   "vu": 1795889556088
+   "n": 155,
+   "vu": 1795889685100
   },
   "45907271": {
    "n": 2,
@@ -53101,9 +53093,9 @@
  },
  "bilan": {
   "depuis": 1795886151882,
-  "passages": 54,
-  "nouvelles": 211,
-  "marque": 36,
+  "passages": 55,
+  "nouvelles": 214,
+  "marque": 37,
   "etat": 7,
   "prix": 12,
   "accessoire": 7,
@@ -53111,9 +53103,9 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 4,
-  "vendeurSpecialise": 27,
+  "vendeurSpecialise": 28,
   "sansCote": 75,
-  "chere": 35,
+  "chere": 36,
   "description": 3,
   "scoreFaible": 0,
   "blocages": 0,

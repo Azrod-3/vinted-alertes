@@ -1,23 +1,5 @@
 {
  "vues": [
-  "10989954752",
-  "10989952757",
-  "10989949515",
-  "10989945424",
-  "10989944301",
-  "10989961371",
-  "10989953281",
-  "10989943747",
-  "10989981433",
-  "10989974326",
-  "10989971170",
-  "10989976674",
-  "10989973565",
-  "10989987807",
-  "10989971058",
-  "10990017336",
-  "10990012701",
-  "10990006967",
   "10990005690",
   "10990009076",
   "10990009115",
@@ -3999,7 +3981,25 @@
   "11009599009",
   "11009599951",
   "11006761169",
-  "11009615013"
+  "11009615013",
+  "11009640189",
+  "11009632542",
+  "11009629100",
+  "11009647962",
+  "11009645379",
+  "11009645033",
+  "11009664772",
+  "11009667410",
+  "11009679390",
+  "11009682725",
+  "11009695621",
+  "11009700490",
+  "11009714862",
+  "11009709055",
+  "11009699011",
+  "11009729716",
+  "11009727521",
+  "11009719947"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6117,100 +6117,6 @@
    "niveau": "modèle",
    "lissee": true
   },
-  "modele:fujifilm a500 y2k|1@3075": {
-   "date": 1795734227575,
-   "mediane": 37,
-   "echantillon": 4,
-   "dispersion": 0.11,
-   "fourchette": [
-    20,
-    50
-   ],
-   "exemples": [
-    {
-     "id": 9771453864,
-     "prix": 39
-    },
-    {
-     "id": 10551133627,
-     "prix": 35
-    },
-    {
-     "id": 9711539099,
-     "prix": 50
-    },
-    {
-     "id": 10984566249,
-     "prix": 20
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:yashica fx 3 f 1 9|1@3076": {
-   "date": 1795734228471,
-   "mediane": 130,
-   "echantillon": 16,
-   "dispersion": 0.23,
-   "fourchette": [
-    45,
-    200
-   ],
-   "exemples": [
-    {
-     "id": 10977700542,
-     "prix": 130
-    },
-    {
-     "id": 9993779913,
-     "prix": 130
-    },
-    {
-     "id": 10525182402,
-     "prix": 135
-    },
-    {
-     "id": 10541580071,
-     "prix": 135
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:sony dsc w55 cyber|2@3075": {
-   "date": 1795734355172,
-   "mediane": 75,
-   "echantillon": 24,
-   "dispersion": 0.55,
-   "fourchette": [
-    20,
-    155
-   ],
-   "exemples": [
-    {
-     "id": 9069989068,
-     "prix": 75
-    },
-    {
-     "id": 7512003508,
-     "prix": 75
-    },
-    {
-     "id": 10754175929,
-     "prix": 70
-    },
-    {
-     "id": 10785736305,
-     "prix": 69.95
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:olympus vg 150 caricatore|2@3075": {
-   "date": 1795734608293,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:panasonic dmc tz18 lumix|2@3075": {
    "date": 1795874645752,
    "mediane": 70,
@@ -6240,63 +6146,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:nikon l14 nikkon|3@3075": {
-   "date": 1795734738131,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony dsc h2 0mp|2@3075": {
-   "date": 1795734738898,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:samsung st200f 16mp|1@3075": {
-   "date": 1795734739752,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon edition speciale|2@3076": {
-   "date": 1795734740553,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon bf 9s analogica|1@3076": {
-   "date": 1795734868433,
-   "mediane": 20,
-   "echantillon": 14,
-   "dispersion": 0.55,
-   "fourchette": [
-    8,
-    30
-   ],
-   "exemples": [
-    {
-     "id": 9125253467,
-     "prix": 20
-    },
-    {
-     "id": 8048417628,
-     "prix": 20
-    },
-    {
-     "id": 8584821563,
-     "prix": 19
-    },
-    {
-     "id": 7837226137,
-     "prix": 22
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:minolta machina fotografi|2@3076": {
    "date": 1795735123025,
@@ -30087,6 +29936,49 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:samsung st30 digitalcamera|2@3075": {
+   "date": 1795907219565,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:agfa 55c maquina|1@3076": {
+   "date": 1795907599263,
+   "mediane": 15,
+   "echantillon": 4,
+   "dispersion": 0,
+   "fourchette": [
+    15,
+    19
+   ],
+   "exemples": [
+    {
+     "id": 10416710124,
+     "prix": 15
+    },
+    {
+     "id": 9665788026,
+     "prix": 15
+    },
+    {
+     "id": 6259856997,
+     "prix": 15
+    },
+    {
+     "id": 11009700490,
+     "prix": 19
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:nikon en el14a baterias|4@3075": {
+   "date": 1795907726416,
+   "mediane": null,
+   "echantillon": 2,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -35483,8 +35375,8 @@
    "vu": 1795765443106
   },
   "55469578": {
-   "n": 5,
-   "vu": 1795819673220
+   "n": 6,
+   "vu": 1795907472027
   },
   "55477061": {
    "n": 3,
@@ -38515,8 +38407,8 @@
    "vu": 1795386172799
   },
   "88208515": {
-   "n": 23,
-   "vu": 1795876605086
+   "n": 24,
+   "vu": 1795907725625
   },
   "88212477": {
    "n": 2,
@@ -40471,8 +40363,8 @@
    "vu": 1795192408953
   },
   "143430597": {
-   "n": 32,
-   "vu": 1795906457435
+   "n": 33,
+   "vu": 1795907725625
   },
   "143439353": {
    "n": 3,
@@ -42763,8 +42655,8 @@
    "vu": 1795705939819
   },
   "214080989": {
-   "n": 33,
-   "vu": 1795906204607
+   "n": 34,
+   "vu": 1795907345804
   },
   "214128070": {
    "n": 2,
@@ -44763,8 +44655,8 @@
    "vu": 1795300932689
   },
   "260332438": {
-   "n": 23,
-   "vu": 1795906836869
+   "n": 25,
+   "vu": 1795907853454
   },
   "260410178": {
    "n": 2,
@@ -52399,8 +52291,8 @@
    "vu": 1795789347063
   },
   "3205117872": {
-   "n": 83,
-   "vu": 1795906204607
+   "n": 84,
+   "vu": 1795907472027
   },
   "3205148019": {
    "n": 2,
@@ -53777,19 +53669,19 @@
  },
  "bilan": {
   "depuis": 1795906647468,
-  "passages": 5,
-  "nouvelles": 7,
-  "marque": 3,
+  "passages": 20,
+  "nouvelles": 25,
+  "marque": 4,
   "etat": 0,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 0,
   "lot": 1,
   "fausse": 0,
   "imitation": 0,
-  "pro": 0,
-  "vendeurSpecialise": 1,
-  "sansCote": 0,
-  "chere": 2,
+  "pro": 1,
+  "vendeurSpecialise": 6,
+  "sansCote": 7,
+  "chere": 5,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

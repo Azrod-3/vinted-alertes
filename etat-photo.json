@@ -1,13 +1,5 @@
 {
  "vues": [
-  "10990078490",
-  "10990075198",
-  "10990114856",
-  "10983737995",
-  "10990108138",
-  "10990107890",
-  "10990104779",
-  "10990118745",
   "10990117161",
   "10990103521",
   "10990138781",
@@ -3999,7 +3991,15 @@
   "11009828143",
   "11009841086",
   "11009841561",
-  "11009851837"
+  "11009851837",
+  "11009872258",
+  "11009882534",
+  "11009878689",
+  "11009889524",
+  "11009906055",
+  "11009900321",
+  "11009917268",
+  "11009949172"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4236,10 +4236,10 @@
    "coteTropBasse": 35
   },
   "marque:minolta@3076": {
-   "date": 1795821023985,
+   "date": 1795909128346,
    "mediane": null,
-   "echantillon": 87,
-   "coteTropBasse": 35
+   "echantillon": 84,
+   "coteTropBasse": 30
   },
   "marque:yashica@3076": {
    "date": 1795871883018,
@@ -6146,35 +6146,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:canon 40d eos|1@3075": {
-   "date": 1795736266181,
-   "mediane": 100,
-   "echantillon": 68,
-   "dispersion": 0.51,
-   "fourchette": [
-    30,
-    250
-   ],
-   "exemples": [
-    {
-     "id": 10984726789,
-     "prix": 100
-    },
-    {
-     "id": 10443782686,
-     "prix": 100
-    },
-    {
-     "id": 9760011239,
-     "prix": 100
-    },
-    {
-     "id": 10097674480,
-     "prix": 100
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:canon pack complet|2@3076": {
    "date": 1795737406993,
@@ -30045,6 +30016,67 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:panasonic camara lumix|2@3075": {
+   "date": 1795909127588,
+   "mediane": 50,
+   "echantillon": 38,
+   "dispersion": 0.86,
+   "fourchette": [
+    15,
+    150
+   ],
+   "exemples": [
+    {
+     "id": 10468198837,
+     "prix": 50
+    },
+    {
+     "id": 10811462117,
+     "prix": 50
+    },
+    {
+     "id": 10341484784,
+     "prix": 50
+    },
+    {
+     "id": 11009882534,
+     "prix": 46
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:minolta vecchia|2@3076": {
+   "date": 1795909129053,
+   "mediane": 29,
+   "echantillon": 3,
+   "dispersion": null,
+   "fourchette": [
+    20,
+    55
+   ],
+   "exemples": [
+    {
+     "id": 7049799779,
+     "prix": 29
+    },
+    {
+     "id": 11009878689,
+     "prix": 20
+    },
+    {
+     "id": 7434423383,
+     "prix": 55
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:sony f1 4 7artisans|2@3076": {
+   "date": 1795909255877,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -32581,8 +32613,8 @@
    "vu": 1794170000048
   },
   "31315561": {
-   "n": 3,
-   "vu": 1795844492402
+   "n": 4,
+   "vu": 1795909255265
   },
   "31330990": {
    "n": 11,
@@ -42721,8 +42753,8 @@
    "vu": 1795705939819
   },
   "214080989": {
-   "n": 34,
-   "vu": 1795907345804
+   "n": 35,
+   "vu": 1795909508173
   },
   "214128070": {
    "n": 2,
@@ -53739,8 +53771,8 @@
  },
  "bilan": {
   "depuis": 1795906647468,
-  "passages": 35,
-  "nouvelles": 47,
+  "passages": 50,
+  "nouvelles": 55,
   "marque": 6,
   "etat": 1,
   "prix": 1,
@@ -53749,9 +53781,9 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 6,
-  "vendeurSpecialise": 11,
-  "sansCote": 13,
-  "chere": 8,
+  "vendeurSpecialise": 12,
+  "sansCote": 18,
+  "chere": 10,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

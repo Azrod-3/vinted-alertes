@@ -1,13 +1,5 @@
 {
  "vues": [
-  "10990360374",
-  "10990356911",
-  "10990354372",
-  "10990376411",
-  "10990375205",
-  "10990367790",
-  "10990397891",
-  "10990399201",
   "10990377824",
   "10989257437",
   "10990383609",
@@ -3999,7 +3991,15 @@
   "11011424100",
   "11011430186",
   "11011440873",
-  "11011494744"
+  "11011494744",
+  "11011540392",
+  "11011538731",
+  "11011543434",
+  "11011562696",
+  "11011562141",
+  "11011573209",
+  "11011576398",
+  "11011575697"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5327,10 +5327,32 @@
    "lissee": true
   },
   "marque:sony@3076": {
-   "date": 1795830412113,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
+   "date": 1795932177576,
+   "mediane": 50,
+   "echantillon": 57,
+   "dispersion": 1.34,
+   "fourchette": [
+    15,
+    180
+   ],
+   "exemples": [
+    {
+     "id": 11011562696,
+     "prix": 50
+    },
+    {
+     "id": 8817063348,
+     "prix": 50
+    },
+    {
+     "id": 6749553773,
+     "prix": 50
+    },
+    {
+     "id": 8468323244,
+     "prix": 50
+    }
+   ],
    "niveau": "marque"
   },
   "modele:nikon camara coolpix|2@3075": {
@@ -30003,6 +30025,20 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:sony dsc f717 cyber|1@3076": {
+   "date": 1795932178289,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:pentax foto apparat|1@3076": {
+   "date": 1795932431354,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -33023,8 +33059,8 @@
    "vu": 1795819673217
   },
   "35650836": {
-   "n": 16,
-   "vu": 1795626528667
+   "n": 17,
+   "vu": 1795931672283
   },
   "35701231": {
    "n": 2,
@@ -42679,8 +42715,8 @@
    "vu": 1795705939819
   },
   "214080989": {
-   "n": 37,
-   "vu": 1795913688931
+   "n": 38,
+   "vu": 1795932557407
   },
   "214128070": {
    "n": 2,
@@ -53709,18 +53745,18 @@
  },
  "bilan": {
   "depuis": 1795928322073,
-  "passages": 52,
-  "nouvelles": 7,
+  "passages": 67,
+  "nouvelles": 15,
   "marque": 0,
   "etat": 0,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 5,
-  "sansCote": 1,
+  "vendeurSpecialise": 7,
+  "sansCote": 6,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

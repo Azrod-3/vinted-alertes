@@ -1,6 +1,5 @@
 {
  "vues": [
-  "10990360381",
   "10990360374",
   "10990356911",
   "10990354372",
@@ -3999,7 +3998,8 @@
   "11011413981",
   "11011424100",
   "11011430186",
-  "11011440873"
+  "11011440873",
+  "11011494744"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4153,17 +4153,17 @@
    "lissee": true
   },
   "marque:nikon@3075": {
-   "date": 1795841579979,
+   "date": 1795930658878,
    "mediane": 70,
-   "echantillon": 87,
-   "dispersion": 0.63,
+   "echantillon": 84,
+   "dispersion": 0.44,
    "fourchette": [
-    20,
-    160
+    19.7,
+    150
    ],
    "exemples": [
     {
-     "id": 10980527933,
+     "id": 11001878494,
      "prix": 70
     },
     {
@@ -4175,7 +4175,7 @@
      "prix": 70
     },
     {
-     "id": 10938007017,
+     "id": 11009798911,
      "prix": 70
     }
    ],
@@ -6116,35 +6116,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:nikon l29 coolpix|2@3075": {
-   "date": 1795757706535,
-   "mediane": 85,
-   "echantillon": 24,
-   "dispersion": 0.11,
-   "fourchette": [
-    70,
-    100
-   ],
-   "exemples": [
-    {
-     "id": 8399668713,
-     "prix": 85
-    },
-    {
-     "id": 9826311848,
-     "prix": 85
-    },
-    {
-     "id": 9770941552,
-     "prix": 85
-    },
-    {
-     "id": 9939886468,
-     "prix": 85
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:contax 167mt f 1 4|1@3076": {
    "date": 1795758339512,
@@ -30010,6 +29981,35 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:nikon d80 nikkor|2@3075": {
+   "date": 1795930659559,
+   "mediane": 150,
+   "echantillon": 9,
+   "dispersion": 1,
+   "fourchette": [
+    90,
+    300
+   ],
+   "exemples": [
+    {
+     "id": 8287766872,
+     "prix": 150
+    },
+    {
+     "id": 6482581611,
+     "prix": 150
+    },
+    {
+     "id": 7093293060,
+     "prix": 115
+    },
+    {
+     "id": 10792851400,
+     "prix": 99
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -53716,8 +53716,8 @@
  },
  "bilan": {
   "depuis": 1795928322073,
-  "passages": 22,
-  "nouvelles": 6,
+  "passages": 37,
+  "nouvelles": 7,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -53732,22 +53732,11 @@
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 10917242860,
-   "titre": "Canon EOS 50D body",
-   "prix": 90,
-   "cote": 170,
-   "score": 50,
-   "lien": "https://www.vinted.fr/items/10917242860-canon-eos-50d-body",
-   "date": 1795325774571,
-   "statut": "en vente",
-   "verifieA": 1795329384397
-  },
   {
    "id": 10917369127,
    "titre": "Sony Cyber-shot DSC-HX9V Digitalkamera Set - Silber - Sehr guter Zustand inkl. T",
@@ -56475,6 +56464,16 @@
    "date": 1795900602561,
    "statut": "en vente",
    "verifieA": 1795904233677
+  },
+  {
+   "id": 11011494744,
+   "titre": "Nikon D80 mit AF-S DX Nikkor 18-135mm Objektiv in OVP",
+   "prix": 90,
+   "cote": 150,
+   "score": 44,
+   "lien": "https://www.vinted.fr/items/11011494744-nikon-d80-mit-af-s-dx-nikkor-18-135mm-objektiv-in-ovp",
+   "date": 1795930660395,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-11-28"

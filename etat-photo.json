@@ -1,9 +1,5 @@
 {
  "vues": [
-  "10990271670",
-  "10990266575",
-  "10990266845",
-  "10990265635",
   "10990265134",
   "10990258050",
   "10990277054",
@@ -3999,7 +3995,11 @@
   "11010295579",
   "11010299740",
   "11010329078",
-  "11010421594"
+  "11010421594",
+  "11010497380",
+  "11010539134",
+  "11010551834",
+  "11010570296"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5050,36 +5050,6 @@
    ],
    "niveau": "modèle"
   },
-  "modele:panasonic tz10 lumix|2@3075": {
-   "date": 1795743623578,
-   "mediane": 89,
-   "echantillon": 39,
-   "dispersion": 0.56,
-   "fourchette": [
-    35,
-    170
-   ],
-   "exemples": [
-    {
-     "id": 10590757653,
-     "prix": 89
-    },
-    {
-     "id": 10477892746,
-     "prix": 89.95
-    },
-    {
-     "id": 9853478793,
-     "prix": 90
-    },
-    {
-     "id": 10966671099,
-     "prix": 85
-    }
-   ],
-   "niveau": "modèle",
-   "lissee": true
-  },
   "modele:canon analoge spiegelreflexkamera|1@3076": {
    "date": 1795765444770,
    "mediane": 59,
@@ -5518,30 +5488,30 @@
    "lissee": true
   },
   "modele:nikon l110 coolpix|2@3075": {
-   "date": 1795826740017,
-   "mediane": 60,
+   "date": 1795915589448,
+   "mediane": 58,
    "echantillon": 71,
-   "dispersion": 0.42,
+   "dispersion": 0.44,
    "fourchette": [
     26,
     100
    ],
    "exemples": [
     {
-     "id": 10975168229,
-     "prix": 60
+     "id": 10633623219,
+     "prix": 57.3
     },
     {
-     "id": 10313116484,
-     "prix": 60
+     "id": 10992333956,
+     "prix": 55
     },
     {
-     "id": 10621501938,
-     "prix": 60
+     "id": 9906883903,
+     "prix": 55
     },
     {
-     "id": 10370583954,
-     "prix": 60
+     "id": 10365209174,
+     "prix": 55
     }
    ],
    "niveau": "modèle",
@@ -6146,60 +6116,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:canon ixus retro|2@3075": {
-   "date": 1795743114859,
-   "mediane": 114,
-   "echantillon": 18,
-   "dispersion": 0.53,
-   "fourchette": [
-    30,
-    185
-   ],
-   "exemples": [
-    {
-     "id": 10985116352,
-     "prix": 114
-    },
-    {
-     "id": 10047252241,
-     "prix": 113
-    },
-    {
-     "id": 10847516290,
-     "prix": 119.95
-    },
-    {
-     "id": 10365315677,
-     "prix": 120
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:fujifilm x t30 iii|4@3075": {
-   "date": 1795743370232,
-   "mediane": 890,
-   "echantillon": 3,
-   "dispersion": null,
-   "fourchette": [
-    800,
-    999
-   ],
-   "exemples": [
-    {
-     "id": 10453991022,
-     "prix": 890
-    },
-    {
-     "id": 10985130750,
-     "prix": 800
-    },
-    {
-     "id": 10298597525,
-     "prix": 999
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:nikon d800 batterie|2@3075": {
    "date": 1795746790746,
@@ -30021,6 +29937,35 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:fujifilm x100s|2@3075": {
+   "date": 1795916347484,
+   "mediane": 500,
+   "echantillon": 16,
+   "dispersion": 0.26,
+   "fourchette": [
+    370,
+    660
+   ],
+   "exemples": [
+    {
+     "id": 10762617996,
+     "prix": 500
+    },
+    {
+     "id": 10467828927,
+     "prix": 499
+    },
+    {
+     "id": 9293397268,
+     "prix": 497
+    },
+    {
+     "id": 11001633375,
+     "prix": 520
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -53723,8 +53668,8 @@
  },
  "bilan": {
   "depuis": 1795913878880,
-  "passages": 26,
-  "nouvelles": 1,
+  "passages": 41,
+  "nouvelles": 5,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -53734,8 +53679,8 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
-  "chere": 1,
+  "sansCote": 2,
+  "chere": 3,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

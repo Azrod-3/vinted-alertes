@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11003956083",
-  "11003960420",
-  "11003945734",
   "11003729082",
   "11003958913",
   "11003958489",
@@ -3999,7 +3996,10 @@
   "11011357730",
   "11011353888",
   "11011365575",
-  "11011362192"
+  "11011362192",
+  "11011369478",
+  "11011368488",
+  "11011388013"
  ],
  "cotes": {
   "marque:fossil": {
@@ -6864,93 +6864,6 @@
    "mediane": null,
    "echantillon": 1,
    "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:tissot 1853 couturier|2": {
-   "date": 1795755803503,
-   "mediane": 195,
-   "echantillon": 4,
-   "dispersion": 0.05,
-   "fourchette": [
-    159,
-    510
-   ],
-   "exemples": [
-    {
-     "id": 5286024604,
-     "prix": 190
-    },
-    {
-     "id": 1918400171,
-     "prix": 200
-    },
-    {
-     "id": 10985607978,
-     "prix": 159
-    },
-    {
-     "id": 556982565,
-     "prix": 510
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:fossil everett|4": {
-   "date": 1795755804217,
-   "mediane": 150,
-   "echantillon": 34,
-   "dispersion": 0.5,
-   "fourchette": [
-    55,
-    250
-   ],
-   "exemples": [
-    {
-     "id": 10891511319,
-     "prix": 150
-    },
-    {
-     "id": 10095674401,
-     "prix": 150
-    },
-    {
-     "id": 10089784209,
-     "prix": 150
-    },
-    {
-     "id": 9768823610,
-     "prix": 150
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:tissot 1853 chronographe|2": {
-   "date": 1795755805437,
-   "mediane": 180,
-   "echantillon": 11,
-   "dispersion": 0.29,
-   "fourchette": [
-    110,
-    250
-   ],
-   "exemples": [
-    {
-     "id": 10808837967,
-     "prix": 180
-    },
-    {
-     "id": 6638077489,
-     "prix": 180
-    },
-    {
-     "id": 9805929001,
-     "prix": 189
-    },
-    {
-     "id": 10985579970,
-     "prix": 170
-    }
-   ],
    "niveau": "modèle"
   },
   "modele:festina caballero|3": {
@@ -157964,8 +157877,8 @@
    "vu": 1794662632985
   },
   "3214124583": {
-   "n": 17,
-   "vu": 1795927086637
+   "n": 18,
+   "vu": 1795927858695
   },
   "3214126595": {
    "n": 3,
@@ -160482,9 +160395,9 @@
  },
  "bilan": {
   "depuis": 1795926613710,
-  "passages": 27,
-  "nouvelles": 16,
-  "marque": 14,
+  "passages": 48,
+  "nouvelles": 19,
+  "marque": 17,
   "etat": 0,
   "prix": 1,
   "accessoire": 0,

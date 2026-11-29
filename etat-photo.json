@@ -1,9 +1,5 @@
 {
  "vues": [
-  "10990374335",
-  "10990376504",
-  "10990367127",
-  "10990372163",
   "10990367231",
   "10990365506",
   "10990362257",
@@ -3999,7 +3995,11 @@
   "11011261560",
   "11011309359",
   "11011347999",
-  "11011344432"
+  "11011344432",
+  "11011389952",
+  "11011394465",
+  "11011405027",
+  "11011413981"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6116,42 +6116,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:sony hx10v|2@3075": {
-   "date": 1795755171607,
-   "mediane": 110,
-   "echantillon": 13,
-   "dispersion": 0.23,
-   "fourchette": [
-    58,
-    170
-   ],
-   "exemples": [
-    {
-     "id": 10973021425,
-     "prix": 110
-    },
-    {
-     "id": 10904377710,
-     "prix": 110
-    },
-    {
-     "id": 10333080822,
-     "prix": 110
-    },
-    {
-     "id": 6472336789,
-     "prix": 115
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:olympus analog focus|2@3076": {
-   "date": 1795755298405,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:samsung foto aparat|2@3075": {
    "date": 1795756819541,
@@ -42613,8 +42577,8 @@
    "vu": 1795341000855
   },
   "209541960": {
-   "n": 15,
-   "vu": 1795927374254
+   "n": 18,
+   "vu": 1795928763434
   },
   "209553087": {
    "n": 2,
@@ -53758,20 +53722,20 @@
   }
  },
  "bilan": {
-  "depuis": 1795921116841,
-  "passages": 106,
-  "nouvelles": 13,
-  "marque": 4,
+  "depuis": 1795928322073,
+  "passages": 7,
+  "nouvelles": 3,
+  "marque": 0,
   "etat": 0,
-  "prix": 2,
-  "accessoire": 1,
+  "prix": 0,
+  "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 2,
-  "sansCote": 2,
-  "chere": 2,
+  "vendeurSpecialise": 3,
+  "sansCote": 0,
+  "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

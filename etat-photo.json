@@ -1,7 +1,5 @@
 {
  "vues": [
-  "10990274017",
-  "10990289165",
   "10990288553",
   "10990319839",
   "10990321400",
@@ -3999,7 +3997,9 @@
   "11006359631",
   "11010789666",
   "11010809406",
-  "11010810275"
+  "11010810275",
+  "11010824487",
+  "11010833591"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6116,13 +6116,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:nikon d800 batterie|2@3075": {
-   "date": 1795746790746,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:fujifilm toestel|2@3075": {
    "date": 1795748187146,
@@ -30020,6 +30013,20 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "marque:lumix@3075": {
+   "date": 1795919411023,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "marque"
+  },
+  "modele:lumix dmc tz2 kamera panasonic|1@3075": {
+   "date": 1795919411553,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -42008,8 +42015,8 @@
    "vu": 1795789347064
   },
   "191170044": {
-   "n": 15,
-   "vu": 1795904677168
+   "n": 16,
+   "vu": 1795919537854
   },
   "191223699": {
    "n": 2,
@@ -48163,6 +48170,10 @@
    "n": 3,
    "vu": 1794842168177
   },
+  "3139182451": {
+   "n": 2,
+   "vu": 1795919410020
+  },
   "3139192687": {
    "n": 2,
    "vu": 1795342502016
@@ -53722,8 +53733,8 @@
  },
  "bilan": {
   "depuis": 1795913878880,
-  "passages": 72,
-  "nouvelles": 16,
+  "passages": 87,
+  "nouvelles": 18,
   "marque": 2,
   "etat": 1,
   "prix": 1,
@@ -53732,8 +53743,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 3,
-  "sansCote": 4,
+  "vendeurSpecialise": 4,
+  "sansCote": 5,
   "chere": 5,
   "description": 0,
   "scoreFaible": 0,

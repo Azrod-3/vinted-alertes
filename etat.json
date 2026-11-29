@@ -1,16 +1,5 @@
 {
  "vues": [
-  "11003945890",
-  "11003949661",
-  "11003943699",
-  "10850700198",
-  "11004013142",
-  "11004010612",
-  "11004006447",
-  "11004001559",
-  "11004008177",
-  "11004006208",
-  "11004001737",
   "11004003681",
   "11004000089",
   "11003993562",
@@ -3999,7 +3988,18 @@
   "11011429765",
   "11011431325",
   "11011434240",
-  "11011448291"
+  "11011448291",
+  "11011452681",
+  "11011461921",
+  "11011459133",
+  "11011466786",
+  "11011464209",
+  "11009558640",
+  "11011463619",
+  "11009350826",
+  "10807644798",
+  "11011483877",
+  "11011485193"
  ],
  "cotes": {
   "marque:fossil": {
@@ -6864,35 +6864,6 @@
    "mediane": null,
    "echantillon": 1,
    "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:festina caballero|3": {
-   "date": 1795757464678,
-   "mediane": 65,
-   "echantillon": 43,
-   "dispersion": 0.54,
-   "fourchette": [
-    20,
-    140
-   ],
-   "exemples": [
-    {
-     "id": 10985736367,
-     "prix": 65
-    },
-    {
-     "id": 10880565628,
-     "prix": 65
-    },
-    {
-     "id": 8276274540,
-     "prix": 65
-    },
-    {
-     "id": 9262699100,
-     "prix": 65
-    }
-   ],
    "niveau": "modèle"
   },
   "modele:longines presence vergoldet|1": {
@@ -23127,6 +23098,13 @@
    "date": 1795928890905,
    "mediane": null,
    "echantillon": 2,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:bulova classico dress|3": {
+   "date": 1795930433518,
+   "mediane": null,
+   "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
   }
@@ -54773,8 +54751,8 @@
    "vu": 1793633350698
   },
   "67406190": {
-   "n": 2,
-   "vu": 1794671434870
+   "n": 3,
+   "vu": 1795930047329
   },
   "67410000": {
    "n": 2,
@@ -123341,8 +123319,8 @@
    "vu": 1795904163882
   },
   "3136194365": {
-   "n": 12,
-   "vu": 1795770378421
+   "n": 13,
+   "vu": 1795929919212
   },
   "3136196717": {
    "n": 23,
@@ -153345,8 +153323,8 @@
    "vu": 1795554375973
   },
   "3204975273": {
-   "n": 2,
-   "vu": 1795183879651
+   "n": 3,
+   "vu": 1795929919212
   },
   "3204987787": {
    "n": 3,
@@ -159765,8 +159743,8 @@
    "vu": 1795793716786
   },
   "3218648355": {
-   "n": 4,
-   "vu": 1795400294864
+   "n": 5,
+   "vu": 1795930304417
   },
   "3218654230": {
    "n": 2,
@@ -160430,10 +160408,10 @@
   }
  },
  "bilan": {
-  "depuis": 1795926613710,
-  "passages": 70,
-  "nouvelles": 27,
-  "marque": 23,
+  "depuis": 1795930218847,
+  "passages": 8,
+  "nouvelles": 2,
+  "marque": 0,
   "etat": 0,
   "prix": 1,
   "accessoire": 0,
@@ -160441,28 +160419,17 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 1,
+  "vendeurSpecialise": 0,
   "sansCote": 0,
-  "chere": 2,
+  "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 10974694979,
-   "titre": "Tossito modello anni 2000",
-   "prix": 90,
-   "cote": 179,
-   "score": 57,
-   "lien": "https://www.vinted.fr/items/10974694979-tossito-modello-anni-2000",
-   "date": 1795674903232,
-   "statut": "en vente",
-   "verifieA": 1795678504937
-  },
   {
    "id": 10974791977,
    "titre": "lunetta dorata con vetro e il fondello 636.0313.3",
@@ -163751,6 +163718,16 @@
    "date": 1795913284761,
    "statut": "en vente",
    "verifieA": 1795916885848
+  },
+  {
+   "id": 11011485193,
+   "titre": "Bulova classico al quarzo dress watch",
+   "prix": 60,
+   "cote": 157,
+   "score": 67,
+   "lien": "https://www.vinted.fr/items/11011485193-bulova-classico-al-quarzo-dress-watch",
+   "date": 1795930434207,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-11-28"

@@ -1,8 +1,5 @@
 {
  "vues": [
-  "10990320992",
-  "10990303449",
-  "10990348147",
   "10990346932",
   "10990337920",
   "10990343068",
@@ -3999,7 +3996,10 @@
   "11010833591",
   "11011010918",
   "11011023185",
-  "11011017073"
+  "11011017073",
+  "11011033015",
+  "11011040845",
+  "11011090453"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6116,13 +6116,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:sony a5100 cartes|3@3075": {
-   "date": 1795749329312,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:nikon e3200 coolpix|2@3075": {
    "date": 1795754539469,
@@ -30020,6 +30013,35 @@
    "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:olympus ladegerat|2@3075": {
+   "date": 1795923076754,
+   "mediane": 60,
+   "echantillon": 10,
+   "dispersion": 0.44,
+   "fourchette": [
+    27,
+    85
+   ],
+   "exemples": [
+    {
+     "id": 9844962171,
+     "prix": 60
+    },
+    {
+     "id": 9502816740,
+     "prix": 59
+    },
+    {
+     "id": 9852285964,
+     "prix": 65
+    },
+    {
+     "id": 10838307908,
+     "prix": 70
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -36680,8 +36702,8 @@
    "vu": 1795738295731
   },
   "66847346": {
-   "n": 27,
-   "vu": 1795922065103
+   "n": 28,
+   "vu": 1795922193095
   },
   "66978022": {
    "n": 2,
@@ -53726,11 +53748,11 @@
  },
  "bilan": {
   "depuis": 1795921116841,
-  "passages": 16,
-  "nouvelles": 3,
-  "marque": 2,
+  "passages": 31,
+  "nouvelles": 6,
+  "marque": 3,
   "etat": 0,
-  "prix": 1,
+  "prix": 2,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
@@ -53738,7 +53760,7 @@
   "pro": 0,
   "vendeurSpecialise": 0,
   "sansCote": 0,
-  "chere": 0,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
@@ -53747,17 +53769,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 10916576270,
-   "titre": "Voigtländer Virtus XM 1060 digital compact camera",
-   "prix": 50,
-   "cote": null,
-   "score": 22,
-   "lien": "https://www.vinted.fr/items/10916576270-voigtlander-virtus-xm-1060-digital-compact-camera",
-   "date": 1795317810770,
-   "statut": "en vente",
-   "verifieA": 1795321473217
-  },
   {
    "id": 10917242860,
    "titre": "Canon EOS 50D body",

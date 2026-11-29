@@ -1,15 +1,5 @@
 {
  "vues": [
-  "10990377824",
-  "10989257437",
-  "10990383609",
-  "10990425698",
-  "10990417358",
-  "10990376127",
-  "10990406846",
-  "10990405407",
-  "10989226552",
-  "10965830696",
   "10990444522",
   "10990440098",
   "10990437864",
@@ -3999,34 +3989,44 @@
   "11011562141",
   "11011573209",
   "11011576398",
-  "11011575697"
+  "11011575697",
+  "11011585855",
+  "11011590297",
+  "11011601758",
+  "11011613168",
+  "11011613464",
+  "11002521439",
+  "10986993214",
+  "11011609782",
+  "11011618414",
+  "11011616989"
  ],
  "cotes": {
   "marque:sony@3075": {
-   "date": 1795844493260,
-   "mediane": 66,
-   "echantillon": 82,
-   "dispersion": 0.74,
+   "date": 1795932812091,
+   "mediane": 69,
+   "echantillon": 84,
+   "dispersion": 0.59,
    "fourchette": [
     20,
-    160
+    169.95
    ],
    "exemples": [
     {
-     "id": 10988302178,
-     "prix": 65
+     "id": 10968867706,
+     "prix": 70
     },
     {
-     "id": 10988429220,
-     "prix": 65
+     "id": 10764486821,
+     "prix": 70
     },
     {
-     "id": 10952382886,
-     "prix": 65
+     "id": 11010893403,
+     "prix": 69.99
     },
     {
-     "id": 10864668042,
-     "prix": 68
+     "id": 10785736305,
+     "prix": 69.95
     }
    ],
    "niveau": "marque",
@@ -6138,42 +6138,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:konica kleinbild kompaktkamera|2@3076": {
-   "date": 1795759987407,
-   "mediane": null,
-   "echantillon": 2,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:samsung wb35f|3@3075": {
-   "date": 1795760621733,
-   "mediane": 90,
-   "echantillon": 20,
-   "dispersion": 0.21,
-   "fourchette": [
-    60,
-    110
-   ],
-   "exemples": [
-    {
-     "id": 10606676136,
-     "prix": 90
-    },
-    {
-     "id": 8889085113,
-     "prix": 90
-    },
-    {
-     "id": 9507864186,
-     "prix": 90
-    },
-    {
-     "id": 9447601445,
-     "prix": 85
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:konica mini bayern|2@3076": {
    "date": 1795761509820,
@@ -30039,6 +30003,71 @@
    "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony hx200v bridge|1@3075": {
+   "date": 1795932812671,
+   "mediane": 90,
+   "echantillon": 7,
+   "dispersion": 1.21,
+   "fourchette": [
+    55,
+    180
+   ],
+   "exemples": [
+    {
+     "id": 9678253679,
+     "prix": 90
+    },
+    {
+     "id": 9631136961,
+     "prix": 105
+    },
+    {
+     "id": 10536738800,
+     "prix": 70
+    },
+    {
+     "id": 9947626607,
+     "prix": 60
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:sony camara rosa|4@3075": {
+   "date": 1795933317727,
+   "mediane": null,
+   "echantillon": 2,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 3000 tough|2@3075": {
+   "date": 1795933318529,
+   "mediane": 69,
+   "echantillon": 17,
+   "dispersion": 0.43,
+   "fourchette": [
+    37,
+    90
+   ],
+   "exemples": [
+    {
+     "id": 6545914768,
+     "prix": 69
+    },
+    {
+     "id": 7909485323,
+     "prix": 68
+    },
+    {
+     "id": 8826163663,
+     "prix": 70
+    },
+    {
+     "id": 10943094192,
+     "prix": 75
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -30141,6 +30170,10 @@
   "2032214": {
    "n": 3,
    "vu": 1795856705095
+  },
+  "4006294": {
+   "n": 2,
+   "vu": 1795933064827
   },
   "7209756": {
    "n": 2,
@@ -53745,19 +53778,19 @@
  },
  "bilan": {
   "depuis": 1795928322073,
-  "passages": 67,
-  "nouvelles": 15,
+  "passages": 82,
+  "nouvelles": 25,
   "marque": 0,
   "etat": 0,
-  "prix": 1,
+  "prix": 2,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 7,
-  "sansCote": 6,
-  "chere": 0,
+  "sansCote": 10,
+  "chere": 5,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

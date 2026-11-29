@@ -1,7 +1,5 @@
 {
  "vues": [
-  "10990343068",
-  "10990330425",
   "10990325324",
   "10990338827",
   "10990377344",
@@ -3999,7 +3997,9 @@
   "11011040845",
   "11011090453",
   "11011120996",
-  "11011176032"
+  "11011176032",
+  "11011227318",
+  "11011261560"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -30042,6 +30042,42 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:konica t3 split|2@3076": {
+   "date": 1795925226567,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon power shot|1@3075": {
+   "date": 1795925857703,
+   "mediane": 50,
+   "echantillon": 55,
+   "dispersion": 0.8,
+   "fourchette": [
+    15,
+    130
+   ],
+   "exemples": [
+    {
+     "id": 10780482692,
+     "prix": 50
+    },
+    {
+     "id": 11002910645,
+     "prix": 50
+    },
+    {
+     "id": 10439985992,
+     "prix": 47
+    },
+    {
+     "id": 10922662213,
+     "prix": 45
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -53748,8 +53784,8 @@
  },
  "bilan": {
   "depuis": 1795921116841,
-  "passages": 61,
-  "nouvelles": 8,
+  "passages": 76,
+  "nouvelles": 10,
   "marque": 4,
   "etat": 0,
   "prix": 2,
@@ -53759,8 +53795,8 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
-  "chere": 1,
+  "sansCote": 2,
+  "chere": 2,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

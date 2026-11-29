@@ -1,14 +1,5 @@
 {
  "vues": [
-  "10990188362",
-  "10990176841",
-  "10990195898",
-  "10990178802",
-  "10990186045",
-  "10990221460",
-  "10990218445",
-  "10990206543",
-  "10990196498",
   "10990199580",
   "10990206141",
   "10990211765",
@@ -3999,7 +3990,16 @@
   "11010069743",
   "11010089846",
   "11010118785",
-  "11010136879"
+  "11010136879",
+  "11010167808",
+  "11010163936",
+  "11010206293",
+  "11010148320",
+  "11010199350",
+  "11010213984",
+  "11010219873",
+  "11010245712",
+  "11010230273"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6146,42 +6146,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:samsung st205f|1@3075": {
-   "date": 1795739059333,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus camara|1@3075": {
-   "date": 1795739060282,
-   "mediane": 40,
-   "echantillon": 54,
-   "dispersion": 0.75,
-   "fourchette": [
-    10,
-    99
-   ],
-   "exemples": [
-    {
-     "id": 10879277223,
-     "prix": 40
-    },
-    {
-     "id": 10956536080,
-     "prix": 40
-    },
-    {
-     "id": 10871285671,
-     "prix": 40
-    },
-    {
-     "id": 10554514510,
-     "prix": 40
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:praktica b200 spiegelreflexcamera|2@3076": {
    "date": 1795741339914,
@@ -30077,6 +30041,13 @@
    "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:fujifilm t5 solo|2@3075": {
+   "date": 1795911916329,
+   "mediane": null,
+   "echantillon": 2,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -35633,8 +35604,8 @@
    "vu": 1794150310057
   },
   "56525581": {
-   "n": 25,
-   "vu": 1795911661453
+   "n": 28,
+   "vu": 1795912674035
   },
   "56529191": {
    "n": 3,
@@ -44753,8 +44724,8 @@
    "vu": 1795300932689
   },
   "260332438": {
-   "n": 25,
-   "vu": 1795907853454
+   "n": 26,
+   "vu": 1795912295104
   },
   "260410178": {
    "n": 2,
@@ -53775,19 +53746,19 @@
  },
  "bilan": {
   "depuis": 1795906647468,
-  "passages": 80,
-  "nouvelles": 71,
-  "marque": 9,
+  "passages": 95,
+  "nouvelles": 80,
+  "marque": 10,
   "etat": 2,
   "prix": 4,
   "accessoire": 0,
-  "lot": 1,
+  "lot": 2,
   "fausse": 0,
   "imitation": 0,
   "pro": 6,
-  "vendeurSpecialise": 14,
-  "sansCote": 21,
-  "chere": 14,
+  "vendeurSpecialise": 18,
+  "sansCote": 23,
+  "chere": 15,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

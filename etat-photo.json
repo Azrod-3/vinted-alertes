@@ -1,6 +1,5 @@
 {
  "vues": [
-  "10990240259",
   "10990271670",
   "10990266575",
   "10990266845",
@@ -3999,7 +3998,8 @@
   "11010304409",
   "11010295579",
   "11010299740",
-  "11010329078"
+  "11010329078",
+  "11010421594"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6146,38 +6146,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:nikon f 601 tamron|1@3076": {
-   "date": 1795741848074,
-   "mediane": 100,
-   "echantillon": 3,
-   "dispersion": null,
-   "fourchette": [
-    70,
-    120
-   ],
-   "exemples": [
-    {
-     "id": 8157892838,
-     "prix": 100
-    },
-    {
-     "id": 10725959569,
-     "prix": 120
-    },
-    {
-     "id": 10985021610,
-     "prix": 70
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:olympus ensemble omd|2@3075": {
-   "date": 1795742227852,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:canon ixus retro|2@3075": {
    "date": 1795743114859,
@@ -30024,6 +29992,35 @@
    "echantillon": 2,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:kodak z8612 easyshare|2@3075": {
+   "date": 1795914702171,
+   "mediane": 48,
+   "echantillon": 6,
+   "dispersion": 0.44,
+   "fourchette": [
+    35,
+    75
+   ],
+   "exemples": [
+    {
+     "id": 6086660412,
+     "prix": 50
+    },
+    {
+     "id": 8061429263,
+     "prix": 45
+    },
+    {
+     "id": 9023503762,
+     "prix": 39
+    },
+    {
+     "id": 9546991094,
+     "prix": 60
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -53726,8 +53723,8 @@
  },
  "bilan": {
   "depuis": 1795913878880,
-  "passages": 11,
-  "nouvelles": 0,
+  "passages": 26,
+  "nouvelles": 1,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -53738,7 +53735,7 @@
   "pro": 0,
   "vendeurSpecialise": 0,
   "sansCote": 0,
-  "chere": 0,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

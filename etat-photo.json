@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11005743387",
-  "11005738790",
-  "11005752414",
   "11005756385",
   "10999719431",
   "11005746811",
@@ -3999,7 +3996,10 @@
   "11027619117",
   "11027636971",
   "11027673356",
-  "11027683039"
+  "11027683039",
+  "11027816332",
+  "11027807087",
+  "11027824424"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6434,35 +6434,6 @@
    "echantillon": 30,
    "coteTropBasse": 25
   },
-  "modele:samsung s760|1@3075": {
-   "date": 1795830029945,
-   "mediane": 36,
-   "echantillon": 25,
-   "dispersion": 0.42,
-   "fourchette": [
-    10,
-    50
-   ],
-   "exemples": [
-    {
-     "id": 9924184591,
-     "prix": 36
-    },
-    {
-     "id": 10402781276,
-     "prix": 36
-    },
-    {
-     "id": 10994553551,
-     "prix": 35
-    },
-    {
-     "id": 10030146963,
-     "prix": 35
-    }
-   ],
-   "niveau": "modèle"
-  },
   "modele:canon l 1 ixus|1@3076": {
    "date": 1795944789883,
    "mediane": 19,
@@ -6492,13 +6463,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:sony ericsson camara externa|1@3076": {
-   "date": 1795830412884,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:agfa 100 maquina|1@3076": {
    "date": 1795835223981,
@@ -60672,8 +60636,8 @@
  },
  "bilan": {
   "depuis": 1795997350075,
-  "passages": 83,
-  "nouvelles": 35,
+  "passages": 98,
+  "nouvelles": 38,
   "marque": 2,
   "etat": 0,
   "prix": 4,
@@ -60683,7 +60647,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 2,
-  "sansCote": 14,
+  "sansCote": 17,
   "chere": 10,
   "description": 0,
   "scoreFaible": 0,

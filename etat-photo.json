@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11005753298",
-  "11005749635",
   "11005743387",
   "11005738790",
   "11005752414",
@@ -3999,7 +3997,9 @@
   "11027592297",
   "11027589242",
   "11027619117",
-  "11027636971"
+  "11027636971",
+  "11027673356",
+  "11027683039"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6433,13 +6433,6 @@
    "mediane": null,
    "echantillon": 30,
    "coteTropBasse": 25
-  },
-  "modele:fujifilm t3 contax|1@3076": {
-   "date": 1795828891021,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:samsung s760|1@3075": {
    "date": 1795830029945,
@@ -60516,6 +60509,10 @@
    "n": 15,
    "vu": 1795733760931
   },
+  "3218571405": {
+   "n": 2,
+   "vu": 1796002041060
+  },
   "3218607232": {
    "n": 2,
    "vu": 1795701855137
@@ -60675,11 +60672,11 @@
  },
  "bilan": {
   "depuis": 1795997350075,
-  "passages": 68,
-  "nouvelles": 33,
+  "passages": 83,
+  "nouvelles": 35,
   "marque": 2,
   "etat": 0,
-  "prix": 3,
+  "prix": 4,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
@@ -60691,7 +60688,7 @@
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 2
+  "alertes": 3
  },
  "panne": null,
  "panneDebut": null,
@@ -63256,7 +63253,8 @@
    "score": 79,
    "lien": "https://www.vinted.fr/items/11027264671-yashica-mat",
    "date": 1795998112808,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1796001725423
   },
   {
    "id": 11027589242,
@@ -63266,6 +63264,16 @@
    "score": 63,
    "lien": "https://www.vinted.fr/items/11027589242-olympus-om-40",
    "date": 1796001155566,
+   "statut": null
+  },
+  {
+   "id": 11027683039,
+   "titre": "Olympus OM-40",
+   "prix": 49,
+   "cote": 125,
+   "score": 61,
+   "lien": "https://www.vinted.fr/items/11027683039-olympus-om-40",
+   "date": 1796002041843,
    "statut": null
   }
  ],

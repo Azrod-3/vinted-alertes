@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11005780198",
-  "11005795273",
-  "11005799813",
   "11005848780",
   "11005843185",
   "11005841640",
@@ -3999,7 +3996,10 @@
   "11015055605",
   "11028531119",
   "11028566338",
-  "11028582613"
+  "11028582613",
+  "11028641201",
+  "11028647394",
+  "11028665705"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4069,29 +4069,29 @@
    "coteTropBasse": 40
   },
   "marque:samsung@3075": {
-   "date": 1795908363713,
+   "date": 1796014326519,
    "mediane": 50,
-   "echantillon": 80,
+   "echantillon": 86,
    "dispersion": 0.9,
    "fourchette": [
-    15,
-    120
+    12.99,
+    149
    ],
    "exemples": [
     {
-     "id": 10993234704,
-     "prix": 50
-    },
-    {
-     "id": 10988572669,
-     "prix": 50
-    },
-    {
-     "id": 10983854702,
-     "prix": 50
-    },
-    {
      "id": 10955771365,
+     "prix": 50
+    },
+    {
+     "id": 11014042097,
+     "prix": 50
+    },
+    {
+     "id": 11015000746,
+     "prix": 50
+    },
+    {
+     "id": 10945865183,
      "prix": 50
     }
    ],
@@ -6493,42 +6493,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:fujifilm half filter|2@3075": {
-   "date": 1795841451177,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 150 ixus|1@3075": {
-   "date": 1795841961245,
-   "mediane": 135,
-   "echantillon": 28,
-   "dispersion": 0.15,
-   "fourchette": [
-    90,
-    170
-   ],
-   "exemples": [
-    {
-     "id": 10940717873,
-     "prix": 135
-    },
-    {
-     "id": 10878002406,
-     "prix": 135
-    },
-    {
-     "id": 10988365755,
-     "prix": 136
-    },
-    {
-     "id": 10934482954,
-     "prix": 134
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:fujifilm fujica|2@3076": {
    "date": 1795845251674,
@@ -36053,6 +36017,13 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:samsung l200 10 2mp|2@3075": {
+   "date": 1796014327125,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -60643,9 +60614,9 @@
  },
  "bilan": {
   "depuis": 1796011795997,
-  "passages": 35,
-  "nouvelles": 4,
-  "marque": 3,
+  "passages": 49,
+  "nouvelles": 7,
+  "marque": 5,
   "etat": 1,
   "prix": 0,
   "accessoire": 0,
@@ -60654,7 +60625,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11005627881",
-  "11005623625",
-  "11005616616",
-  "11005612201",
-  "11005610529",
-  "11005608853",
-  "11005618066",
-  "11005605915",
-  "11005658815",
   "11005654434",
   "11005648217",
   "11005633876",
@@ -3999,7 +3990,16 @@
   "11027180098",
   "11027175709",
   "11027201837",
-  "11027222553"
+  "11027222553",
+  "11027248149",
+  "11027256728",
+  "11027264671",
+  "11027280217",
+  "11027267595",
+  "11027286811",
+  "11027312939",
+  "11027318274",
+  "11027338718"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6433,93 +6433,6 @@
    "mediane": null,
    "echantillon": 30,
    "coteTropBasse": 25
-  },
-  "modele:canon 50d eos|1@3075": {
-   "date": 1795825852071,
-   "mediane": 149,
-   "echantillon": 67,
-   "dispersion": 0.6,
-   "fourchette": [
-    55,
-    300
-   ],
-   "exemples": [
-    {
-     "id": 9680923030,
-     "prix": 149
-    },
-    {
-     "id": 9680939475,
-     "prix": 149
-    },
-    {
-     "id": 9680914205,
-     "prix": 149
-    },
-    {
-     "id": 8134620844,
-     "prix": 150
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:samsung wb650|1@3075": {
-   "date": 1795825978962,
-   "mediane": 66,
-   "echantillon": 12,
-   "dispersion": 0.23,
-   "fourchette": [
-    30,
-    99
-   ],
-   "exemples": [
-    {
-     "id": 10031526894,
-     "prix": 70
-    },
-    {
-     "id": 10031484189,
-     "prix": 70
-    },
-    {
-     "id": 8913699409,
-     "prix": 62
-    },
-    {
-     "id": 9833274750,
-     "prix": 60
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:sony dsc p72 3 2mp|1@3075": {
-   "date": 1795825979696,
-   "mediane": 50,
-   "echantillon": 5,
-   "dispersion": 0.8,
-   "fourchette": [
-    20,
-    72
-   ],
-   "exemples": [
-    {
-     "id": 8314922169,
-     "prix": 49.95
-    },
-    {
-     "id": 10906704268,
-     "prix": 30
-    },
-    {
-     "id": 7801337043,
-     "prix": 70
-    },
-    {
-     "id": 10996327968,
-     "prix": 72
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:fujifilm t3 contax|1@3076": {
    "date": 1795828891021,
@@ -35985,6 +35898,42 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:fujifilm a201 128mb|2@3075": {
+   "date": 1795998111131,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica mat|2@3076": {
+   "date": 1795998112111,
+   "mediane": 320,
+   "echantillon": 69,
+   "dispersion": 0.34,
+   "fourchette": [
+    115,
+    480
+   ],
+   "exemples": [
+    {
+     "id": 7110048310,
+     "prix": 320
+    },
+    {
+     "id": 6227504520,
+     "prix": 320
+    },
+    {
+     "id": 6795829297,
+     "prix": 320
+    },
+    {
+     "id": 6877319348,
+     "prix": 320
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -43016,6 +42965,10 @@
    "n": 4,
    "vu": 1795886407838
   },
+  "67944873": {
+   "n": 2,
+   "vu": 1795998743734
+  },
   "67950130": {
    "n": 12,
    "vu": 1794757189602
@@ -44791,6 +44744,10 @@
   "89280067": {
    "n": 8,
    "vu": 1793993806025
+  },
+  "89306040": {
+   "n": 2,
+   "vu": 1795998110557
   },
   "89391621": {
    "n": 2,
@@ -60539,27 +60496,31 @@
   "3221922902": {
    "n": 2,
    "vu": 1795990229386
+  },
+  "3221945560": {
+   "n": 2,
+   "vu": 1795998239040
   }
  },
  "bilan": {
   "depuis": 1795997350075,
-  "passages": 8,
-  "nouvelles": 5,
+  "passages": 23,
+  "nouvelles": 14,
   "marque": 0,
   "etat": 0,
-  "prix": 0,
+  "prix": 3,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 1,
-  "sansCote": 0,
-  "chere": 4,
+  "sansCote": 4,
+  "chere": 5,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -63111,6 +63072,16 @@
    "score": 57,
    "lien": "https://www.vinted.fr/items/11027000492-camara-sony-dsc-w810",
    "date": 1795996969811,
+   "statut": null
+  },
+  {
+   "id": 11027264671,
+   "titre": "Yashica Mat",
+   "prix": 124,
+   "cote": 320,
+   "score": 79,
+   "lien": "https://www.vinted.fr/items/11027264671-yashica-mat",
+   "date": 1795998112808,
    "statut": null
   }
  ],

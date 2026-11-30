@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11014639135",
-  "11014673194",
-  "11014674452",
-  "11014667835",
-  "11014663826",
-  "11014707757",
-  "11014698507",
-  "11014700492",
-  "11014693215",
-  "11014691276",
-  "11014682643",
-  "11014680274",
   "11014673044",
   "11014612773",
   "11014709968",
@@ -3999,7 +3987,19 @@
   "11039931813",
   "11039959278",
   "11039958885",
-  "11039954397"
+  "11039954397",
+  "11039967764",
+  "11039985733",
+  "11039983897",
+  "11039982970",
+  "11039978787",
+  "11039901620",
+  "11040047344",
+  "11039960778",
+  "11040032822",
+  "11040036416",
+  "11040057795",
+  "11040059949"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6722,49 +6722,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:samsung st30 digitalcamera|2@3075": {
-   "date": 1795907219565,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:agfa 55c maquina|1@3076": {
-   "date": 1795907599263,
-   "mediane": 15,
-   "echantillon": 4,
-   "dispersion": 0,
-   "fourchette": [
-    15,
-    19
-   ],
-   "exemples": [
-    {
-     "id": 10416710124,
-     "prix": 15
-    },
-    {
-     "id": 9665788026,
-     "prix": 15
-    },
-    {
-     "id": 6259856997,
-     "prix": 15
-    },
-    {
-     "id": 11009700490,
-     "prix": 19
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:nikon en el14a baterias|4@3075": {
-   "date": 1795907726416,
-   "mediane": null,
-   "echantillon": 2,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:kodak camara|4@3075": {
    "date": 1795907982489,
@@ -31903,6 +31860,70 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:canon a470 powershot|2@3075": {
+   "date": 1796079895980,
+   "mediane": 89,
+   "echantillon": 21,
+   "dispersion": 0.33,
+   "fourchette": [
+    54.99,
+    125
+   ],
+   "exemples": [
+    {
+     "id": 10479803811,
+     "prix": 89
+    },
+    {
+     "id": 10264369930,
+     "prix": 90
+    },
+    {
+     "id": 8714800797,
+     "prix": 90
+    },
+    {
+     "id": 9660308501,
+     "prix": 85
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:canon a40 256mb|2@3075": {
+   "date": 1796080148961,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:samsung v5 koop|2@3075": {
+   "date": 1796080401783,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:zeiss 515 2 10 5|1@3076": {
+   "date": 1796080402636,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak anciens flash|1@3076": {
+   "date": 1796080403663,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus sp 510 koop|2@3075": {
+   "date": 1796080530382,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -37091,8 +37112,8 @@
    "vu": 1794394365096
   },
   "51768574": {
-   "n": 4,
-   "vu": 1796074278068
+   "n": 5,
+   "vu": 1796080401142
   },
   "51768901": {
    "n": 13,
@@ -44479,8 +44500,8 @@
    "vu": 1796071087871
   },
   "187573522": {
-   "n": 4,
-   "vu": 1795091053553
+   "n": 5,
+   "vu": 1796079895178
   },
   "187604374": {
    "n": 2,
@@ -48209,6 +48230,10 @@
   "272909350": {
    "n": 3,
    "vu": 1795195180508
+  },
+  "273068659": {
+   "n": 2,
+   "vu": 1796080529712
   },
   "273077474": {
    "n": 2,
@@ -56479,8 +56504,8 @@
    "vu": 1795982938865
   },
   "3214433027": {
-   "n": 2,
-   "vu": 1796079514716
+   "n": 3,
+   "vu": 1796080401142
   },
   "3214447713": {
    "n": 4,
@@ -56965,9 +56990,9 @@
  },
  "bilan": {
   "depuis": 1796078369922,
-  "passages": 20,
-  "nouvelles": 26,
-  "marque": 5,
+  "passages": 35,
+  "nouvelles": 38,
+  "marque": 8,
   "etat": 1,
   "prix": 0,
   "accessoire": 0,
@@ -56976,8 +57001,8 @@
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 3,
-  "sansCote": 12,
-  "chere": 3,
+  "sansCote": 20,
+  "chere": 4,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

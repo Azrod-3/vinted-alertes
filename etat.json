@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11018616258",
-  "11018607706",
-  "11018617347",
-  "11018617592",
-  "11018616898",
-  "11018615673",
-  "11018617611",
-  "11018616175",
-  "11018612900",
   "11018610390",
   "11018610562",
   "11018603249",
@@ -3999,7 +3990,16 @@
   "11028672807",
   "11028672282",
   "11028671423",
-  "11028681329"
+  "11028681329",
+  "11028693934",
+  "11028693774",
+  "11028692501",
+  "11028706013",
+  "11028702309",
+  "11028710835",
+  "11026278276",
+  "11028718203",
+  "11028718516"
  ],
  "cotes": {
   "marque:fossil": {
@@ -6854,13 +6854,6 @@
    ],
    "niveau": "marque",
    "lissee": true
-  },
-  "modele:perseo assegnato perfettamente|2": {
-   "date": 1795842500306,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:citizen gmt carica|2": {
    "date": 1795846119967,
@@ -16001,19 +15994,15 @@
    "niveau": "modèle"
   },
   "marque:doxa": {
-   "date": 1795910325270,
+   "date": 1796016077677,
    "mediane": 160,
    "echantillon": 63,
-   "dispersion": 0.31,
+   "dispersion": 0.34,
    "fourchette": [
-    50,
-    300
+    100,
+    275
    ],
    "exemples": [
-    {
-     "id": 10849921660,
-     "prix": 160
-    },
     {
      "id": 8000731499,
      "prix": 160
@@ -16023,11 +16012,16 @@
      "prix": 160
     },
     {
-     "id": 10058904849,
+     "id": 10849921660,
+     "prix": 160
+    },
+    {
+     "id": 10325097010,
      "prix": 160
     }
    ],
-   "niveau": "marque"
+   "niveau": "marque",
+   "lissee": true
   },
   "modele:timex diver metres|1": {
    "date": 1795910838624,
@@ -28231,6 +28225,42 @@
    "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:longines automatico|2": {
+   "date": 1796015433841,
+   "mediane": 379,
+   "echantillon": 29,
+   "dispersion": 1.12,
+   "fourchette": [
+    110,
+    1199
+   ],
+   "exemples": [
+    {
+     "id": 10571252363,
+     "prix": 379
+    },
+    {
+     "id": 10950094340,
+     "prix": 399
+    },
+    {
+     "id": 10941455752,
+     "prix": 339
+    },
+    {
+     "id": 11019482602,
+     "prix": 449
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:rolex datejust ardoise|2": {
+   "date": 1796016077001,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -28367,8 +28397,8 @@
    "vu": 1795950739120
   },
   "1087250": {
-   "n": 8,
-   "vu": 1796012202675
+   "n": 9,
+   "vu": 1796015690827
   },
   "1140680": {
    "n": 6,
@@ -117807,8 +117837,8 @@
    "vu": 1795340335871
   },
   "285716320": {
-   "n": 25,
-   "vu": 1796013883089
+   "n": 26,
+   "vu": 1796015819347
   },
   "285728781": {
    "n": 8,
@@ -124415,8 +124445,8 @@
    "vu": 1793944002359
   },
   "312441294": {
-   "n": 18,
-   "vu": 1795881924334
+   "n": 19,
+   "vu": 1796016076426
   },
   "312443512": {
    "n": 2,
@@ -126049,6 +126079,10 @@
   "3123830062": {
    "n": 15,
    "vu": 1794731939832
+  },
+  "3123830079": {
+   "n": 3,
+   "vu": 1796016076426
   },
   "3123851322": {
    "n": 17,
@@ -168408,20 +168442,20 @@
   }
  },
  "bilan": {
-  "depuis": 1796012203460,
-  "passages": 70,
-  "nouvelles": 29,
-  "marque": 18,
+  "depuis": 1796015819347,
+  "passages": 7,
+  "nouvelles": 3,
+  "marque": 0,
   "etat": 0,
   "prix": 0,
-  "accessoire": 1,
+  "accessoire": 0,
   "lot": 0,
-  "fausse": 2,
+  "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 4,
+  "vendeurSpecialise": 1,
   "sansCote": 0,
-  "chere": 4,
+  "chere": 2,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
@@ -168430,17 +168464,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 10991582884,
-   "titre": "Orologio Vintage Tissot PR 100 Acciaio Swiss Made (25 mm)",
-   "prix": 85,
-   "cote": 175,
-   "score": 61,
-   "lien": "https://www.vinted.fr/items/10991582884-orologio-vintage-tissot-pr-100-acciaio-swiss-made-25-mm",
-   "date": 1795798225794,
-   "statut": "en vente",
-   "verifieA": 1795801844090
-  },
   {
    "id": 10991250765,
    "titre": "Q&Q Solar Divers Watches",
@@ -171729,6 +171752,16 @@
    "date": 1796001381507,
    "statut": "en vente",
    "verifieA": 1796004984033
+  },
+  {
+   "id": 11028693774,
+   "titre": "Reloj automático",
+   "prix": 130,
+   "cote": 379,
+   "score": 80,
+   "lien": "https://www.vinted.fr/items/11028693774-reloj-automatico",
+   "date": 1796015434433,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-11-29"

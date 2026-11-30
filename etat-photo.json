@@ -1,35 +1,5 @@
 {
  "vues": [
-  "11008533076",
-  "11008522445",
-  "11008559898",
-  "11008561032",
-  "11008553806",
-  "11008555149",
-  "11008552744",
-  "11008568458",
-  "11008555858",
-  "11008542379",
-  "11008572639",
-  "11008575549",
-  "11008594192",
-  "11008602155",
-  "11008610177",
-  "11008595008",
-  "11008634554",
-  "11008637663",
-  "11008668200",
-  "11008665283",
-  "11008662992",
-  "11008659522",
-  "11008658595",
-  "11008660719",
-  "11008651223",
-  "11008661063",
-  "11008660863",
-  "11008658881",
-  "11008644049",
-  "11008650499",
   "11008693433",
   "11008688527",
   "11008682459",
@@ -3999,7 +3969,37 @@
   "11030483328",
   "11030479719",
   "11030488103",
-  "11030484498"
+  "11030484498",
+  "11030512852",
+  "11030491504",
+  "11030528196",
+  "11030520451",
+  "11030513326",
+  "11030519213",
+  "11030521106",
+  "11030554423",
+  "11030552375",
+  "11030545166",
+  "11030548451",
+  "11030547625",
+  "11030577166",
+  "11030576650",
+  "11030576382",
+  "11030574500",
+  "11030602767",
+  "11030599220",
+  "11030588717",
+  "11030584891",
+  "11030604433",
+  "11030600147",
+  "11030585934",
+  "11030622319",
+  "11030614026",
+  "11030647288",
+  "11030642277",
+  "11030641267",
+  "11030623077",
+  "11030639151"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -37073,6 +37073,167 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:kodak fz45 pixpro|2@3075": {
+   "date": 1796035046068,
+   "mediane": 100,
+   "echantillon": 38,
+   "dispersion": 0.2,
+   "fourchette": [
+    70,
+    140
+   ],
+   "exemples": [
+    {
+     "id": 10992065660,
+     "prix": 100
+    },
+    {
+     "id": 10341071240,
+     "prix": 100
+    },
+    {
+     "id": 10910348155,
+     "prix": 100
+    },
+    {
+     "id": 10751852569,
+     "prix": 100
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:fujifilm 150 finepix|2@3075": {
+   "date": 1796035046756,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:voigtlander bessy annees|2@3076": {
+   "date": 1796035047658,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:rollei mini retro|4@3075": {
+   "date": 1796035175333,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon l18 camara|1@3075": {
+   "date": 1796035303213,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon cartouche papier|4@3075": {
+   "date": 1796035304034,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus fe 190 camara|2@3075": {
+   "date": 1796035430940,
+   "mediane": 55,
+   "echantillon": 3,
+   "dispersion": null,
+   "fourchette": [
+    48,
+    80
+   ],
+   "exemples": [
+    {
+     "id": 10904991703,
+     "prix": 55
+    },
+    {
+     "id": 11030602767,
+     "prix": 48
+    },
+    {
+     "id": 8862034906,
+     "prix": 80
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:olympus af 1 80er|2@3076": {
+   "date": 1796035432488,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a230 alpha|2@3075": {
+   "date": 1796035686036,
+   "mediane": 110,
+   "echantillon": 30,
+   "dispersion": 0.54,
+   "fourchette": [
+    50,
+    220
+   ],
+   "exemples": [
+    {
+     "id": 11027543615,
+     "prix": 100
+    },
+    {
+     "id": 9986346322,
+     "prix": 120
+    },
+    {
+     "id": 10165873356,
+     "prix": 120
+    },
+    {
+     "id": 6710333501,
+     "prix": 100
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:nikon l10 coolpix|1@3075": {
+   "date": 1796035686904,
+   "mediane": 35,
+   "echantillon": 47,
+   "dispersion": 0.6,
+   "fourchette": [
+    10,
+    59.99
+   ],
+   "exemples": [
+    {
+     "id": 9884259452,
+     "prix": 35
+    },
+    {
+     "id": 10236521119,
+     "prix": 35
+    },
+    {
+     "id": 10096485440,
+     "prix": 35
+    },
+    {
+     "id": 10037117808,
+     "prix": 35
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:fujifilm antigua camara|2@3076": {
+   "date": 1796035687559,
+   "mediane": null,
+   "echantillon": 2,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -43111,6 +43272,10 @@
   "58180319": {
    "n": 2,
    "vu": 1795436343929
+  },
+  "58198308": {
+   "n": 2,
+   "vu": 1796035685301
   },
   "58210944": {
    "n": 3,
@@ -49529,8 +49694,8 @@
    "vu": 1794314836959
   },
   "189438290": {
-   "n": 2,
-   "vu": 1794398373380
+   "n": 3,
+   "vu": 1796035430161
   },
   "189486641": {
    "n": 4,
@@ -56685,8 +56850,8 @@
    "vu": 1794152870159
   },
   "3150476493": {
-   "n": 2,
-   "vu": 1793967949915
+   "n": 6,
+   "vu": 1796035558963
   },
   "3150506190": {
    "n": 3,
@@ -59361,8 +59526,8 @@
    "vu": 1795415731281
   },
   "3194691106": {
-   "n": 23,
-   "vu": 1796034789461
+   "n": 24,
+   "vu": 1796034919187
   },
   "3194691564": {
    "n": 35,
@@ -60575,6 +60740,10 @@
   "3207664745": {
    "n": 5,
    "vu": 1795888595369
+  },
+  "3207850719": {
+   "n": 2,
+   "vu": 1796035430161
   },
   "3207857163": {
    "n": 4,
@@ -61791,23 +61960,23 @@
  },
  "bilan": {
   "depuis": 1796032543290,
-  "passages": 35,
-  "nouvelles": 107,
-  "marque": 23,
+  "passages": 50,
+  "nouvelles": 137,
+  "marque": 29,
   "etat": 3,
-  "prix": 4,
+  "prix": 5,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 12,
-  "sansCote": 41,
-  "chere": 20,
-  "description": 1,
+  "sansCote": 55,
+  "chere": 26,
+  "description": 2,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 3
+  "alertes": 5
  },
  "panne": null,
  "panneDebut": null,
@@ -64436,6 +64605,26 @@
    "score": 56,
    "lien": "https://www.vinted.fr/items/11030221699-olympus-pen-lite-e-pl3-systemkamera-blitz-3-akkus-ladegerat",
    "date": 1796033253697,
+   "statut": null
+  },
+  {
+   "id": 11030552375,
+   "titre": "Mini Fotocamera Digitale Retrò Rollei (Nera/Argento) - Nuova in confezione",
+   "prix": 33,
+   "cote": null,
+   "score": 25,
+   "lien": "https://www.vinted.fr/items/11030552375-mini-fotocamera-digitale-retro-rollei-neraargento-nuova-in-confezione",
+   "date": 1796035176188,
+   "statut": null
+  },
+  {
+   "id": 11030599220,
+   "titre": "Canon eos 1100D",
+   "prix": 50,
+   "cote": 120,
+   "score": 64,
+   "lien": "https://www.vinted.fr/items/11030599220-canon-eos-1100d",
+   "date": 1796035432611,
    "statut": null
   }
  ],

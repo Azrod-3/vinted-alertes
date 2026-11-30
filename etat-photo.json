@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11005698086",
-  "11005762384",
-  "11005751734",
-  "11005758862",
   "11005753298",
   "11005749635",
   "11005743387",
@@ -3999,7 +3995,11 @@
   "11027526475",
   "11027525641",
   "11027543615",
-  "11027544544"
+  "11027544544",
+  "11027592297",
+  "11027589242",
+  "11027619117",
+  "11027636971"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -36064,6 +36064,35 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:olympus om 40|1@3076": {
+   "date": 1796001154823,
+   "mediane": 125,
+   "echantillon": 15,
+   "dispersion": 0.57,
+   "fourchette": [
+    49,
+    250
+   ],
+   "exemples": [
+    {
+     "id": 8721915978,
+     "prix": 125
+    },
+    {
+     "id": 8227979898,
+     "prix": 129
+    },
+    {
+     "id": 10632190210,
+     "prix": 140
+    },
+    {
+     "id": 10227976543,
+     "prix": 100
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -58252,8 +58281,8 @@
    "vu": 1795733760930
   },
   "3194703532": {
-   "n": 5,
-   "vu": 1796000011069
+   "n": 7,
+   "vu": 1796001533925
   },
   "3194778376": {
    "n": 2,
@@ -60646,9 +60675,9 @@
  },
  "bilan": {
   "depuis": 1795997350075,
-  "passages": 53,
-  "nouvelles": 29,
-  "marque": 1,
+  "passages": 68,
+  "nouvelles": 33,
+  "marque": 2,
   "etat": 0,
   "prix": 3,
   "accessoire": 0,
@@ -60656,13 +60685,13 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 1,
-  "sansCote": 13,
+  "vendeurSpecialise": 2,
+  "sansCote": 14,
   "chere": 10,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 1
+  "alertes": 2
  },
  "panne": null,
  "panneDebut": null,
@@ -63227,6 +63256,16 @@
    "score": 79,
    "lien": "https://www.vinted.fr/items/11027264671-yashica-mat",
    "date": 1795998112808,
+   "statut": null
+  },
+  {
+   "id": 11027589242,
+   "titre": "Olympus OM-40",
+   "prix": 49,
+   "cote": 125,
+   "score": 63,
+   "lien": "https://www.vinted.fr/items/11027589242-olympus-om-40",
+   "date": 1796001155566,
    "statut": null
   }
  ],

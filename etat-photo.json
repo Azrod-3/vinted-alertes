@@ -1,18 +1,5 @@
 {
  "vues": [
-  "11014673044",
-  "11014612773",
-  "11014709968",
-  "11014694931",
-  "11014645012",
-  "11014745175",
-  "11014738269",
-  "11014732907",
-  "11014730502",
-  "11014730019",
-  "11014724104",
-  "11014728068",
-  "11014717124",
   "11014718773",
   "11014736340",
   "11014717737",
@@ -3999,7 +3986,20 @@
   "11040032822",
   "11040036416",
   "11040057795",
-  "11040059949"
+  "11040059949",
+  "11040070549",
+  "11040066373",
+  "11040065514",
+  "11040095702",
+  "11040084035",
+  "11040106281",
+  "11040105875",
+  "11040111090",
+  "11040116305",
+  "11040129664",
+  "11040131568",
+  "11040158766",
+  "11040176817"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6722,107 +6722,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:kodak camara|4@3075": {
-   "date": 1795907982489,
-   "mediane": 75,
-   "echantillon": 21,
-   "dispersion": 0.53,
-   "fourchette": [
-    30,
-    168
-   ],
-   "exemples": [
-    {
-     "id": 10348556010,
-     "prix": 75
-    },
-    {
-     "id": 10950398718,
-     "prix": 75
-    },
-    {
-     "id": 9862038982,
-     "prix": 74
-    },
-    {
-     "id": 10693482171,
-     "prix": 80
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:nikon p500 maquina|2@3075": {
-   "date": 1795908362706,
-   "mediane": null,
-   "echantillon": 2,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:samsung bp 1030 batterie|2@3075": {
-   "date": 1795908364264,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak instamatic|1@3076": {
-   "date": 1795908493000,
-   "mediane": 10,
-   "echantillon": 63,
-   "dispersion": 0.89,
-   "fourchette": [
-    3,
-    30
-   ],
-   "exemples": [
-    {
-     "id": 10983707509,
-     "prix": 10
-    },
-    {
-     "id": 10988070455,
-     "prix": 10
-    },
-    {
-     "id": 10836082725,
-     "prix": 10
-    },
-    {
-     "id": 10968314069,
-     "prix": 10
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:nikon s210|2@3075": {
-   "date": 1795908620110,
-   "mediane": 65,
-   "echantillon": 53,
-   "dispersion": 0.48,
-   "fourchette": [
-    24.99,
-    130
-   ],
-   "exemples": [
-    {
-     "id": 10781016358,
-     "prix": 65
-    },
-    {
-     "id": 10984179602,
-     "prix": 65
-    },
-    {
-     "id": 10109141027,
-     "prix": 65
-    },
-    {
-     "id": 10124766668,
-     "prix": 69
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:panasonic camara lumix|2@3075": {
    "date": 1795909127588,
@@ -31924,6 +31823,92 @@
    "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:samsung dsc p41 koop|2@3075": {
+   "date": 1796080658767,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:samsung s760 koop|2@3075": {
+   "date": 1796080785791,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:pentax s40 koop|1@3075": {
+   "date": 1796080786480,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak m753 koop|2@3075": {
+   "date": 1796080913617,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon v1|1@3075": {
+   "date": 1796081166747,
+   "mediane": 170,
+   "echantillon": 17,
+   "dispersion": 0.47,
+   "fourchette": [
+    52,
+    300
+   ],
+   "exemples": [
+    {
+     "id": 10048148065,
+     "prix": 170
+    },
+    {
+     "id": 9565081595,
+     "prix": 170
+    },
+    {
+     "id": 10627804322,
+     "prix": 155
+    },
+    {
+     "id": 10231198988,
+     "prix": 185
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:kodak az255 pixpro|2@3075": {
+   "date": 1796081421331,
+   "mediane": 120,
+   "echantillon": 56,
+   "dispersion": 0.46,
+   "fourchette": [
+    60,
+    210
+   ],
+   "exemples": [
+    {
+     "id": 10998978280,
+     "prix": 120
+    },
+    {
+     "id": 10989073221,
+     "prix": 120
+    },
+    {
+     "id": 8214167150,
+     "prix": 120
+    },
+    {
+     "id": 8550972157,
+     "prix": 120
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -43060,8 +43045,8 @@
    "vu": 1793640157291
   },
   "146844609": {
-   "n": 2,
-   "vu": 1795293238101
+   "n": 3,
+   "vu": 1796081166066
   },
   "146859344": {
    "n": 2,
@@ -47136,8 +47121,8 @@
    "vu": 1795735629846
   },
   "254725373": {
-   "n": 31,
-   "vu": 1796077860365
+   "n": 32,
+   "vu": 1796080658068
   },
   "254742583": {
    "n": 5,
@@ -48232,8 +48217,8 @@
    "vu": 1795195180508
   },
   "273068659": {
-   "n": 2,
-   "vu": 1796080529712
+   "n": 7,
+   "vu": 1796081039852
   },
   "273077474": {
    "n": 2,
@@ -56990,9 +56975,9 @@
  },
  "bilan": {
   "depuis": 1796078369922,
-  "passages": 35,
-  "nouvelles": 38,
-  "marque": 8,
+  "passages": 50,
+  "nouvelles": 51,
+  "marque": 11,
   "etat": 1,
   "prix": 0,
   "accessoire": 0,
@@ -57000,13 +56985,13 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 3,
-  "sansCote": 20,
-  "chere": 4,
+  "vendeurSpecialise": 5,
+  "sansCote": 26,
+  "chere": 5,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -59474,6 +59459,16 @@
    "date": 1796073765065,
    "statut": "en vente",
    "verifieA": 1796077414385
+  },
+  {
+   "id": 11040129664,
+   "titre": "Nikon 1 V1 10",
+   "prix": 75,
+   "cote": 170,
+   "score": 61,
+   "lien": "https://www.vinted.fr/items/11040129664-nikon-1-v1-10",
+   "date": 1796081167539,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-11-30"

@@ -1,18 +1,5 @@
 {
  "vues": [
-  "11018576794",
-  "11018655359",
-  "11018660001",
-  "11018652489",
-  "11018645365",
-  "11018652827",
-  "11018655949",
-  "11018619440",
-  "11018653889",
-  "11018652374",
-  "11018646503",
-  "11018647315",
-  "11018629148",
   "11018190222",
   "11018642204",
   "11018638905",
@@ -3999,7 +3986,20 @@
   "11028794446",
   "11028793486",
   "11028802076",
-  "10917961462"
+  "10917961462",
+  "11028807239",
+  "11028806724",
+  "11028808195",
+  "11028824436",
+  "11028830837",
+  "11028829128",
+  "10992060675",
+  "10992207968",
+  "10992129739",
+  "11028840954",
+  "11028838810",
+  "11028838500",
+  "10992132977"
  ],
  "cotes": {
   "marque:fossil": {
@@ -28311,6 +28311,35 @@
    "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:rolex datejust dial|2": {
+   "date": 1796018661592,
+   "mediane": 5550,
+   "echantillon": 20,
+   "dispersion": 0.3,
+   "fourchette": [
+    1600,
+    8500
+   ],
+   "exemples": [
+    {
+     "id": 7614686098,
+     "prix": 5600
+    },
+    {
+     "id": 5206135161,
+     "prix": 5500
+    },
+    {
+     "id": 10340693990,
+     "prix": 5650
+    },
+    {
+     "id": 4859434088,
+     "prix": 5450
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -28447,8 +28476,8 @@
    "vu": 1795950739120
   },
   "1087250": {
-   "n": 9,
-   "vu": 1796015690827
+   "n": 10,
+   "vu": 1796018791316
   },
   "1140680": {
    "n": 6,
@@ -43615,8 +43644,8 @@
    "vu": 1795859028793
   },
   "39830592": {
-   "n": 98,
-   "vu": 1795967541055
+   "n": 99,
+   "vu": 1796018791316
   },
   "39831290": {
    "n": 16,
@@ -70542,6 +70571,10 @@
    "n": 10,
    "vu": 1793633350698
   },
+  "89491364": {
+   "n": 2,
+   "vu": 1796018660894
+  },
   "89535431": {
    "n": 6,
    "vu": 1793633350698
@@ -87495,8 +87528,8 @@
    "vu": 1795281075535
   },
   "164585520": {
-   "n": 2,
-   "vu": 1796017756267
+   "n": 3,
+   "vu": 1796018015996
   },
   "164666477": {
    "n": 8,
@@ -134547,8 +134580,8 @@
    "vu": 1794770276702
   },
   "3147537912": {
-   "n": 3,
-   "vu": 1794822744369
+   "n": 4,
+   "vu": 1796018791316
   },
   "3147549868": {
    "n": 2,
@@ -139303,8 +139336,8 @@
    "vu": 1795131268122
   },
   "3159785186": {
-   "n": 6,
-   "vu": 1796016595942
+   "n": 7,
+   "vu": 1796018402957
   },
   "3159791175": {
    "n": 8,
@@ -157691,8 +157724,8 @@
    "vu": 1795297298771
   },
   "3197316812": {
-   "n": 26,
-   "vu": 1795852351791
+   "n": 27,
+   "vu": 1796018532128
   },
   "3197319263": {
    "n": 2,
@@ -166411,8 +166444,8 @@
    "vu": 1795556737021
   },
   "3215434564": {
-   "n": 3,
-   "vu": 1795961222401
+   "n": 4,
+   "vu": 1796018145580
   },
   "3215442717": {
    "n": 3,
@@ -168497,60 +168530,27 @@
  },
  "bilan": {
   "depuis": 1796015819347,
-  "passages": 50,
-  "nouvelles": 32,
-  "marque": 19,
-  "etat": 0,
-  "prix": 0,
+  "passages": 71,
+  "nouvelles": 45,
+  "marque": 23,
+  "etat": 1,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
-  "fausse": 0,
+  "fausse": 2,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 5,
+  "vendeurSpecialise": 6,
   "sansCote": 1,
-  "chere": 6,
+  "chere": 7,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 3
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 10991250765,
-   "titre": "Q&Q Solar Divers Watches",
-   "prix": 15,
-   "cote": 152,
-   "score": 70,
-   "lien": "https://www.vinted.fr/items/10991250765-qq-solar-divers-watches",
-   "date": 1795798490004,
-   "statut": "retiree",
-   "verifieA": 1795802103788
-  },
-  {
-   "id": 10991752438,
-   "titre": "Orologio vintage Heineken",
-   "prix": 50,
-   "cote": 149,
-   "score": 72,
-   "lien": "https://www.vinted.fr/items/10991752438-orologio-vintage-heineken",
-   "date": 1795799144430,
-   "statut": "en vente",
-   "verifieA": 1795802756065
-  },
-  {
-   "id": 10991836670,
-   "titre": "Bell and ross 123 vintage",
-   "prix": 830,
-   "cote": 1295,
-   "score": 72,
-   "lien": "https://www.vinted.fr/items/10991836670-bell-and-ross-123-vintage",
-   "date": 1795799536307,
-   "statut": "en vente",
-   "verifieA": 1795803150937
-  },
   {
    "id": 10991882560,
    "titre": "Orologio Kienzle Sport 2",
@@ -171815,6 +171815,36 @@
    "score": 80,
    "lien": "https://www.vinted.fr/items/11028693774-reloj-automatico",
    "date": 1796015434433,
+   "statut": null
+  },
+  {
+   "id": 11028807239,
+   "titre": "Reloj automático",
+   "prix": 130,
+   "cote": 379,
+   "score": 78,
+   "lien": "https://www.vinted.fr/items/11028807239-reloj-automatico",
+   "date": 1796018016684,
+   "statut": null
+  },
+  {
+   "id": 11028808195,
+   "titre": "Tudor Black Bay 36, cadran argent, acier, modèle Smiley",
+   "prix": 2000,
+   "cote": 2875,
+   "score": 69,
+   "lien": "https://www.vinted.fr/items/11028808195-tudor-black-bay-36-cadran-argent-acier-modele-smiley",
+   "date": 1796018146250,
+   "statut": null
+  },
+  {
+   "id": 10992060675,
+   "titre": "Rolex datejust dial originale uae Falcon logo",
+   "prix": 1600,
+   "cote": 5550,
+   "score": 97,
+   "lien": "https://www.vinted.fr/items/10992060675-rolex-datejust-dial-originale-uae-falcon-logo",
+   "date": 1796018662312,
    "statut": null
   }
  ],

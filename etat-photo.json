@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11005786823",
-  "11005778149",
-  "11005771956",
-  "11005767285",
   "11005769119",
   "11005770130",
   "11005780302",
@@ -3999,7 +3995,11 @@
   "11027847376",
   "11027868584",
   "11019411687",
-  "11028001358"
+  "11028001358",
+  "11028155461",
+  "11028161465",
+  "10995966246",
+  "11028192999"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -14519,9 +14519,9 @@
    "niveau": "modèle"
   },
   "marque:zeiss ikon@3076": {
-   "date": 1795884159186,
+   "date": 1796006976266,
    "mediane": null,
-   "echantillon": 3,
+   "echantillon": 4,
    "dispersion": null,
    "niveau": "marque"
   },
@@ -36072,6 +36072,42 @@
     {
      "id": 10484738038,
      "prix": 75
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:zeiss ikon fotometro ikophot|1@3076": {
+   "date": 1796006976954,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon objetivo|1@3076": {
+   "date": 1796007104587,
+   "mediane": 41,
+   "echantillon": 14,
+   "dispersion": 1.23,
+   "fourchette": [
+    20,
+    97
+   ],
+   "exemples": [
+    {
+     "id": 7641458508,
+     "prix": 41
+    },
+    {
+     "id": 10741920892,
+     "prix": 40
+    },
+    {
+     "id": 8863311902,
+     "prix": 45
+    },
+    {
+     "id": 7501124557,
+     "prix": 35
     }
    ],
    "niveau": "modèle"
@@ -58374,6 +58410,10 @@
    "n": 50,
    "vu": 1795899367443
   },
+  "3196330639": {
+   "n": 2,
+   "vu": 1796007357042
+  },
   "3196355961": {
    "n": 2,
    "vu": 1794439589844
@@ -60661,8 +60701,8 @@
  },
  "bilan": {
   "depuis": 1796004571165,
-  "passages": 29,
-  "nouvelles": 2,
+  "passages": 44,
+  "nouvelles": 6,
   "marque": 1,
   "etat": 0,
   "prix": 0,
@@ -60672,12 +60712,12 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
-  "chere": 1,
+  "sansCote": 2,
+  "chere": 2,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -63244,6 +63284,16 @@
    "date": 1796002041843,
    "statut": "en vente",
    "verifieA": 1796005648224
+  },
+  {
+   "id": 11028155461,
+   "titre": "Fotómetro Vintage Zeiss Ikon Ikophot - Exposímetro",
+   "prix": 30,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11028155461-fotometro-vintage-zeiss-ikon-ikophot-exposimetro",
+   "date": 1796006977636,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-11-29"

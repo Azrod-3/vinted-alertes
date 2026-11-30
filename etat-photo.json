@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11005746811",
-  "11005749290",
   "11005786823",
   "11005778149",
   "11005771956",
@@ -3999,7 +3997,9 @@
   "11027807087",
   "11027824424",
   "11027847376",
-  "11027868584"
+  "11027868584",
+  "11019411687",
+  "11028001358"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -36050,6 +36050,31 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:yashica f 2 8 tested|2@3076": {
+   "date": 1796005077631,
+   "mediane": 65,
+   "echantillon": 3,
+   "dispersion": null,
+   "fourchette": [
+    55,
+    75
+   ],
+   "exemples": [
+    {
+     "id": 10484763105,
+     "prix": 65
+    },
+    {
+     "id": 11019411687,
+     "prix": 55
+    },
+    {
+     "id": 10484738038,
+     "prix": 75
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -60635,39 +60660,28 @@
   }
  },
  "bilan": {
-  "depuis": 1795997350075,
-  "passages": 113,
-  "nouvelles": 40,
-  "marque": 3,
+  "depuis": 1796004571165,
+  "passages": 14,
+  "nouvelles": 2,
+  "marque": 1,
   "etat": 0,
-  "prix": 4,
+  "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 2,
-  "sansCote": 17,
-  "chere": 11,
+  "vendeurSpecialise": 0,
+  "sansCote": 0,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 3
+  "alertes": 0
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 10934782690,
-   "titre": "Canon \"Canonet QL19\"- 1:1,9/45mm del 1965",
-   "prix": 35,
-   "cote": 150,
-   "score": 72,
-   "lien": "https://www.vinted.fr/items/10934782690-canon-canonet-ql19-11945mm-del-1965",
-   "date": 1795400600647,
-   "statut": "en vente",
-   "verifieA": 1795405224082
-  },
   {
    "id": 10934814484,
    "titre": "Nikon s 3300",
@@ -63228,7 +63242,8 @@
    "score": 63,
    "lien": "https://www.vinted.fr/items/11027589242-olympus-om-40",
    "date": 1796001155566,
-   "statut": null
+   "statut": "retiree",
+   "verifieA": 1796004760809
   },
   {
    "id": 11027683039,

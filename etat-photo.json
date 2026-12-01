@@ -1,12 +1,5 @@
 {
  "vues": [
-  "11022215962",
-  "11022207552",
-  "11022216175",
-  "11022235057",
-  "11022210201",
-  "11022209418",
-  "11022203837",
   "11022284464",
   "11022277484",
   "11022259553",
@@ -3999,7 +3992,14 @@
   "11046352603",
   "11046365838",
   "11046371645",
-  "11046354580"
+  "11046354580",
+  "11046385984",
+  "11046384944",
+  "11046383496",
+  "11046384679",
+  "11046382353",
+  "11046392072",
+  "11046383619"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -27624,6 +27624,129 @@
     {
      "id": 9266139636,
      "prix": 65
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:nikon s3500 coolpix|2@3075": {
+   "date": 1796135619035,
+   "mediane": 110,
+   "echantillon": 72,
+   "dispersion": 0.36,
+   "fourchette": [
+    45,
+    180
+   ],
+   "exemples": [
+    {
+     "id": 10954883994,
+     "prix": 110
+    },
+    {
+     "id": 10756680466,
+     "prix": 109.99
+    },
+    {
+     "id": 10359077916,
+     "prix": 109.9
+    },
+    {
+     "id": 10772482362,
+     "prix": 104.99
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:pentax e30 optio|4@3075": {
+   "date": 1796135620649,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic fz7 lumix|2@3075": {
+   "date": 1796135621677,
+   "mediane": 45,
+   "echantillon": 63,
+   "dispersion": 0.56,
+   "fourchette": [
+    19,
+    82
+   ],
+   "exemples": [
+    {
+     "id": 10949987674,
+     "prix": 45
+    },
+    {
+     "id": 10921985078,
+     "prix": 45
+    },
+    {
+     "id": 8039665268,
+     "prix": 45
+    },
+    {
+     "id": 10766272334,
+     "prix": 45
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:zenit maquina analogica|2@3076": {
+   "date": 1796135622421,
+   "mediane": 75,
+   "echantillon": 7,
+   "dispersion": 0.8,
+   "fourchette": [
+    35,
+    159
+   ],
+   "exemples": [
+    {
+     "id": 10156228719,
+     "prix": 75
+    },
+    {
+     "id": 5407255242,
+     "prix": 85
+    },
+    {
+     "id": 9612748677,
+     "prix": 50
+    },
+    {
+     "id": 11046392072,
+     "prix": 40
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:nikon f65 nikkor|2@3076": {
+   "date": 1796135623184,
+   "mediane": 60,
+   "echantillon": 18,
+   "dispersion": 0.42,
+   "fourchette": [
+    35,
+    92
+   ],
+   "exemples": [
+    {
+     "id": 7804087978,
+     "prix": 60
+    },
+    {
+     "id": 9617916823,
+     "prix": 60
+    },
+    {
+     "id": 9741864440,
+     "prix": 59
+    },
+    {
+     "id": 10733743422,
+     "prix": 55
     }
    ],
    "niveau": "modèle"
@@ -52951,8 +53074,8 @@
    "vu": 1795998239040
   },
   "3222126577": {
-   "n": 2,
-   "vu": 1796134973325
+   "n": 3,
+   "vu": 1796135618321
   },
   "3222530003": {
    "n": 2,
@@ -52973,8 +53096,8 @@
  },
  "bilan": {
   "depuis": 1796132147321,
-  "passages": 52,
-  "nouvelles": 165,
+  "passages": 54,
+  "nouvelles": 172,
   "marque": 24,
   "etat": 6,
   "prix": 13,
@@ -52984,12 +53107,12 @@
   "imitation": 0,
   "pro": 10,
   "vendeurSpecialise": 12,
-  "sansCote": 61,
-  "chere": 33,
+  "sansCote": 64,
+  "chere": 36,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 2
+  "alertes": 3
  },
  "panne": null,
  "panneDebut": null,
@@ -55442,6 +55565,16 @@
    "score": 67,
    "lien": "https://www.vinted.fr/items/11046132281-canon-eos-550-d-boitier-seul",
    "date": 1796134461315,
+   "statut": null
+  },
+  {
+   "id": 11046385984,
+   "titre": "Nikon coolpix S3500",
+   "prix": 45,
+   "cote": 110,
+   "score": 65,
+   "lien": "https://www.vinted.fr/items/11046385984-nikon-coolpix-s3500",
+   "date": 1796135623429,
    "statut": null
   }
  ],

@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11030516939",
-  "11030515892",
-  "11030502615",
-  "11030512383",
-  "11030507570",
   "11030510587",
   "11030510124",
   "11030509656",
@@ -3999,7 +3994,12 @@
   "11044178262",
   "11042852259",
   "11042803636",
-  "11043436119"
+  "11043436119",
+  "11043264349",
+  "11042531455",
+  "11041994099",
+  "11044060195",
+  "11043473639"
  ],
  "cotes": {
   "marque:fossil": {
@@ -5364,36 +5364,6 @@
     {
      "id": 10745294422,
      "prix": 135
-    }
-   ],
-   "niveau": "modèle",
-   "lissee": true
-  },
-  "modele:fossil horloge|2": {
-   "date": 1795955171283,
-   "mediane": 24,
-   "echantillon": 56,
-   "dispersion": 0.2,
-   "fourchette": [
-    10,
-    46.2
-   ],
-   "exemples": [
-    {
-     "id": 10920554049,
-     "prix": 24
-    },
-    {
-     "id": 9957685930,
-     "prix": 24.99
-    },
-    {
-     "id": 10998698100,
-     "prix": 25
-    },
-    {
-     "id": 10820580761,
-     "prix": 25
     }
    ],
    "niveau": "modèle",
@@ -6876,296 +6846,6 @@
   },
   "modele:certina 113 4085 25 ungetragen|4": {
    "date": 1796048339709,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fossil automatik|2": {
-   "date": 1795954383888,
-   "mediane": 100,
-   "echantillon": 51,
-   "dispersion": 0.55,
-   "fourchette": [
-    45,
-    230
-   ],
-   "exemples": [
-    {
-     "id": 10436268277,
-     "prix": 100
-    },
-    {
-     "id": 10459905769,
-     "prix": 100
-    },
-    {
-     "id": 11015291919,
-     "prix": 95
-    },
-    {
-     "id": 10330995111,
-     "prix": 95
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:fossil 742206|2": {
-   "date": 1795954384420,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fossil chronogtaph|1": {
-   "date": 1795954385686,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pierre lannier 339a434 hector|1": {
-   "date": 1795954386264,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fossil quadrato giallo|2": {
-   "date": 1795954515668,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:lotus bolsillo|3": {
-   "date": 1795954516337,
-   "mediane": 65,
-   "echantillon": 32,
-   "dispersion": 0.54,
-   "fourchette": [
-    25,
-    150
-   ],
-   "exemples": [
-    {
-     "id": 10843927400,
-     "prix": 65
-    },
-    {
-     "id": 6349342296,
-     "prix": 65
-    },
-    {
-     "id": 10544054227,
-     "prix": 60
-    },
-    {
-     "id": 6963763101,
-     "prix": 60
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:sternglas naos armbanduhr|2": {
-   "date": 1795954516903,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:citizen neu|4": {
-   "date": 1795954518359,
-   "mediane": 199,
-   "echantillon": 9,
-   "dispersion": 0.4,
-   "fourchette": [
-    115,
-    345
-   ],
-   "exemples": [
-    {
-     "id": 11009538714,
-     "prix": 199
-    },
-    {
-     "id": 10732551875,
-     "prix": 200
-    },
-    {
-     "id": 10517818194,
-     "prix": 230
-    },
-    {
-     "id": 11015307520,
-     "prix": 150
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:citizen steel herrenuhr|2": {
-   "date": 1795954647969,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:time force uomo inter|1": {
-   "date": 1795954648524,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pierre lannier 329c439 automatique|2": {
-   "date": 1795954649128,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:tudor geneve|2": {
-   "date": 1795954779029,
-   "mediane": 1890,
-   "echantillon": 3,
-   "dispersion": null,
-   "fourchette": [
-    550,
-    2000
-   ],
-   "exemples": [
-    {
-     "id": 10995911694,
-     "prix": 1890
-    },
-    {
-     "id": 7397791701,
-     "prix": 2000
-    },
-    {
-     "id": 11015389465,
-     "prix": 550
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:briston clubmaster chronographe|2": {
-   "date": 1795954909364,
-   "mediane": 140,
-   "echantillon": 11,
-   "dispersion": 0.57,
-   "fourchette": [
-    90,
-    220
-   ],
-   "exemples": [
-    {
-     "id": 10330694544,
-     "prix": 140
-    },
-    {
-     "id": 5997062858,
-     "prix": 150
-    },
-    {
-     "id": 9379632316,
-     "prix": 129
-    },
-    {
-     "id": 10991264053,
-     "prix": 120
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:tag heuer kirium professional|1": {
-   "date": 1795955038645,
-   "mediane": 389,
-   "echantillon": 6,
-   "dispersion": 0.39,
-   "fourchette": [
-    310,
-    570
-   ],
-   "exemples": [
-    {
-     "id": 10092319422,
-     "prix": 389
-    },
-    {
-     "id": 10747269394,
-     "prix": 389.99
-    },
-    {
-     "id": 11015443823,
-     "prix": 350
-    },
-    {
-     "id": 10840103013,
-     "prix": 310
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:timex t2m467 cronografo|1": {
-   "date": 1795955168627,
-   "mediane": 42,
-   "echantillon": 3,
-   "dispersion": null,
-   "fourchette": [
-    41.5,
-    70
-   ],
-   "exemples": [
-    {
-     "id": 10264432229,
-     "prix": 41.5
-    },
-    {
-     "id": 10176106139,
-     "prix": 41.5
-    },
-    {
-     "id": 11015491095,
-     "prix": 70
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:breil tasca antichoc|2": {
-   "date": 1795955169267,
-   "mediane": null,
-   "echantillon": 2,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:citizen at9030 h820|2": {
-   "date": 1795955169807,
-   "mediane": 250,
-   "echantillon": 3,
-   "dispersion": null,
-   "fourchette": [
-    180,
-    275
-   ],
-   "exemples": [
-    {
-     "id": 6782869027,
-     "prix": 250
-    },
-    {
-     "id": 5890707955,
-     "prix": 275
-    },
-    {
-     "id": 11015491782,
-     "prix": 180
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:invicta 14875 specialty|2": {
-   "date": 1795955170420,
    "mediane": null,
    "echantillon": 1,
    "dispersion": null,
@@ -60147,8 +59827,8 @@
    "vu": 1794415166378
   },
   "78082392": {
-   "n": 10,
-   "vu": 1796126174050
+   "n": 11,
+   "vu": 1796127997240
   },
   "78087838": {
    "n": 2,
@@ -163385,10 +163065,10 @@
  },
  "bilan": {
   "depuis": 1796126192926,
-  "passages": 21,
-  "nouvelles": 8,
-  "marque": 5,
-  "etat": 1,
+  "passages": 43,
+  "nouvelles": 13,
+  "marque": 9,
+  "etat": 2,
   "prix": 1,
   "accessoire": 0,
   "lot": 0,

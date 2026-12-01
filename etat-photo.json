@@ -1,12 +1,5 @@
 {
  "vues": [
-  "11014793984",
-  "11012945877",
-  "11014779081",
-  "11014775915",
-  "11014775513",
-  "11014759292",
-  "11014812228",
   "11014813864",
   "11014800288",
   "11014785622",
@@ -3999,7 +3992,14 @@
   "11040247207",
   "11040254827",
   "11040272691",
-  "11040265375"
+  "11040265375",
+  "11040283820",
+  "11040279135",
+  "11040276855",
+  "11040309821",
+  "11040340002",
+  "11040359050",
+  "11040381016"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6722,64 +6722,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:zenit helios 44m 6 f 2|3@3076": {
-   "date": 1795910015938,
-   "mediane": 58,
-   "echantillon": 6,
-   "dispersion": 0.33,
-   "fourchette": [
-    50,
-    80
-   ],
-   "exemples": [
-    {
-     "id": 10869672791,
-     "prix": 65
-    },
-    {
-     "id": 10725138635,
-     "prix": 50
-    },
-    {
-     "id": 9468521319,
-     "prix": 50
-    },
-    {
-     "id": 7509788059,
-     "prix": 50
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:sony dsc v3 dsc|2@3075": {
-   "date": 1795910143154,
-   "mediane": 89,
-   "echantillon": 15,
-   "dispersion": 0.45,
-   "fourchette": [
-    64.2,
-    150
-   ],
-   "exemples": [
-    {
-     "id": 11000023458,
-     "prix": 89
-    },
-    {
-     "id": 8174633462,
-     "prix": 90
-    },
-    {
-     "id": 10540286237,
-     "prix": 85
-    },
-    {
-     "id": 5997140548,
-     "prix": 85
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:praktica 1000 f 2 8|1@3076": {
    "date": 1795910902964,
@@ -47156,8 +47098,8 @@
    "vu": 1796029402236
   },
   "254622104": {
-   "n": 16,
-   "vu": 1796082310532
+   "n": 17,
+   "vu": 1796082566415
   },
   "254653619": {
    "n": 2,
@@ -52040,8 +51982,8 @@
    "vu": 1795167918868
   },
   "3153149450": {
-   "n": 49,
-   "vu": 1796073891825
+   "n": 50,
+   "vu": 1796083071233
   },
   "3153162991": {
    "n": 2,
@@ -54539,6 +54481,10 @@
    "n": 3,
    "vu": 1794002630495
   },
+  "3194153189": {
+   "n": 2,
+   "vu": 1796083323591
+  },
   "3194161359": {
    "n": 3,
    "vu": 1794297652192
@@ -54948,8 +54894,8 @@
    "vu": 1794844117003
   },
   "3199086622": {
-   "n": 33,
-   "vu": 1795992647185
+   "n": 34,
+   "vu": 1796083449887
   },
   "3199148969": {
    "n": 4,
@@ -57030,18 +56976,18 @@
  },
  "bilan": {
   "depuis": 1796078369922,
-  "passages": 65,
-  "nouvelles": 67,
-  "marque": 14,
+  "passages": 80,
+  "nouvelles": 74,
+  "marque": 16,
   "etat": 1,
-  "prix": 2,
+  "prix": 3,
   "accessoire": 1,
   "lot": 2,
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 8,
-  "sansCote": 29,
+  "vendeurSpecialise": 11,
+  "sansCote": 30,
   "chere": 8,
   "description": 0,
   "scoreFaible": 0,
@@ -57051,50 +56997,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 10947314608,
-   "titre": "fototoestel",
-   "prix": 30,
-   "cote": 155,
-   "score": 61,
-   "lien": "https://www.vinted.fr/items/10947314608-fototoestel",
-   "date": 1795478553381,
-   "statut": "en vente",
-   "verifieA": 1795482185321
-  },
-  {
-   "id": 10946384536,
-   "titre": "Canon EOS 600D (boîtier nu)",
-   "prix": 110,
-   "cote": 179,
-   "score": 51,
-   "lien": "https://www.vinted.fr/items/10946384536-canon-eos-600d-boitier-nu",
-   "date": 1795478553611,
-   "statut": "en vente",
-   "verifieA": 1795482186149
-  },
-  {
-   "id": 10946137468,
-   "titre": "Olympus manual adapter",
-   "prix": 28,
-   "cote": 148,
-   "score": 73,
-   "lien": "https://www.vinted.fr/items/10946137468-olympus-manual-adapter",
-   "date": 1795478640352,
-   "statut": "en vente",
-   "verifieA": 1795482249884
-  },
-  {
-   "id": 10947367497,
-   "titre": "Boîtier reflex Olympus OM10",
-   "prix": 25,
-   "cote": 100,
-   "score": 69,
-   "lien": "https://www.vinted.fr/items/10947367497-boitier-reflex-olympus-om10",
-   "date": 1795478640548,
-   "statut": "retiree",
-   "verifieA": 1795482250658
-  },
   {
    "id": 10946040863,
    "titre": "Minolta SRT100x",

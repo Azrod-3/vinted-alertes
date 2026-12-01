@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11014813864",
-  "11014800288",
-  "11014785622",
-  "11014780139",
   "11014833339",
   "11014829917",
   "10964657434",
@@ -3999,7 +3995,11 @@
   "11040309821",
   "11040340002",
   "11040359050",
-  "11040381016"
+  "11040381016",
+  "11040393320",
+  "11040429617",
+  "11040429623",
+  "11040434102"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6722,38 +6722,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:praktica 1000 f 2 8|1@3076": {
-   "date": 1795910902964,
-   "mediane": 40,
-   "echantillon": 3,
-   "dispersion": null,
-   "fourchette": [
-    30,
-    55
-   ],
-   "exemples": [
-    {
-     "id": 11010073625,
-     "prix": 40
-    },
-    {
-     "id": 10785638668,
-     "prix": 30
-    },
-    {
-     "id": 10835868863,
-     "prix": 55
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:pentax s6 camara|2@3075": {
-   "date": 1795911409022,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:fujifilm t5 solo|2@3075": {
    "date": 1795911916329,
@@ -31898,6 +31866,42 @@
     }
    ],
    "niveau": "modèle"
+  },
+  "modele:fujifilm a610 maquina|4@3075": {
+   "date": 1796083957057,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon camara|2@3076": {
+   "date": 1796083958112,
+   "mediane": 40,
+   "echantillon": 57,
+   "dispersion": 0.88,
+   "fourchette": [
+    10,
+    110
+   ],
+   "exemples": [
+    {
+     "id": 11029743376,
+     "prix": 40
+    },
+    {
+     "id": 10969112061,
+     "prix": 40
+    },
+    {
+     "id": 10975952562,
+     "prix": 40
+    },
+    {
+     "id": 10999562416,
+     "prix": 40
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -56976,9 +56980,9 @@
  },
  "bilan": {
   "depuis": 1796078369922,
-  "passages": 80,
-  "nouvelles": 74,
-  "marque": 16,
+  "passages": 91,
+  "nouvelles": 78,
+  "marque": 17,
   "etat": 1,
   "prix": 3,
   "accessoire": 1,
@@ -56987,8 +56991,8 @@
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 11,
-  "sansCote": 30,
-  "chere": 8,
+  "sansCote": 32,
+  "chere": 9,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
@@ -56997,28 +57001,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 10946040863,
-   "titre": "Minolta SRT100x",
-   "prix": 35,
-   "cote": 95,
-   "score": 60,
-   "lien": "https://www.vinted.fr/items/10946040863-minolta-srt100x",
-   "date": 1795478725767,
-   "statut": "en vente",
-   "verifieA": 1795482379889
-  },
-  {
-   "id": 10944503357,
-   "titre": "Fotocamera analogica Olympus Superzoom 70G con custodia e rullino nuovo",
-   "prix": 45,
-   "cote": 105,
-   "score": 54,
-   "lien": "https://www.vinted.fr/items/10944503357-fotocamera-analogica-olympus-superzoom-70g-con-custodia-e-rullino-nuovo",
-   "date": 1795478811101,
-   "statut": "en vente",
-   "verifieA": 1795482444489
-  },
   {
    "id": 10944170043,
    "titre": "Mamiya RB67 220 back",

@@ -1,27 +1,5 @@
 {
  "vues": [
-  "11024065541",
-  "11024073754",
-  "11024073291",
-  "11024063617",
-  "11024108242",
-  "11024082860",
-  "11024077594",
-  "11016865130",
-  "11024146829",
-  "11024139700",
-  "11024170202",
-  "10936305029",
-  "11024156844",
-  "11024155763",
-  "11024181213",
-  "11024160622",
-  "11024153761",
-  "11024197836",
-  "11024200457",
-  "11024182001",
-  "11024214930",
-  "11024190412",
   "11024248071",
   "11024089059",
   "11024240989",
@@ -3999,7 +3977,29 @@
   "11055341157",
   "11055338650",
   "11055338688",
-  "11055335658"
+  "11055335658",
+  "11055368219",
+  "11055361252",
+  "11055379827",
+  "11055030752",
+  "11055377580",
+  "11055371422",
+  "11055370355",
+  "11055388556",
+  "11055383515",
+  "11055381444",
+  "11055392789",
+  "11055405800",
+  "11055395845",
+  "11055405281",
+  "11055397437",
+  "11055415895",
+  "11055413677",
+  "11055375472",
+  "11055429238",
+  "11055428371",
+  "11055432868",
+  "11055422448"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5407,36 +5407,6 @@
    "niveau": "modèle",
    "lissee": true
   },
-  "modele:olympus 800 superzoom|2@3076": {
-   "date": 1796026458148,
-   "mediane": 55,
-   "echantillon": 23,
-   "dispersion": 0.64,
-   "fourchette": [
-    15,
-    125
-   ],
-   "exemples": [
-    {
-     "id": 10449672415,
-     "prix": 55
-    },
-    {
-     "id": 9547027964,
-     "prix": 55
-    },
-    {
-     "id": 9021793363,
-     "prix": 55
-    },
-    {
-     "id": 11005682173,
-     "prix": 56
-    }
-   ],
-   "niveau": "modèle",
-   "lissee": true
-  },
   "modele:sony cyber shot|2@3075": {
    "date": 1796118754061,
    "mediane": 69,
@@ -6617,49 +6587,6 @@
    ],
    "niveau": "modèle",
    "lissee": true
-  },
-  "modele:canon eos350d viel|2@3075": {
-   "date": 1796025823173,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon l340 forocamera|2@3075": {
-   "date": 1796026202333,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:minolta dynax|2@3076": {
-   "date": 1796026331395,
-   "mediane": 29,
-   "echantillon": 66,
-   "dispersion": 0.69,
-   "fourchette": [
-    8,
-    72
-   ],
-   "exemples": [
-    {
-     "id": 10943479963,
-     "prix": 29
-    },
-    {
-     "id": 10911612301,
-     "prix": 29
-    },
-    {
-     "id": 10879444388,
-     "prix": 29
-    },
-    {
-     "id": 10935640648,
-     "prix": 29
-    }
-   ],
-   "niveau": "modèle"
   },
   "modele:canon 105 ixsus|2@3075": {
    "date": 1796026585005,
@@ -22594,6 +22521,131 @@
    "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "marque:agfa@3075": {
+   "date": 1796198720283,
+   "mediane": null,
+   "echantillon": 52,
+   "coteTropBasse": 29
+  },
+  "modele:agfa wp8000 etanche|2@3075": {
+   "date": 1796198721070,
+   "mediane": null,
+   "echantillon": 1,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s33 coolpix|2@3075": {
+   "date": 1796198848035,
+   "mediane": 75,
+   "echantillon": 61,
+   "dispersion": 0.4,
+   "fourchette": [
+    30,
+    120
+   ],
+   "exemples": [
+    {
+     "id": 10936515051,
+     "prix": 75
+    },
+    {
+     "id": 10853334084,
+     "prix": 75
+    },
+    {
+     "id": 9434143480,
+     "prix": 75
+    },
+    {
+     "id": 6582527165,
+     "prix": 75
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:canon 850 eos|2@3076": {
+   "date": 1796198848833,
+   "mediane": 79,
+   "echantillon": 29,
+   "dispersion": 1.08,
+   "fourchette": [
+    20,
+    200
+   ],
+   "exemples": [
+    {
+     "id": 11002293104,
+     "prix": 79
+    },
+    {
+     "id": 9060824935,
+     "prix": 80
+    },
+    {
+     "id": 7497155033,
+     "prix": 80
+    },
+    {
+     "id": 10950274285,
+     "prix": 75
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:canon fotoapparat|4@3075": {
+   "date": 1796198975926,
+   "mediane": 800,
+   "echantillon": 3,
+   "dispersion": null,
+   "fourchette": [
+    215,
+    950
+   ],
+   "exemples": [
+    {
+     "id": 5448480314,
+     "prix": 800
+    },
+    {
+     "id": 10659646495,
+     "prix": 950
+    },
+    {
+     "id": 5982304498,
+     "prix": 215
+    }
+   ],
+   "niveau": "modèle"
+  },
+  "modele:sony dsc w310 dsc|2@3075": {
+   "date": 1796199104199,
+   "mediane": 90,
+   "echantillon": 60,
+   "dispersion": 0.3,
+   "fourchette": [
+    40,
+    150
+   ],
+   "exemples": [
+    {
+     "id": 11021616309,
+     "prix": 90
+    },
+    {
+     "id": 11031269664,
+     "prix": 90
+    },
+    {
+     "id": 10059515198,
+     "prix": 90
+    },
+    {
+     "id": 9931246650,
+     "prix": 90
+    }
+   ],
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -24946,8 +24998,8 @@
    "vu": 1793975936156
   },
   "28176706": {
-   "n": 6,
-   "vu": 1796042251273
+   "n": 7,
+   "vu": 1796199103508
   },
   "28178310": {
    "n": 2,
@@ -36926,8 +36978,8 @@
    "vu": 1795485237358
   },
   "236601472": {
-   "n": 330,
-   "vu": 1796198338070
+   "n": 332,
+   "vu": 1796199230407
   },
   "236676597": {
    "n": 2,
@@ -40320,6 +40372,10 @@
   "294671003": {
    "n": 2,
    "vu": 1795679998464
+  },
+  "294694858": {
+   "n": 2,
+   "vu": 1796198975205
   },
   "294813592": {
    "n": 2,
@@ -46050,8 +46106,8 @@
    "vu": 1793918679458
   },
   "3200483132": {
-   "n": 89,
-   "vu": 1796195917893
+   "n": 90,
+   "vu": 1796198847162
   },
   "3200490418": {
    "n": 2,
@@ -47274,8 +47330,8 @@
    "vu": 1794240811136
   },
   "3211708834": {
-   "n": 3,
-   "vu": 1795650505768
+   "n": 4,
+   "vu": 1796199362000
   },
   "3211786856": {
    "n": 2,
@@ -48044,38 +48100,27 @@
  },
  "bilan": {
   "depuis": 1796195599696,
-  "passages": 43,
-  "nouvelles": 55,
-  "marque": 13,
+  "passages": 58,
+  "nouvelles": 77,
+  "marque": 15,
   "etat": 0,
-  "prix": 2,
+  "prix": 3,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 7,
-  "vendeurSpecialise": 3,
-  "sansCote": 66,
-  "chere": 60,
+  "pro": 10,
+  "vendeurSpecialise": 4,
+  "sansCote": 76,
+  "chere": 64,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 3,
-  "alertes": 4
+  "alertes": 5
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 10962463748,
-   "titre": "Nikon L35 AF 2",
-   "prix": 30,
-   "cote": 150,
-   "score": 63,
-   "lien": "https://www.vinted.fr/items/10962463748-nikon-l35-af-2",
-   "date": 1795593892539,
-   "statut": "retiree",
-   "verifieA": 1795613564614
-  },
   {
    "id": 10962554463,
    "titre": "Appareil photo Panasonic Lumix DMC- TZ10",
@@ -50394,7 +50439,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11053241756-appareil-photo-argentique-vintage-mamiyasekor-1000-dtl-objectif-55mm-f18",
    "date": 1796195685614,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1796199294036
   },
   {
    "id": 11053434004,
@@ -50404,7 +50450,8 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11053434004-vintage-kameea",
    "date": 1796195685706,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1796199294851
   },
   {
    "id": 11051879204,
@@ -50424,6 +50471,16 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11055283760-digital-kamera-digi-cam-2000er-retro-vintage",
    "date": 1796197705089,
+   "statut": null
+  },
+  {
+   "id": 11055405800,
+   "titre": "Fotoapparat",
+   "prix": 45,
+   "cote": 800,
+   "score": 91,
+   "lien": "https://www.vinted.fr/items/11055405800-fotoapparat",
+   "date": 1796198976695,
    "statut": null
   }
  ],

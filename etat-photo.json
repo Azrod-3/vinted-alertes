@@ -1,12 +1,5 @@
 {
  "vues": [
-  "11045422230",
-  "11045443969",
-  "11045443076",
-  "11045427746",
-  "11045466055",
-  "11045461701",
-  "11045458982",
   "11045461959",
   "11045460500",
   "11045458378",
@@ -3999,7 +3992,14 @@
   "11082326347",
   "11082318445",
   "11082334649",
-  "11082330181"
+  "11082330181",
+  "11082359261",
+  "11082355577",
+  "11082347421",
+  "11082342794",
+  "11082360495",
+  "11068062732",
+  "11082344702"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4419,78 +4419,6 @@
    "date": 1796303642950,
    "mediane": null,
    "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax k100d super|1@3075": {
-   "date": 1796212559788,
-   "mediane": 80,
-   "echantillon": 9,
-   "dispersion": 0.25,
-   "fourchette": [
-    58,
-    110
-   ],
-   "exemples": [
-    {
-     "id": 11057479936,
-     "prix": 80
-    },
-    {
-     "id": 10255103271,
-     "prix": 80
-    },
-    {
-     "id": 9761864426,
-     "prix": 80
-    },
-    {
-     "id": 8971357798,
-     "prix": 70
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:minolta kompakt auto|1@3076": {
-   "date": 1796212560562,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon eos zoom|2@3076": {
-   "date": 1796212561633,
-   "mediane": 55,
-   "echantillon": 17,
-   "dispersion": 0.68,
-   "fourchette": [
-    17,
-    90
-   ],
-   "exemples": [
-    {
-     "id": 10497868832,
-     "prix": 55
-    },
-    {
-     "id": 11038235950,
-     "prix": 60
-    },
-    {
-     "id": 10335518078,
-     "prix": 50
-    },
-    {
-     "id": 9490490705,
-     "prix": 50
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:canon t50 flashs|1@3076": {
-   "date": 1796212562247,
-   "mediane": null,
-   "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
   },
@@ -12501,6 +12429,10 @@
    "n": 2,
    "vu": 1795819673221
   },
+  "25953275": {
+   "n": 2,
+   "vu": 1796385353700
+  },
   "26008846": {
    "n": 3,
    "vu": 1794490601193
@@ -16650,8 +16582,8 @@
    "vu": 1795906964713
   },
   "59432218": {
-   "n": 2,
-   "vu": 1796385218222
+   "n": 3,
+   "vu": 1796385353700
   },
   "59464945": {
    "n": 4,
@@ -35464,18 +35396,18 @@
  },
  "bilan": {
   "depuis": 1796381992659,
-  "passages": 51,
-  "nouvelles": 140,
-  "marque": 39,
+  "passages": 53,
+  "nouvelles": 147,
+  "marque": 43,
   "etat": 4,
-  "prix": 6,
-  "accessoire": 1,
+  "prix": 7,
+  "accessoire": 2,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 17,
   "vendeurSpecialise": 9,
-  "sansCote": 61,
+  "sansCote": 62,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,

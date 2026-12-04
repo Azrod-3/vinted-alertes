@@ -1,62 +1,5 @@
 {
  "vues": [
-  "11044248948",
-  "11044287988",
-  "11044279074",
-  "11044279868",
-  "11044275828",
-  "11044276178",
-  "11044276678",
-  "11044271890",
-  "11044271046",
-  "11044287996",
-  "11044278110",
-  "11044257260",
-  "11044297304",
-  "11044289764",
-  "11044290090",
-  "11044308866",
-  "11044299909",
-  "11044284060",
-  "11044332028",
-  "11044332612",
-  "11044328623",
-  "11044326167",
-  "11044324800",
-  "11044316420",
-  "11044315955",
-  "11044312736",
-  "11044327205",
-  "11044320543",
-  "11044320974",
-  "11044317971",
-  "11044320697",
-  "11044318804",
-  "11044346395",
-  "11044347616",
-  "11044347243",
-  "11044333745",
-  "11044335672",
-  "11044358754",
-  "11044407218",
-  "11044407559",
-  "11044405920",
-  "11044399608",
-  "11044398438",
-  "11044396333",
-  "11044390380",
-  "11044388269",
-  "11044386506",
-  "11044374216",
-  "11044367583",
-  "11044363012",
-  "11044404815",
-  "11044385997",
-  "11044384807",
-  "11044361138",
-  "11044453649",
-  "11044446010",
-  "11044447046",
   "11044437857",
   "11044433398",
   "11044431350",
@@ -3999,7 +3942,64 @@
   "11081282961",
   "11081278639",
   "11081279765",
-  "11081270164"
+  "11081270164",
+  "11081304208",
+  "11081301383",
+  "11081300406",
+  "11081289968",
+  "11081288552",
+  "11081305143",
+  "11081294989",
+  "11081328398",
+  "11081323372",
+  "11081319938",
+  "11081317121",
+  "11081309342",
+  "11081309247",
+  "11081321948",
+  "11081314351",
+  "11081311045",
+  "11081343692",
+  "11081339116",
+  "11081325028",
+  "11081329365",
+  "11081343000",
+  "11081342905",
+  "11081334199",
+  "11081329401",
+  "11081362943",
+  "11081357475",
+  "11081353503",
+  "11081350306",
+  "11081366942",
+  "11081363647",
+  "11081360025",
+  "11081383406",
+  "11081369046",
+  "11081360661",
+  "11081382875",
+  "11081378572",
+  "11081375479",
+  "11081404477",
+  "11081401761",
+  "11081397631",
+  "11081389419",
+  "11081407338",
+  "11081402196",
+  "11081399963",
+  "11081392353",
+  "11081428527",
+  "11081427796",
+  "11081428243",
+  "11081418912",
+  "11081419416",
+  "11081402108",
+  "11081430264",
+  "11081427416",
+  "11081421132",
+  "11081423105",
+  "11081417547",
+  "11081413193"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4108,14 +4108,14 @@
    "niveau": "marque"
   },
   "marque:olympus@3076": {
-   "date": 1796291708765,
+   "date": 1796379125649,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
   },
   "marque:kodak@3076": {
-   "date": 1796288650048,
+   "date": 1796379385331,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4521,222 +4521,10 @@
    "dispersion": null,
    "niveau": "marque"
   },
-  "modele:minolta compatta|2@3076": {
-   "date": 1796206048195,
-   "mediane": 35,
-   "echantillon": 23,
-   "dispersion": 0.86,
-   "fourchette": [
-    10,
-    89
-   ],
-   "exemples": [
-    {
-     "id": 6778632631,
-     "prix": 35
-    },
-    {
-     "id": 10508195698,
-     "prix": 38
-    },
-    {
-     "id": 11056345100,
-     "prix": 30
-    },
-    {
-     "id": 11012705535,
-     "prix": 40
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:sony dsc s730 camara|2@3075": {
-   "date": 1796206176794,
-   "mediane": null,
-   "echantillon": 2,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak 400 pocket|1@3076": {
-   "date": 1796206177633,
-   "mediane": 14,
-   "echantillon": 15,
-   "dispersion": 0.71,
-   "fourchette": [
-    4,
-    35
-   ],
-   "exemples": [
-    {
-     "id": 10439258238,
-     "prix": 14
-    },
-    {
-     "id": 9462712390,
-     "prix": 14.9
-    },
-    {
-     "id": 10915167254,
-     "prix": 15
-    },
-    {
-     "id": 7291596030,
-     "prix": 15
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:olympus e 500 dslr|2@3075": {
-   "date": 1796206306528,
-   "mediane": null,
-   "echantillon": 2,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm x100vi|4@3075": {
-   "date": 1796206436141,
-   "mediane": 1730,
-   "echantillon": 11,
-   "dispersion": 0.09,
-   "fourchette": [
-    1439.99,
-    2000
-   ],
-   "exemples": [
-    {
-     "id": 10147533810,
-     "prix": 1730
-    },
-    {
-     "id": 9536411456,
-     "prix": 1750
-    },
-    {
-     "id": 10098392455,
-     "prix": 1750
-    },
-    {
-     "id": 10962808576,
-     "prix": 1700
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:kodak kodad charmera|4@3075": {
-   "date": 1796206690750,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm x h2 batteries|2@3075": {
-   "date": 1796206691666,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon coolpix excl|1@3075": {
-   "date": 1796206692246,
-   "mediane": null,
-   "echantillon": 1,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:chinon analogica|1@3076": {
-   "date": 1796206693260,
-   "mediane": 30,
-   "echantillon": 36,
-   "dispersion": 0.67,
-   "fourchette": [
-    10,
-    85
-   ],
-   "exemples": [
-    {
-     "id": 10894693885,
-     "prix": 30
-    },
-    {
-     "id": 10270944898,
-     "prix": 30
-    },
-    {
-     "id": 11023504555,
-     "prix": 25
-    },
-    {
-     "id": 10603889339,
-     "prix": 35
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:canon y2k ixus|2@3075": {
-   "date": 1796206825049,
-   "mediane": 94,
-   "echantillon": 36,
-   "dispersion": 0.56,
-   "fourchette": [
-    42,
-    197
-   ],
-   "exemples": [
-    {
-     "id": 11014294268,
-     "prix": 95
-    },
-    {
-     "id": 10636822103,
-     "prix": 92
-    },
-    {
-     "id": 10976934327,
-     "prix": 90
-    },
-    {
-     "id": 10329825438,
-     "prix": 90
-    }
-   ],
-   "niveau": "modèle"
-  },
-  "modele:samsung es15 compatta|1@3075": {
-   "date": 1796206825590,
-   "mediane": 40,
-   "echantillon": 3,
-   "dispersion": null,
-   "fourchette": [
-    39,
-    40
-   ],
-   "exemples": [
-    {
-     "id": 11056465457,
-     "prix": 40
-    },
-    {
-     "id": 10911673828,
-     "prix": 40
-    },
-    {
-     "id": 10585392432,
-     "prix": 39
-    }
-   ],
-   "niveau": "modèle"
-  },
   "modele:canon zoom|2@3076": {
    "date": 1796301176900,
    "mediane": null,
    "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon eos tradizionale|2@3076": {
-   "date": 1796206827212,
-   "mediane": null,
-   "echantillon": 1,
    "dispersion": null,
    "niveau": "modèle"
   },
@@ -11338,6 +11126,139 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon 2000d camara|2@3075": {
+   "date": 1796378865987,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus e p2 7artisans|1@3075": {
+   "date": 1796378866594,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc wx350 cyber|1@3075": {
+   "date": 1796378993703,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony wx350 dsc|2@3075": {
+   "date": 1796378994412,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus sp 800uz|3@3075": {
+   "date": 1796379121434,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d3100 obbiettivo|2@3075": {
+   "date": 1796379122251,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:praktica 5b mtl|2@3076": {
+   "date": 1796379123056,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:voigtlander vito clr|2@3076": {
+   "date": 1796379123935,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus az 200 superzoom|3@3076": {
+   "date": 1796379126286,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak az421|3@3075": {
+   "date": 1796379253518,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc h300 cyber|2@3075": {
+   "date": 1796379254390,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus newpic zoom|2@3076": {
+   "date": 1796379255145,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:zeiss lote fotometros|1@3076": {
+   "date": 1796379256371,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak 4000 disc|1@3076": {
+   "date": 1796379386222,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony still|1@3075": {
+   "date": 1796379523606,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus e 410 f 4 5|2@3075": {
+   "date": 1796379524287,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak az422 pixpro|3@3075": {
+   "date": 1796379651522,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d80 pack|3@3075": {
+   "date": 1796379652105,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:pentax pc35af|2@3076": {
+   "date": 1796379652854,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -11762,8 +11683,8 @@
    "vu": 1795478530429
   },
   "13391721": {
-   "n": 244,
-   "vu": 1796378736540
+   "n": 251,
+   "vu": 1796379650571
   },
   "13491009": {
    "n": 14,
@@ -11878,8 +11799,8 @@
    "vu": 1795517061131
   },
   "14509009": {
-   "n": 44,
-   "vu": 1796378476303
+   "n": 46,
+   "vu": 1796379522779
   },
   "14536220": {
    "n": 3,
@@ -14266,8 +14187,8 @@
    "vu": 1794141245456
   },
   "32844556": {
-   "n": 6,
-   "vu": 1795975653267
+   "n": 7,
+   "vu": 1796378865046
   },
   "32871909": {
    "n": 9,
@@ -15273,6 +15194,10 @@
    "n": 2,
    "vu": 1796118881281
   },
+  "43166134": {
+   "n": 2,
+   "vu": 1796378992955
+  },
   "43180933": {
    "n": 2,
    "vu": 1795444943288
@@ -15408,6 +15333,10 @@
   "43903767": {
    "n": 2,
    "vu": 1794232257070
+  },
+  "43996376": {
+   "n": 2,
+   "vu": 1796379650571
   },
   "44049036": {
    "n": 18,
@@ -16022,8 +15951,8 @@
    "vu": 1794863543660
   },
   "49124127": {
-   "n": 16,
-   "vu": 1796376027224
+   "n": 17,
+   "vu": 1796378992955
   },
   "49144161": {
    "n": 2,
@@ -16050,8 +15979,8 @@
    "vu": 1794831287329
   },
   "49361441": {
-   "n": 115,
-   "vu": 1796376801166
+   "n": 116,
+   "vu": 1796379120716
   },
   "49412459": {
    "n": 2,
@@ -20312,6 +20241,10 @@
   "90025641": {
    "n": 2,
    "vu": 1793968290491
+  },
+  "90027000": {
+   "n": 2,
+   "vu": 1796379120716
   },
   "90299779": {
    "n": 2,
@@ -25418,8 +25351,8 @@
    "vu": 1795485237358
   },
   "236601472": {
-   "n": 340,
-   "vu": 1796378736540
+   "n": 343,
+   "vu": 1796379650571
   },
   "236676597": {
    "n": 2,
@@ -25658,8 +25591,8 @@
    "vu": 1795884734094
   },
   "241871008": {
-   "n": 2,
-   "vu": 1796038380534
+   "n": 3,
+   "vu": 1796379120716
   },
   "241874847": {
    "n": 2,
@@ -26518,8 +26451,8 @@
    "vu": 1795735629846
   },
   "254725373": {
-   "n": 91,
-   "vu": 1796378348796
+   "n": 95,
+   "vu": 1796379650571
   },
   "254742583": {
    "n": 5,
@@ -29234,8 +29167,8 @@
    "vu": 1794226288254
   },
   "310553325": {
-   "n": 23,
-   "vu": 1796376027224
+   "n": 24,
+   "vu": 1796378992955
   },
   "310564192": {
    "n": 3,
@@ -33946,8 +33879,8 @@
    "vu": 1796299349206
   },
   "3194691564": {
-   "n": 68,
-   "vu": 1796378604286
+   "n": 69,
+   "vu": 1796378992955
   },
   "3194692572": {
    "n": 3,
@@ -35734,8 +35667,8 @@
    "vu": 1794419218080
   },
   "3213051533": {
-   "n": 2,
-   "vu": 1796367480257
+   "n": 3,
+   "vu": 1796379650571
   },
   "3213085444": {
    "n": 2,
@@ -36392,23 +36325,23 @@
  },
  "bilan": {
   "depuis": 1796374743678,
-  "passages": 63,
-  "nouvelles": 191,
-  "marque": 56,
-  "etat": 5,
-  "prix": 9,
-  "accessoire": 4,
+  "passages": 77,
+  "nouvelles": 248,
+  "marque": 69,
+  "etat": 8,
+  "prix": 14,
+  "accessoire": 6,
   "lot": 3,
   "fausse": 0,
   "imitation": 0,
-  "pro": 14,
-  "vendeurSpecialise": 23,
-  "sansCote": 72,
+  "pro": 17,
+  "vendeurSpecialise": 31,
+  "sansCote": 94,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 3
+  "alertes": 4
  },
  "panne": null,
  "panneDebut": null,
@@ -38489,7 +38422,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11080857145-zeiss-ikon-miroir-deviateur",
    "date": 1796375772501,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1796379396512
   },
   {
    "id": 11081040357,
@@ -38509,6 +38443,16 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11081161369-unterwasserkamera-von-rollei",
    "date": 1796377965219,
+   "statut": null
+  },
+  {
+   "id": 11081334199,
+   "titre": "Macchina fotografica vintage Voigtländer Vito CLR",
+   "prix": 20,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11081334199-macchina-fotografica-vintage-voigtlander-vito-clr",
+   "date": 1796379126478,
    "statut": null
   }
  ],

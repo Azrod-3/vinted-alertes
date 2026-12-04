@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11068431085",
-  "11068428312",
-  "11068420980",
-  "11068414023",
-  "11068410694",
-  "11068406693",
-  "11068396796",
-  "11068392182",
-  "11068382090",
-  "11068379896",
-  "11068373177",
-  "11068330711",
   "11068320378",
   "11068169329",
   "11068305765",
@@ -3999,7 +3987,19 @@
   "11088385555",
   "11088406491",
   "11088394484",
-  "11088386482"
+  "11088386482",
+  "11088428576",
+  "11088419251",
+  "11088421578",
+  "11083635382",
+  "11088409674",
+  "11088433826",
+  "11088426472",
+  "11088408564",
+  "11088447168",
+  "11088455564",
+  "11088441006",
+  "11088436449"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5606,7 +5606,7 @@
    "niveau": "modèle"
   },
   "modele:canon 250d eos|2@3075": {
-   "date": 1796294942831,
+   "date": 1796416600802,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13094,6 +13094,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:olympus 105 point|2@3076": {
+   "date": 1796416729412,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:contax 167 liebevoll|2@3076": {
+   "date": 1796416730716,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:rollei a26 c26|1@3076": {
+   "date": 1796416731336,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -14546,8 +14567,8 @@
    "vu": 1794674819701
   },
   "20631496": {
-   "n": 3,
-   "vu": 1796416341732
+   "n": 4,
+   "vu": 1796416599826
   },
   "20641592": {
    "n": 2,
@@ -19620,6 +19641,10 @@
   "61489458": {
    "n": 3,
    "vu": 1796398784186
+  },
+  "61522328": {
+   "n": 2,
+   "vu": 1796416599825
   },
   "61602659": {
    "n": 4,
@@ -24746,8 +24771,8 @@
    "vu": 1795711990280
   },
   "162985612": {
-   "n": 96,
-   "vu": 1796416469829
+   "n": 97,
+   "vu": 1796416728242
   },
   "163153626": {
    "n": 6,
@@ -37997,6 +38022,10 @@
    "n": 2,
    "vu": 1796374488978
   },
+  "3218177974": {
+   "n": 2,
+   "vu": 1796416599825
+  },
   "3218215992": {
    "n": 2,
    "vu": 1795293367123
@@ -38242,29 +38271,29 @@
    "vu": 1796380042943
   },
   "3223987337": {
-   "n": 6,
-   "vu": 1796416215400
+   "n": 8,
+   "vu": 1796416599826
   }
  },
  "bilan": {
   "depuis": 1796413246467,
-  "passages": 51,
-  "nouvelles": 174,
-  "marque": 50,
+  "passages": 54,
+  "nouvelles": 186,
+  "marque": 55,
   "etat": 9,
-  "prix": 14,
+  "prix": 16,
   "accessoire": 2,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 24,
-  "sansCote": 70,
-  "chere": 1,
+  "vendeurSpecialise": 25,
+  "sansCote": 72,
+  "chere": 2,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 2
+  "alertes": 3
  },
  "panne": null,
  "panneDebut": null,
@@ -40289,6 +40318,16 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11088043506-camara-antigua-de-fuelle-voigtlander-anos-30-con-funda-de-cuero",
    "date": 1796414671551,
+   "statut": null
+  },
+  {
+   "id": 11088436449,
+   "titre": "Rollei A26 + Flash C26 Set Vintage - Sonnar 3.5/40 - Custodia & Manuale",
+   "prix": 50,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11088436449-rollei-a26-flash-c26-set-vintage-sonnar-3540-custodia-manuale",
+   "date": 1796416732305,
    "statut": null
   }
  ],

@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11068735539",
-  "11068729941",
-  "11068732491",
-  "11068763667",
-  "11068760830",
-  "11068756777",
-  "11068753077",
-  "11068770212",
-  "11068777326",
   "11068773891",
   "11068801713",
   "11068799983",
@@ -3999,7 +3990,16 @@
   "11091451881",
   "11091448860",
   "11091460752",
-  "11091469843"
+  "11091469843",
+  "11091482093",
+  "11091495119",
+  "11091503417",
+  "11091496986",
+  "11091509868",
+  "11091519864",
+  "11091517596",
+  "11091527767",
+  "11091526169"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -14011,6 +14011,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony alpha iii|2@3075": {
+   "date": 1796451696411,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a7r 6 918|2@3075": {
+   "date": 1796451823609,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak ek160 ef|1@3076": {
+   "date": 1796452077395,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -18677,10 +18698,6 @@
   "48989065": {
    "n": 2,
    "vu": 1794733599877
-  },
-  "49027136": {
-   "n": 2,
-   "vu": 1793859870387
   },
   "49044554": {
    "n": 5,
@@ -37730,10 +37747,6 @@
    "n": 4,
    "vu": 1794654867579
   },
-  "3206296386": {
-   "n": 2,
-   "vu": 1793859423253
-  },
   "3206361838": {
    "n": 7,
    "vu": 1796071087874
@@ -38271,8 +38284,8 @@
    "vu": 1796207479579
   },
   "3211302124": {
-   "n": 4,
-   "vu": 1795255500383
+   "n": 5,
+   "vu": 1796452203713
   },
   "3211321761": {
    "n": 2,
@@ -39153,9 +39166,9 @@
  },
  "bilan": {
   "depuis": 1796445921906,
-  "passages": 84,
-  "nouvelles": 29,
-  "marque": 11,
+  "passages": 99,
+  "nouvelles": 38,
+  "marque": 16,
   "etat": 1,
   "prix": 3,
   "accessoire": 0,
@@ -39164,12 +39177,12 @@
   "imitation": 0,
   "pro": 3,
   "vendeurSpecialise": 1,
-  "sansCote": 10,
+  "sansCote": 13,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -41208,6 +41221,16 @@
    "date": 1796429779134,
    "statut": "en vente",
    "verifieA": 1796433389706
+  },
+  {
+   "id": 11091495119,
+   "titre": "Appareil photo Argentique Rollei vintage fonctionne",
+   "prix": 75,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11091495119-appareil-photo-argentique-rollei-vintage-fonctionne",
+   "date": 1796451568944,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-04"

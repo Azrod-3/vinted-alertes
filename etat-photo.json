@@ -1,18 +1,5 @@
 {
  "vues": [
-  "11068788447",
-  "11068820829",
-  "11068816757",
-  "11068809577",
-  "11068807563",
-  "11068803984",
-  "11068809043",
-  "11068836948",
-  "11068835089",
-  "11068833324",
-  "11068822866",
-  "11068820301",
-  "11068836263",
   "11068820913",
   "11068849263",
   "11068842948",
@@ -3999,7 +3986,20 @@
   "11091539985",
   "11091556502",
   "11091565325",
-  "11091566747"
+  "11091566747",
+  "11091580472",
+  "11091579230",
+  "11091600226",
+  "11091595500",
+  "11091610522",
+  "11091618680",
+  "11091615308",
+  "11091619229",
+  "11091628481",
+  "11091628103",
+  "11091624526",
+  "11091623825",
+  "11091623219"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -14046,6 +14046,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony annee|2@3075": {
+   "date": 1796453981845,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 740 powershot|4@3075": {
+   "date": 1796453982544,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "marque:voigtlander@3075": {
+   "date": 1796454109595,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "marque"
+  },
+  "modele:voigtlander brillant|2@3075": {
+   "date": 1796454110207,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic tz55 20x|2@3075": {
+   "date": 1796454111897,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -17052,10 +17087,6 @@
   "33669344": {
    "n": 2,
    "vu": 1794843337930
-  },
-  "33721505": {
-   "n": 2,
-   "vu": 1793861530194
   },
   "33768841": {
    "n": 3,
@@ -28573,6 +28604,10 @@
    "n": 2,
    "vu": 1796203464784
   },
+  "246488199": {
+   "n": 2,
+   "vu": 1796454108784
+  },
   "246500478": {
    "n": 2,
    "vu": 1794233448164
@@ -29582,8 +29617,8 @@
    "vu": 1794478368331
   },
   "260825273": {
-   "n": 20,
-   "vu": 1796367480257
+   "n": 21,
+   "vu": 1796453601995
   },
   "260905267": {
    "n": 2,
@@ -31970,8 +32005,8 @@
    "vu": 1794226288254
   },
   "310553325": {
-   "n": 25,
-   "vu": 1796424951773
+   "n": 26,
+   "vu": 1796453854683
   },
   "310564192": {
    "n": 3,
@@ -33425,10 +33460,6 @@
    "n": 2,
    "vu": 1795436343929
   },
-  "3141972580": {
-   "n": 4,
-   "vu": 1793862045175
-  },
   "3142054023": {
    "n": 2,
    "vu": 1796025292657
@@ -34774,8 +34805,8 @@
    "vu": 1796038380534
   },
   "3164902237": {
-   "n": 8,
-   "vu": 1796407330573
+   "n": 9,
+   "vu": 1796453348798
   },
   "3165037610": {
    "n": 3,
@@ -39176,9 +39207,9 @@
  },
  "bilan": {
   "depuis": 1796453157020,
-  "passages": 0,
-  "nouvelles": 0,
-  "marque": 0,
+  "passages": 15,
+  "nouvelles": 13,
+  "marque": 5,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -39186,13 +39217,13 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "vendeurSpecialise": 1,
+  "sansCote": 6,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -41240,6 +41271,16 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11091495119-appareil-photo-argentique-rollei-vintage-fonctionne",
    "date": 1796451568944,
+   "statut": null
+  },
+  {
+   "id": 11091628103,
+   "titre": "Voigtlander Brillant",
+   "prix": 18,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11091628103-voigtlander-brillant",
+   "date": 1796454112114,
    "statut": null
   }
  ],

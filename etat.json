@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11082652934",
-  "11082650903",
-  "11082652287",
-  "11082650357",
-  "11082648625",
-  "11082648204",
-  "11082648596",
-  "11082648922",
   "11082647199",
   "11082646779",
   "11082689748",
@@ -3999,7 +3991,15 @@
   "11090640960",
   "11090657257",
   "11090672670",
-  "11090684227"
+  "11090684227",
+  "11090691316",
+  "11090706720",
+  "11090705470",
+  "11090708157",
+  "11090717081",
+  "11090725850",
+  "11090751664",
+  "11088477615"
  ],
  "cotes": {
   "marque:fossil": {
@@ -5914,7 +5914,7 @@
    "niveau": "marque"
   },
   "marque:junghans": {
-   "date": 1796315800202,
+   "date": 1796436808953,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -10038,6 +10038,13 @@
   },
   "modele:skagen 233ltmb titanium|2": {
    "date": 1796436036629,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:junghans armbanduhren funktionsfahig|1": {
+   "date": 1796436809544,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -22184,6 +22191,10 @@
   "40049174": {
    "n": 2,
    "vu": 1795953607863
+  },
+  "40064284": {
+   "n": 2,
+   "vu": 1796437579176
   },
   "40069965": {
    "n": 2,
@@ -39202,8 +39213,8 @@
    "vu": 1795479850305
   },
   "77374110": {
-   "n": 45,
-   "vu": 1796435907339
+   "n": 46,
+   "vu": 1796437066558
   },
   "77375687": {
    "n": 29,
@@ -95005,6 +95016,10 @@
    "n": 3,
    "vu": 1795877943978
   },
+  "3163983311": {
+   "n": 2,
+   "vu": 1796437322560
+  },
   "3163999460": {
    "n": 3,
    "vu": 1795958170045
@@ -116164,14 +116179,14 @@
  },
  "bilan": {
   "depuis": 1796435562597,
-  "passages": 26,
-  "nouvelles": 9,
-  "marque": 7,
+  "passages": 48,
+  "nouvelles": 17,
+  "marque": 13,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
-  "fausse": 1,
+  "fausse": 2,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
@@ -116180,22 +116195,11 @@
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11024440384,
-   "titre": "Orologio Lorenz Uomo Sportivo Militare Nero 10 BAR - Nuovo con scatola e garanzi",
-   "prix": 55,
-   "cote": 143,
-   "score": 65,
-   "lien": "https://www.vinted.fr/items/11024440384-orologio-lorenz-uomo-sportivo-militare-nero-10-bar-nuovo-con-scatola-e-garanzia",
-   "date": 1795983610777,
-   "statut": "en vente",
-   "verifieA": 1795987216889
-  },
   {
    "id": 11024467722,
    "titre": "Montre Tissot gent XL",
@@ -119484,6 +119488,16 @@
    "date": 1796428313184,
    "statut": "en vente",
    "verifieA": 1796431918894
+  },
+  {
+   "id": 11090691316,
+   "titre": "Armbanduhren Vintage Junghans (unisex) funktionsfähig",
+   "prix": 40,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11090691316-armbanduhren-vintage-junghans-unisex-funktionsfahig",
+   "date": 1796436810103,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-04"

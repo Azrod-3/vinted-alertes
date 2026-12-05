@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11068648062",
-  "11068675895",
-  "11068669064",
   "11068666392",
   "11068667172",
   "11068670821",
@@ -3999,7 +3996,10 @@
   "11091178847",
   "11091191779",
   "11091221003",
-  "11091244386"
+  "11091244386",
+  "11091269820",
+  "11091277511",
+  "11091283163"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5977,7 +5977,7 @@
    "niveau": "modèle"
   },
   "modele:canon 2000d eos|3@3075": {
-   "date": 1796297284120,
+   "date": 1796446873088,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13976,6 +13976,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony dsc wx500 18 2mp|2@3075": {
+   "date": 1796446619336,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -21944,8 +21951,8 @@
    "vu": 1795110256519
   },
   "75596424": {
-   "n": 7,
-   "vu": 1796445476291
+   "n": 8,
+   "vu": 1796446745836
   },
   "75761820": {
    "n": 17,
@@ -39122,9 +39129,9 @@
  },
  "bilan": {
   "depuis": 1796445921906,
-  "passages": 9,
-  "nouvelles": 1,
-  "marque": 1,
+  "passages": 24,
+  "nouvelles": 4,
+  "marque": 2,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -39133,7 +39140,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

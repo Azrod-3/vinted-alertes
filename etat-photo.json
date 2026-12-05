@@ -1,20 +1,5 @@
 {
  "vues": [
-  "11084688379",
-  "11084685732",
-  "11084680834",
-  "11084677087",
-  "11084668763",
-  "11084668016",
-  "11084648935",
-  "11084628330",
-  "11084627259",
-  "11084594133",
-  "11084590163",
-  "11080598286",
-  "11084580114",
-  "11084578931",
-  "11079847287",
   "11084554769",
   "11084555401",
   "11084545168",
@@ -3999,7 +3984,22 @@
   "11102808888",
   "11102825249",
   "11102839735",
-  "11102852273"
+  "11102852273",
+  "11102865694",
+  "11102875960",
+  "11102866631",
+  "11102869577",
+  "11102887329",
+  "11102883489",
+  "11102896184",
+  "11102847446",
+  "11102907972",
+  "11102906317",
+  "11102923724",
+  "11102915108",
+  "11102929328",
+  "11102944355",
+  "11102934278"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -7573,7 +7573,7 @@
    "niveau": "modèle"
   },
   "marque:minolta@3075": {
-   "date": 1796398886192,
+   "date": 1796512902874,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16419,6 +16419,55 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:minolta konica|2@3075": {
+   "date": 1796512903735,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus tg 820 tough|2@3075": {
+   "date": 1796513030615,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:praktica m42 objektiven nova|1@3076": {
+   "date": 1796513031640,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon m10 g7x|2@3075": {
+   "date": 1796513158471,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon f65d obiettivo|2@3076": {
+   "date": 1796513159240,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s3100 5x|2@3075": {
+   "date": 1796513538817,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm x pro2 3 690|2@3075": {
+   "date": 1796513539478,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -16589,6 +16638,10 @@
   "11808083": {
    "n": 5,
    "vu": 1796507424646
+  },
+  "11848987": {
+   "n": 2,
+   "vu": 1796512901832
   },
   "11856664": {
    "n": 2,
@@ -31623,8 +31676,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 171,
-   "vu": 1796512646754
+   "n": 174,
+   "vu": 1796513411825
   },
   "254742583": {
    "n": 5,
@@ -35223,8 +35276,8 @@
    "vu": 1796210834101
   },
   "3133047233": {
-   "n": 11,
-   "vu": 1795990100931
+   "n": 12,
+   "vu": 1796513285541
   },
   "3133128050": {
    "n": 4,
@@ -41593,18 +41646,18 @@
  },
  "bilan": {
   "depuis": 1796511378051,
-  "passages": 20,
-  "nouvelles": 29,
-  "marque": 3,
+  "passages": 35,
+  "nouvelles": 44,
+  "marque": 5,
   "etat": 3,
-  "prix": 1,
+  "prix": 2,
   "accessoire": 1,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 13,
-  "sansCote": 8,
+  "vendeurSpecialise": 16,
+  "sansCote": 17,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

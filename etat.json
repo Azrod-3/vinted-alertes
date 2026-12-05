@@ -1,12 +1,5 @@
 {
  "vues": [
-  "11082682131",
-  "11082680605",
-  "11075962042",
-  "11082672920",
-  "11082678807",
-  "11082679786",
-  "11082674818",
   "11082678201",
   "11082677147",
   "11082674553",
@@ -3999,7 +3992,14 @@
   "11090763366",
   "11090788336",
   "11090816658",
-  "11090841360"
+  "11090841360",
+  "11090898152",
+  "11090894157",
+  "11090891423",
+  "11090910414",
+  "11090929107",
+  "11090809421",
+  "11090938065"
  ],
  "cotes": {
   "marque:fossil": {
@@ -10059,6 +10059,20 @@
   },
   "modele:festina f20463 3 timeless|2": {
    "date": 1796438224349,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:citizen aw1244 56a eco|2": {
+   "date": 1796439767346,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:junghans solar|2": {
+   "date": 1796440280254,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -79315,8 +79329,8 @@
    "vu": 1796411249201
   },
   "289841654": {
-   "n": 3,
-   "vu": 1795880449793
+   "n": 4,
+   "vu": 1796440279397
   },
   "289847959": {
    "n": 2,
@@ -116185,9 +116199,9 @@
  },
  "bilan": {
   "depuis": 1796439166600,
-  "passages": 8,
-  "nouvelles": 0,
-  "marque": 0,
+  "passages": 30,
+  "nouvelles": 7,
+  "marque": 4,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -116196,27 +116210,16 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11024467722,
-   "titre": "Montre Tissot gent XL",
-   "prix": 155,
-   "cote": 250,
-   "score": 59,
-   "lien": "https://www.vinted.fr/items/11024467722-montre-tissot-gent-xl",
-   "date": 1795983743634,
-   "statut": "en vente",
-   "verifieA": 1795987350695
-  },
   {
    "id": 11024585684,
    "titre": "montre seiko authentique vintage\nMixte",
@@ -119503,6 +119506,17 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11090691316-armbanduhren-vintage-junghans-unisex-funktionsfahig",
    "date": 1796436810103,
+   "statut": "en vente",
+   "verifieA": 1796440452386
+  },
+  {
+   "id": 11090929107,
+   "titre": "Junghans Solar 1",
+   "prix": 50,
+   "cote": null,
+   "score": 18,
+   "lien": "https://www.vinted.fr/items/11090929107-junghans-solar-1",
+   "date": 1796440280855,
    "statut": null
   }
  ],

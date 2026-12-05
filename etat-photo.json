@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11065218492",
-  "11065177537",
-  "11065082956",
-  "11065202679",
-  "11065203093",
-  "11065145992",
-  "11064912794",
-  "11065126559",
-  "11064732278",
   "11011975764",
   "11064856392",
   "11064979585",
@@ -3999,7 +3990,16 @@
   "11090045321",
   "11090064750",
   "11090058945",
-  "11090082749"
+  "11090082749",
+  "11090104861",
+  "11090104279",
+  "11090144354",
+  "11090135705",
+  "11090133232",
+  "11090145796",
+  "11090159861",
+  "11090176467",
+  "11090170460"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5179,7 +5179,7 @@
    "niveau": "modèle"
   },
   "modele:canon m50|2@3075": {
-   "date": 1796291580134,
+   "date": 1796429524663,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13881,6 +13881,27 @@
   },
   "modele:kodak pizpro|1@3075": {
    "date": 1796428511339,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 12x camara|2@3075": {
+   "date": 1796429397664,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak m35|2@3076": {
+   "date": 1796429777683,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:zeiss ikon 50er ikophot|1@3076": {
+   "date": 1796429778352,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -25121,8 +25142,8 @@
    "vu": 1795370168154
   },
   "150999875": {
-   "n": 24,
-   "vu": 1796424243915
+   "n": 25,
+   "vu": 1796429396928
   },
   "151070073": {
    "n": 2,
@@ -38485,8 +38506,8 @@
    "vu": 1794771903285
   },
   "3214865476": {
-   "n": 5,
-   "vu": 1796299221153
+   "n": 7,
+   "vu": 1796429396928
   },
   "3214868290": {
    "n": 3,
@@ -39027,23 +39048,23 @@
  },
  "bilan": {
   "depuis": 1796424265141,
-  "passages": 73,
-  "nouvelles": 75,
-  "marque": 29,
+  "passages": 88,
+  "nouvelles": 84,
+  "marque": 33,
   "etat": 2,
   "prix": 3,
-  "accessoire": 2,
+  "accessoire": 3,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 7,
-  "sansCote": 111,
+  "sansCote": 114,
   "chere": 3,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 2,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -41071,6 +41092,16 @@
    "date": 1796416732305,
    "statut": "en vente",
    "verifieA": 1796424572311
+  },
+  {
+   "id": 11090170460,
+   "titre": "Zeiss Ikon Ikophot Vintage Belichtungsmesser 50er Jahre + Lederetui – Analog Kam",
+   "prix": 35,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11090170460-zeiss-ikon-ikophot-vintage-belichtungsmesser-50er-jahre-lederetui-analog-kamera",
+   "date": 1796429779134,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-04"

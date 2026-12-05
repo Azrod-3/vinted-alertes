@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11064898759",
-  "11064568178",
-  "11064892044",
   "11056155620",
   "11064951270",
   "11064744657",
@@ -3999,7 +3996,10 @@
   "11090258481",
   "11090298969",
   "11090300298",
-  "11090328620"
+  "11090328620",
+  "11090338648",
+  "11090362977",
+  "11090387128"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13930,6 +13930,13 @@
   },
   "modele:nikon 3100 coolpix|2@3075": {
    "date": 1796431427482,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon g7x|2@3075": {
+   "date": 1796432566181,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -29130,8 +29137,8 @@
    "vu": 1795735629846
   },
   "254725373": {
-   "n": 107,
-   "vu": 1796424698420
+   "n": 109,
+   "vu": 1796432186816
   },
   "254742583": {
    "n": 5,
@@ -39076,10 +39083,10 @@
  },
  "bilan": {
   "depuis": 1796431490527,
-  "passages": 5,
-  "nouvelles": 1,
+  "passages": 20,
+  "nouvelles": 4,
   "marque": 0,
-  "etat": 0,
+  "etat": 2,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
@@ -39087,7 +39094,7 @@
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

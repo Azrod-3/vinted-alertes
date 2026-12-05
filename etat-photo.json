@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11068523620",
-  "11064843798",
-  "11065672490",
-  "11068602529",
-  "11068595067",
   "11063901683",
   "11068620663",
   "11068619729",
@@ -3999,7 +3994,12 @@
   "11090637462",
   "11090646703",
   "11090660111",
-  "11090687815"
+  "11090687815",
+  "11090752480",
+  "11090778160",
+  "11090776348",
+  "11090795343",
+  "11090806546"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4514,7 +4514,7 @@
    "niveau": "modèle"
   },
   "marque:zeiss@3075": {
-   "date": 1796288562318,
+   "date": 1796438008116,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13937,6 +13937,27 @@
   },
   "modele:canon g7x|2@3075": {
    "date": 1796432566181,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 7d camara|1@3075": {
+   "date": 1796437628696,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:zeiss dsc r1 sony|2@3075": {
+   "date": 1796438008834,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minolta 505si dynax|1@3076": {
+   "date": 1796438009611,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -35712,6 +35733,10 @@
    "n": 2,
    "vu": 1794058372908
   },
+  "3183057325": {
+   "n": 2,
+   "vu": 1796438007278
+  },
   "3183103092": {
    "n": 3,
    "vu": 1795043007479
@@ -37893,8 +37918,8 @@
    "vu": 1795188596743
   },
   "3209169424": {
-   "n": 2,
-   "vu": 1794195208447
+   "n": 3,
+   "vu": 1796437627910
   },
   "3209199349": {
    "n": 3,
@@ -37973,8 +37998,8 @@
    "vu": 1795513283638
   },
   "3209797886": {
-   "n": 4,
-   "vu": 1793931999114
+   "n": 5,
+   "vu": 1796438007277
   },
   "3209826264": {
    "n": 2,
@@ -39083,18 +39108,18 @@
  },
  "bilan": {
   "depuis": 1796431490527,
-  "passages": 95,
-  "nouvelles": 11,
-  "marque": 2,
+  "passages": 110,
+  "nouvelles": 16,
+  "marque": 3,
   "etat": 2,
   "prix": 0,
   "accessoire": 0,
   "lot": 2,
-  "fausse": 0,
+  "fausse": 1,
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 0,
-  "sansCote": 4,
+  "sansCote": 7,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

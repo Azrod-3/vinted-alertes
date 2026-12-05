@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11064792481",
-  "11065018047",
-  "11065034682",
-  "11064977893",
-  "11064939458",
   "11064898759",
   "11064568178",
   "11064892044",
@@ -3999,7 +3994,12 @@
   "11090170460",
   "11090188854",
   "11090191885",
-  "11090199097"
+  "11090199097",
+  "11090265060",
+  "11090258481",
+  "11090298969",
+  "11090300298",
+  "11090328620"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13913,6 +13913,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:kodak az421 pixpro|2@3075": {
+   "date": 1796430920788,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus e pl8 pen|2@3075": {
+   "date": 1796430921442,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon 3100 coolpix|2@3075": {
+   "date": 1796431427482,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -14753,8 +14774,8 @@
    "vu": 1795368385817
   },
   "16661744": {
-   "n": 11,
-   "vu": 1796424243918
+   "n": 12,
+   "vu": 1796431426469
   },
   "16664368": {
    "n": 2,
@@ -34973,8 +34994,8 @@
    "vu": 1794985820032
   },
   "3171555293": {
-   "n": 186,
-   "vu": 1796424243916
+   "n": 187,
+   "vu": 1796431806190
   },
   "3171601350": {
    "n": 2,
@@ -39054,24 +39075,24 @@
   }
  },
  "bilan": {
-  "depuis": 1796424265141,
-  "passages": 103,
-  "nouvelles": 87,
-  "marque": 34,
-  "etat": 2,
-  "prix": 4,
-  "accessoire": 3,
+  "depuis": 1796431490527,
+  "passages": 5,
+  "nouvelles": 1,
+  "marque": 0,
+  "etat": 0,
+  "prix": 0,
+  "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 0,
-  "vendeurSpecialise": 7,
-  "sansCote": 115,
-  "chere": 3,
+  "pro": 1,
+  "vendeurSpecialise": 0,
+  "sansCote": 0,
+  "chere": 0,
   "description": 0,
   "scoreFaible": 0,
-  "blocages": 2,
-  "alertes": 1
+  "blocages": 0,
+  "alertes": 0
  },
  "panne": null,
  "panneDebut": null,

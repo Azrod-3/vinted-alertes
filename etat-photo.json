@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11083855032",
-  "11083828754",
-  "11083830811",
-  "11083791336",
   "11083799573",
   "11083785766",
   "11083743286",
@@ -3999,7 +3995,11 @@
   "11103682179",
   "11103691113",
   "11103696522",
-  "11103706093"
+  "11103706093",
+  "11103723007",
+  "11103715849",
+  "11028949757",
+  "11103782006"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4549,7 +4549,7 @@
    "niveau": "modèle"
   },
   "modele:canon 600d eos|2@3075": {
-   "date": 1796403828359,
+   "date": 1796522328832,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16646,6 +16646,13 @@
   },
   "modele:canon eos100d|3@3075": {
    "date": 1796522035066,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minox 36gt|2@3076": {
+   "date": 1796522961311,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -31866,8 +31873,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 178,
-   "vu": 1796521780584
+   "n": 180,
+   "vu": 1796523089234
   },
   "254742583": {
    "n": 5,
@@ -41844,23 +41851,23 @@
  },
  "bilan": {
   "depuis": 1796518614359,
-  "passages": 55,
-  "nouvelles": 21,
+  "passages": 71,
+  "nouvelles": 25,
   "marque": 7,
-  "etat": 1,
+  "etat": 2,
   "prix": 2,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 1,
-  "sansCote": 9,
+  "vendeurSpecialise": 2,
+  "sansCote": 10,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -43767,6 +43774,16 @@
    "date": 1796517602796,
    "statut": "en vente",
    "verifieA": 1796521210300
+  },
+  {
+   "id": 11028949757,
+   "titre": "Minox 36gt",
+   "prix": 60,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11028949757-minox-36gt",
+   "date": 1796522962796,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-05"

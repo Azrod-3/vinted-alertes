@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11098931416",
-  "11098918770",
-  "11098924296",
-  "11098892085",
-  "11098905634",
-  "11098935990",
-  "11098942577",
-  "11098952055",
-  "11098939091",
   "11098935693",
   "11098957822",
   "11098947235",
@@ -3999,7 +3990,16 @@
   "11118377426",
   "11118373017",
   "11118371408",
-  "11118364287"
+  "11118364287",
+  "11118384755",
+  "11118417808",
+  "11118420627",
+  "11118445105",
+  "11118430375",
+  "11118453825",
+  "11118494877",
+  "11118493293",
+  "11118491622"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4373,13 +4373,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:sony a5100|2@3075": {
-   "date": 1796426098064,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:nikon p500 coolpix|2@3075": {
    "date": 1796557512296,
    "mediane": null,
@@ -4689,7 +4682,7 @@
    "niveau": "modèle"
   },
   "modele:canon 4000d eos|3@3075": {
-   "date": 1796489140663,
+   "date": 1796599460358,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5047,48 +5040,6 @@
   },
   "modele:kodak c1 pixpro|3@3075": {
    "date": 1796589560244,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus ir 500 digitalkamera|2@3075": {
-   "date": 1796425842539,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:polaroid accessorio|1@3076": {
-   "date": 1796425969537,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 750d eos|1@3075": {
-   "date": 1796426096484,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax k100d camara|2@3075": {
-   "date": 1796426097052,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon s110 ixus|2@3075": {
-   "date": 1796426354393,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 5d 2211|2@3075": {
-   "date": 1796426734288,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18193,6 +18144,13 @@
   },
   "modele:fujifilm a205s finepix|2@3075": {
    "date": 1796598571364,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 60d|1@3075": {
+   "date": 1796598952722,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -36016,10 +35974,6 @@
    "n": 3,
    "vu": 1796475809617
   },
-  "295632855": {
-   "n": 2,
-   "vu": 1794007153020
-  },
   "295735288": {
    "n": 2,
    "vu": 1794300082838
@@ -37837,8 +37791,8 @@
    "vu": 1794674819700
   },
   "3141779185": {
-   "n": 113,
-   "vu": 1796367480255
+   "n": 114,
+   "vu": 1796599205822
   },
   "3141801005": {
    "n": 2,
@@ -39905,8 +39859,8 @@
    "vu": 1795281801756
   },
   "3176701136": {
-   "n": 115,
-   "vu": 1796405903231
+   "n": 116,
+   "vu": 1796599079441
   },
   "3176905968": {
    "n": 4,
@@ -41621,8 +41575,8 @@
    "vu": 1794572064049
   },
   "3199304398": {
-   "n": 6,
-   "vu": 1796598441068
+   "n": 8,
+   "vu": 1796598951927
   },
   "3199384218": {
    "n": 4,
@@ -43783,18 +43737,18 @@
  },
  "bilan": {
   "depuis": 1796596527612,
-  "passages": 33,
-  "nouvelles": 33,
-  "marque": 9,
+  "passages": 48,
+  "nouvelles": 42,
+  "marque": 10,
   "etat": 1,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 4,
-  "sansCote": 18,
+  "vendeurSpecialise": 7,
+  "sansCote": 22,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

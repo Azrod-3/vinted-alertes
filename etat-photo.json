@@ -1,6 +1,5 @@
 {
  "vues": [
-  "11083726812",
   "11083722938",
   "11083592037",
   "11083698090",
@@ -3999,7 +3998,8 @@
   "11104026763",
   "11104021902",
   "11104060682",
-  "11087393894"
+  "11087393894",
+  "11104130996"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16681,6 +16681,13 @@
   },
   "modele:nikon d3400|3@3075": {
    "date": 1796526901083,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon z6 3518|2@3075": {
+   "date": 1796527915743,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -41875,8 +41882,8 @@
  },
  "bilan": {
   "depuis": 1796525876727,
-  "passages": 19,
-  "nouvelles": 4,
+  "passages": 34,
+  "nouvelles": 5,
   "marque": 2,
   "etat": 0,
   "prix": 0,
@@ -41886,7 +41893,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 2,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

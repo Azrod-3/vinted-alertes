@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11083868243",
-  "11083902198",
   "11083875856",
   "11083875662",
   "11083355633",
@@ -3999,7 +3997,9 @@
   "11103497829",
   "11103509418",
   "11103514549",
-  "11103569778"
+  "11103569778",
+  "11103578365",
+  "11103587785"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16611,6 +16611,13 @@
   },
   "modele:panasonic dmc gm5k lumix|3@3075": {
    "date": 1796520260128,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon sx200 camara|2@3075": {
+   "date": 1796520389107,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -33215,8 +33222,8 @@
    "vu": 1795613205009
   },
   "279075755": {
-   "n": 15,
-   "vu": 1796406940297
+   "n": 16,
+   "vu": 1796520515330
   },
   "279175793": {
    "n": 3,
@@ -41809,8 +41816,8 @@
  },
  "bilan": {
   "depuis": 1796518614359,
-  "passages": 26,
-  "nouvelles": 12,
+  "passages": 41,
+  "nouvelles": 14,
   "marque": 7,
   "etat": 0,
   "prix": 1,
@@ -41819,8 +41826,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 0,
-  "sansCote": 4,
+  "vendeurSpecialise": 1,
+  "sansCote": 5,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
@@ -43730,7 +43737,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11103345752-maquina-fotografica-vintage-voigtlander-vito-c-flash",
    "date": 1796517602796,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1796521210300
   }
  ],
  "dernierRecap": "2026-12-05"

@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11083996903",
-  "11084049433",
   "11084055203",
   "11084045720",
   "11084040220",
@@ -3999,7 +3997,9 @@
   "11103297566",
   "11088859393",
   "11103327322",
-  "11103318869"
+  "11103318869",
+  "11103345752",
+  "11103357984"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16576,6 +16576,13 @@
   },
   "modele:nikon f65 slr|1@3076": {
    "date": 1796517346420,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:voigtlander maquina vito|2@3076": {
+   "date": 1796517601870,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -41770,8 +41777,8 @@
  },
  "bilan": {
   "depuis": 1796511378051,
-  "passages": 95,
-  "nouvelles": 96,
+  "passages": 110,
+  "nouvelles": 98,
   "marque": 24,
   "etat": 4,
   "prix": 4,
@@ -41781,12 +41788,12 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 20,
-  "sansCote": 39,
+  "sansCote": 40,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -43682,6 +43689,16 @@
    "date": 1796504475711,
    "statut": "en vente",
    "verifieA": 1796508129959
+  },
+  {
+   "id": 11103345752,
+   "titre": "Máquina Fotográfica Vintage Voigtländer Vito C + Flash",
+   "prix": 45,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11103345752-maquina-fotografica-vintage-voigtlander-vito-c-flash",
+   "date": 1796517602796,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-05"

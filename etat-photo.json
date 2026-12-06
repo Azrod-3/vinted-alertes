@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11083900839",
-  "11083943035",
-  "11083934418",
-  "11083912002",
   "11083868243",
   "11083902198",
   "11083875856",
@@ -3999,7 +3995,11 @@
   "11103475457",
   "11103484201",
   "11103482688",
-  "11103487294"
+  "11103487294",
+  "11103497829",
+  "11103509418",
+  "11103514549",
+  "11103569778"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16601,6 +16601,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:olympus superzoom wide|1@3076": {
+   "date": 1796519375281,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dmc gm5k lumix|3@3075": {
+   "date": 1796520260128,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -19645,8 +19659,8 @@
    "vu": 1795347517497
   },
   "33564732": {
-   "n": 3,
-   "vu": 1796518992975
+   "n": 4,
+   "vu": 1796519627366
   },
   "33565081": {
    "n": 2,
@@ -35689,8 +35703,8 @@
    "vu": 1795286454694
   },
   "3137477584": {
-   "n": 18,
-   "vu": 1796367480252
+   "n": 19,
+   "vu": 1796519627366
   },
   "3137567499": {
    "n": 6,
@@ -41795,9 +41809,9 @@
  },
  "bilan": {
   "depuis": 1796518614359,
-  "passages": 11,
-  "nouvelles": 8,
-  "marque": 5,
+  "passages": 26,
+  "nouvelles": 12,
+  "marque": 7,
   "etat": 0,
   "prix": 1,
   "accessoire": 0,
@@ -41806,7 +41820,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 2,
+  "sansCote": 4,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

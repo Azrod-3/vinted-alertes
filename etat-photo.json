@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11084233099",
-  "11084217335",
-  "11084161576",
-  "11084230064",
-  "11084221576",
-  "11084218647",
-  "11084196064",
-  "11084196019",
-  "11084176341",
   "11084167188",
   "11084143805",
   "11084152149",
@@ -3999,7 +3990,16 @@
   "11103138797",
   "11103150355",
   "11103123602",
-  "11103143738"
+  "11103143738",
+  "11103155301",
+  "11103159334",
+  "11103183550",
+  "11103188312",
+  "11103196997",
+  "11103213150",
+  "11103227997",
+  "11103235947",
+  "11103240895"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16517,6 +16517,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony equipement|2@3075": {
+   "date": 1796515571754,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus om 10 100|2@3076": {
+   "date": 1796515824677,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a6300 f 1 4|1@3075": {
+   "date": 1796515951572,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc f828 cyber|2@3075": {
+   "date": 1796516078299,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony zv e10 wie|2@3075": {
+   "date": 1796516331595,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -24780,6 +24815,10 @@
    "n": 2,
    "vu": 1793953231980
   },
+  "79218849": {
+   "n": 3,
+   "vu": 1796516457810
+  },
   "79296144": {
    "n": 2,
    "vu": 1795392945768
@@ -32201,8 +32240,8 @@
    "vu": 1794740726150
   },
   "262867428": {
-   "n": 15,
-   "vu": 1796367480253
+   "n": 16,
+   "vu": 1796516457810
   },
   "262879332": {
    "n": 10,
@@ -38180,6 +38219,10 @@
    "n": 11,
    "vu": 1795450046500
   },
+  "3181712396": {
+   "n": 2,
+   "vu": 1796515823977
+  },
   "3181717533": {
    "n": 2,
    "vu": 1794779096166
@@ -41691,22 +41734,26 @@
   "3224094477": {
    "n": 3,
    "vu": 1796424243917
+  },
+  "3224482740": {
+   "n": 2,
+   "vu": 1796515823977
   }
  },
  "bilan": {
   "depuis": 1796511378051,
-  "passages": 65,
-  "nouvelles": 78,
-  "marque": 21,
-  "etat": 3,
+  "passages": 80,
+  "nouvelles": 87,
+  "marque": 23,
+  "etat": 4,
   "prix": 3,
-  "accessoire": 2,
+  "accessoire": 3,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 20,
-  "sansCote": 29,
+  "sansCote": 34,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

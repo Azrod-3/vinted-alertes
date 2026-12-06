@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11083661347",
-  "11083676212",
   "11083675676",
   "11083281223",
   "11083648649",
@@ -3999,7 +3997,9 @@
   "11104266870",
   "11104350369",
   "11104479494",
-  "11104508301"
+  "11104508301",
+  "11104555964",
+  "11104568049"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16702,6 +16702,13 @@
   },
   "modele:panasonic tz18 etui|2@3075": {
    "date": 1796534505599,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 2000d eos|4@3075": {
+   "date": 1796536279186,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -41892,9 +41899,9 @@
  },
  "bilan": {
   "depuis": 1796533113296,
-  "passages": 40,
-  "nouvelles": 2,
-  "marque": 1,
+  "passages": 55,
+  "nouvelles": 4,
+  "marque": 2,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -41903,7 +41910,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

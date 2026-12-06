@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11083799573",
-  "11083785766",
   "11083743286",
   "11083754273",
   "11083728948",
@@ -3999,7 +3997,9 @@
   "11103723007",
   "11103715849",
   "11028949757",
-  "11103782006"
+  "11103782006",
+  "11103834967",
+  "11103831677"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16653,6 +16653,13 @@
   },
   "modele:minox 36gt|2@3076": {
    "date": 1796522961311,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony alpha oss|2@3075": {
+   "date": 1796523723341,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -32748,10 +32755,6 @@
    "n": 2,
    "vu": 1795899367445
   },
-  "269471016": {
-   "n": 10,
-   "vu": 1793931473819
-  },
   "269473863": {
    "n": 2,
    "vu": 1796452966679
@@ -41851,9 +41854,9 @@
  },
  "bilan": {
   "depuis": 1796518614359,
-  "passages": 71,
-  "nouvelles": 25,
-  "marque": 7,
+  "passages": 86,
+  "nouvelles": 27,
+  "marque": 8,
   "etat": 2,
   "prix": 2,
   "accessoire": 0,
@@ -41862,7 +41865,7 @@
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 2,
-  "sansCote": 10,
+  "sansCote": 11,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11083486458",
-  "11083671938",
-  "11083728942",
-  "11083623574",
   "11083726812",
   "11083722938",
   "11083592037",
@@ -3999,7 +3995,11 @@
   "11103919279",
   "11103932943",
   "11103939861",
-  "11103959903"
+  "11103959903",
+  "11104026763",
+  "11104021902",
+  "11104060682",
+  "11087393894"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16667,6 +16667,20 @@
   },
   "modele:sony a6000 alpha|2@3075": {
    "date": 1796525116562,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 1100d f 1 8|2@3075": {
+   "date": 1796526394778,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d3400|3@3075": {
+   "date": 1796526901083,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -41861,9 +41875,9 @@
  },
  "bilan": {
   "depuis": 1796525876727,
-  "passages": 4,
-  "nouvelles": 0,
-  "marque": 0,
+  "passages": 19,
+  "nouvelles": 4,
+  "marque": 2,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -41872,7 +41886,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
@@ -43793,7 +43807,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11028949757-minox-36gt",
    "date": 1796522962796,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1796526584692
   }
  ],
  "dernierRecap": "2026-12-05"

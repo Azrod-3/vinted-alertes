@@ -1,6 +1,5 @@
 {
  "vues": [
-  "11083644403",
   "11083677206",
   "11083661347",
   "11083676212",
@@ -3999,7 +3998,8 @@
   "11104229196",
   "11104225514",
   "11104266870",
-  "11104350369"
+  "11104350369",
+  "11104479494"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16695,6 +16695,13 @@
   },
   "modele:kodak fz45 camara|4@3075": {
    "date": 1796528550765,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic tz18 etui|2@3075": {
+   "date": 1796534505599,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -41885,8 +41892,8 @@
  },
  "bilan": {
   "depuis": 1796533113296,
-  "passages": 10,
-  "nouvelles": 0,
+  "passages": 25,
+  "nouvelles": 1,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -41896,7 +41903,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

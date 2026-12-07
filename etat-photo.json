@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11101269571",
-  "11101249755",
-  "11101247713",
-  "11101223310",
   "11101171136",
   "11101192707",
   "11101165301",
@@ -3999,7 +3995,11 @@
   "11119061304",
   "11119055867",
   "11119057014",
-  "11119067922"
+  "11119067922",
+  "11119121524",
+  "11119132485",
+  "11119145327",
+  "11119163386"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5047,13 +5047,6 @@
   },
   "modele:kodak az421 pixpro|2@3075": {
    "date": 1796566528620,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon g7x|2@3075": {
-   "date": 1796432566181,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18134,6 +18127,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon d3500|3@3075": {
+   "date": 1796605095062,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon eos50 accessoires|2@3075": {
+   "date": 1796605222173,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 750d|2@3075": {
+   "date": 1796605349153,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc p72 3 2mp|1@3075": {
+   "date": 1796605475953,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -30462,8 +30483,8 @@
    "vu": 1794927595165
   },
   "176257179": {
-   "n": 2,
-   "vu": 1794754042211
+   "n": 3,
+   "vu": 1796605094156
   },
   "176383856": {
    "n": 3,
@@ -43708,8 +43729,8 @@
  },
  "bilan": {
   "depuis": 1796603765842,
-  "passages": 13,
-  "nouvelles": 7,
+  "passages": 28,
+  "nouvelles": 11,
   "marque": 2,
   "etat": 0,
   "prix": 0,
@@ -43719,7 +43740,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 2,
-  "sansCote": 3,
+  "sansCote": 7,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

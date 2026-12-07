@@ -1,21 +1,5 @@
 {
  "vues": [
-  "11107827486",
-  "11107812294",
-  "11107806400",
-  "11107809803",
-  "11107843439",
-  "11107847193",
-  "11107844579",
-  "11107840277",
-  "11107828205",
-  "11107824184",
-  "11107870100",
-  "11107867257",
-  "11107860866",
-  "11107857024",
-  "11107845210",
-  "11107844157",
   "11107880775",
   "11107883127",
   "11107884422",
@@ -3999,7 +3983,23 @@
   "11131404715",
   "11131394564",
   "11131413650",
-  "11131406902"
+  "11131406902",
+  "11131427173",
+  "11131430276",
+  "11131453141",
+  "11131453892",
+  "11131460200",
+  "11131455659",
+  "11131455324",
+  "11131467585",
+  "11131471843",
+  "11131500655",
+  "11131490706",
+  "11131496791",
+  "11131519314",
+  "11131542638",
+  "11131531843",
+  "11131532151"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4527,13 +4527,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:canon eos2000d|2@3075": {
-   "date": 1796512267528,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:canon 4000d eos|3@3075": {
    "date": 1796599460358,
    "mediane": null,
@@ -4543,13 +4536,6 @@
   },
   "modele:canon g7x mark|4@3075": {
    "date": 1796551298235,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony 6400 alpha|2@3075": {
-   "date": 1796511504913,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5285,34 +5271,6 @@
   },
   "modele:panasonic tz90 lumix|2@3075": {
    "date": 1796641001027,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:minolta f35 camara|2@3076": {
-   "date": 1796511505685,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon b500 40x|2@3075": {
-   "date": 1796512013727,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:zeiss t5 kyocera|2@3076": {
-   "date": 1796512014345,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 200d mark|2@3075": {
-   "date": 1796512394387,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16832,6 +16790,48 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:fujifilm jx520 finepix|2@3075": {
+   "date": 1796684324282,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon a4050 powershot|2@3075": {
+   "date": 1796684577212,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony 7iii alpha|2@3075": {
+   "date": 1796684830263,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon sx740hs|1@3075": {
+   "date": 1796685209562,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm x s20 f 4|2@3075": {
+   "date": 1796685210230,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus d 700|2@3075": {
+   "date": 1796685211056,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -21682,10 +21682,6 @@
   "49716484": {
    "n": 12,
    "vu": 1795764934320
-  },
-  "49730979": {
-   "n": 4,
-   "vu": 1794092780557
   },
   "49732873": {
    "n": 2,
@@ -32128,8 +32124,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 219,
-   "vu": 1796684065281
+   "n": 222,
+   "vu": 1796684829580
   },
   "254768958": {
    "n": 2,
@@ -33644,8 +33640,8 @@
    "vu": 1795120157228
   },
   "281874187": {
-   "n": 16,
-   "vu": 1796683427905
+   "n": 17,
+   "vu": 1796684576536
   },
   "281904882": {
    "n": 2,
@@ -36776,8 +36772,8 @@
    "vu": 1796562865880
   },
   "3150194811": {
-   "n": 9,
-   "vu": 1796425589492
+   "n": 11,
+   "vu": 1796684703410
   },
   "3150202095": {
    "n": 3,
@@ -42110,18 +42106,18 @@
  },
  "bilan": {
   "depuis": 1796681431560,
-  "passages": 43,
-  "nouvelles": 91,
-  "marque": 24,
-  "etat": 9,
+  "passages": 58,
+  "nouvelles": 107,
+  "marque": 28,
+  "etat": 11,
   "prix": 3,
   "accessoire": 0,
   "lot": 1,
   "fausse": 1,
   "imitation": 0,
   "pro": 3,
-  "vendeurSpecialise": 16,
-  "sansCote": 125,
+  "vendeurSpecialise": 20,
+  "sansCote": 131,
   "chere": 4,
   "description": 0,
   "scoreFaible": 0,

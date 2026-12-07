@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11111298355",
-  "11111298983",
-  "11111296989",
-  "11111296120",
-  "11111293680",
-  "11111293413",
-  "11111294803",
-  "11111284100",
   "11111283342",
   "11111292521",
   "11111286747",
@@ -3999,7 +3991,15 @@
   "11119526536",
   "11119576165",
   "11119589837",
-  "11119566747"
+  "11119566747",
+  "11119604859",
+  "11101209868",
+  "11119626268",
+  "11119637619",
+  "11119644561",
+  "11119658668",
+  "11119651996",
+  "11119088458"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4708,20 +4708,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:tissot prx facture|2": {
-   "date": 1796437838689,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:festina f20463 3 timeless|2": {
-   "date": 1796438224349,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:citizen aw1244 56a eco|2": {
    "date": 1796439767346,
@@ -12516,6 +12502,27 @@
   },
   "modele:tissot prx powermatic|3": {
    "date": 1796610058998,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:tissot relogio tradition|4": {
+   "date": 1796610709704,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:tissot ballade green|3": {
+   "date": 1796610838744,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:tissot fundo azul|2": {
+   "date": 1796610839375,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -54082,6 +54089,10 @@
   "138962066": {
    "n": 2,
    "vu": 1795059522359
+  },
+  "138968693": {
+   "n": 3,
+   "vu": 1796610838239
   },
   "138988878": {
    "n": 37,
@@ -113452,8 +113463,8 @@
    "vu": 1794208221381
   },
   "3210184974": {
-   "n": 3,
-   "vu": 1796597506679
+   "n": 4,
+   "vu": 1796610198017
   },
   "3210208561": {
    "n": 2,
@@ -119534,9 +119545,9 @@
  },
  "bilan": {
   "depuis": 1796608270186,
-  "passages": 43,
-  "nouvelles": 12,
-  "marque": 10,
+  "passages": 65,
+  "nouvelles": 20,
+  "marque": 15,
   "etat": 1,
   "prix": 0,
   "accessoire": 0,
@@ -119546,7 +119557,7 @@
   "pro": 0,
   "vendeurSpecialise": 0,
   "sansCote": 0,
-  "chere": 1,
+  "chere": 4,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

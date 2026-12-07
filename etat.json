@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11111298422",
-  "11111301733",
-  "11111301334",
-  "11111298123",
-  "11111299155",
   "11111298355",
   "11111298983",
   "11111296989",
@@ -3999,7 +3994,12 @@
   "11119466459",
   "11119456208",
   "11119470238",
-  "11119493876"
+  "11119493876",
+  "11119518513",
+  "11119526536",
+  "11119576165",
+  "11119589837",
+  "11119566747"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4708,13 +4708,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:junghans armbanduhren funktionsfahig|1": {
-   "date": 1796436809544,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:tissot prx facture|2": {
    "date": 1796437838689,
@@ -12516,6 +12509,13 @@
   },
   "modele:ice watch ola armbanduhr|2": {
    "date": 1796608269618,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:tissot prx powermatic|3": {
+   "date": 1796610058998,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -119534,10 +119534,10 @@
  },
  "bilan": {
   "depuis": 1796608270186,
-  "passages": 21,
-  "nouvelles": 7,
-  "marque": 7,
-  "etat": 0,
+  "passages": 43,
+  "nouvelles": 12,
+  "marque": 10,
+  "etat": 1,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
@@ -119546,7 +119546,7 @@
   "pro": 0,
   "vendeurSpecialise": 0,
   "sansCote": 0,
-  "chere": 0,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

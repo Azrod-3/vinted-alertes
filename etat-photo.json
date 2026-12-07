@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11101096942",
-  "11101095953",
-  "11101068751",
   "11101035133",
   "11101017847",
   "11101028230",
@@ -3999,7 +3996,10 @@
   "11119497072",
   "11119510248",
   "11119548413",
-  "11119566710"
+  "11119566710",
+  "11119625645",
+  "11119659423",
+  "11119676480"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4281,13 +4281,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
-  },
-  "marque:zeiss@3075": {
-   "date": 1796438008116,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "marque"
   },
   "modele:kodak fz55 pixpro|2@3075": {
    "date": 1796504132498,
@@ -5047,27 +5040,6 @@
   },
   "modele:kodak az421 pixpro|2@3075": {
    "date": 1796566528620,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 7d camara|1@3075": {
-   "date": 1796437628696,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:zeiss dsc r1 sony|2@3075": {
-   "date": 1796438008834,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:minolta 505si dynax|1@3076": {
-   "date": 1796438009611,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -37621,8 +37593,8 @@
    "vu": 1796378736540
   },
   "3138957823": {
-   "n": 181,
-   "vu": 1796609913638
+   "n": 183,
+   "vu": 1796611178448
   },
   "3138981905": {
    "n": 2,
@@ -43738,19 +43710,19 @@
   }
  },
  "bilan": {
-  "depuis": 1796603765842,
-  "passages": 103,
-  "nouvelles": 21,
-  "marque": 4,
+  "depuis": 1796610989119,
+  "passages": 4,
+  "nouvelles": 1,
+  "marque": 0,
   "etat": 0,
-  "prix": 1,
-  "accessoire": 1,
+  "prix": 0,
+  "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 3,
-  "vendeurSpecialise": 3,
-  "sansCote": 9,
+  "pro": 1,
+  "vendeurSpecialise": 0,
+  "sansCote": 0,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

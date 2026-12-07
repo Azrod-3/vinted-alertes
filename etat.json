@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11111364720",
-  "11111364940",
-  "11111363461",
-  "11111365590",
-  "11111366891",
-  "11111363172",
-  "11111357862",
-  "11111360310",
-  "11111356987",
-  "11111355009",
-  "11111356905",
-  "11111354380",
   "11111355593",
   "11111355041",
   "11111348177",
@@ -3999,7 +3987,19 @@
   "11120332130",
   "11120331686",
   "11120342224",
-  "11120340327"
+  "11120340327",
+  "11120345634",
+  "11120351165",
+  "11120348721",
+  "11120353815",
+  "11120364310",
+  "11120362259",
+  "11120360250",
+  "11120368902",
+  "11120374712",
+  "11120370449",
+  "11120370429",
+  "11116181623"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4708,20 +4708,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:hamilton kakhi|2": {
-   "date": 1796450027590,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:tissot t660 titanium|2": {
-   "date": 1796450156613,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:eterna 111 4138 41 royal|1": {
    "date": 1796450545736,
@@ -6565,7 +6551,7 @@
    "niveau": "modèle"
   },
   "modele:tissot prx powermatic|2": {
-   "date": 1796486950760,
+   "date": 1796622367688,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12513,6 +12499,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:tissot prc200 automatic|1": {
+   "date": 1796622495949,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:longines controscatola|2": {
+   "date": 1796622751725,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -12813,8 +12813,8 @@
    "vu": 1795345549058
   },
   "10995542": {
-   "n": 11,
-   "vu": 1795373040460
+   "n": 12,
+   "vu": 1796622623665
   },
   "11031852": {
    "n": 2,
@@ -23521,8 +23521,8 @@
    "vu": 1796126174052
   },
   "36420663": {
-   "n": 2,
-   "vu": 1795267455288
+   "n": 3,
+   "vu": 1796623007859
   },
   "36422806": {
    "n": 19,
@@ -33513,8 +33513,8 @@
    "vu": 1796207660861
   },
   "57005744": {
-   "n": 20,
-   "vu": 1796622108310
+   "n": 21,
+   "vu": 1796622751144
   },
   "57025349": {
    "n": 2,
@@ -41071,6 +41071,10 @@
   "74838849": {
    "n": 2,
    "vu": 1794435053499
+  },
+  "74841413": {
+   "n": 2,
+   "vu": 1796623007859
   },
   "74847603": {
    "n": 2,
@@ -56709,8 +56713,8 @@
    "vu": 1796133018177
   },
   "155244653": {
-   "n": 172,
-   "vu": 1796620700733
+   "n": 173,
+   "vu": 1796622751144
   },
   "155245233": {
    "n": 3,
@@ -75093,8 +75097,8 @@
    "vu": 1796574028274
   },
   "259441897": {
-   "n": 55,
-   "vu": 1795196506106
+   "n": 56,
+   "vu": 1796622495214
   },
   "259457851": {
    "n": 36,
@@ -82073,8 +82077,8 @@
    "vu": 1795210492348
   },
   "289499728": {
-   "n": 337,
-   "vu": 1796543875208
+   "n": 338,
+   "vu": 1796623007859
   },
   "289503375": {
    "n": 5,
@@ -119538,19 +119542,19 @@
   }
  },
  "bilan": {
-  "depuis": 1796619165296,
-  "passages": 73,
-  "nouvelles": 61,
-  "marque": 44,
-  "etat": 6,
+  "depuis": 1796622794746,
+  "passages": 10,
+  "nouvelles": 5,
+  "marque": 4,
+  "etat": 0,
   "prix": 0,
-  "accessoire": 1,
-  "lot": 1,
+  "accessoire": 0,
+  "lot": 0,
   "fausse": 1,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 4,
-  "sansCote": 4,
+  "vendeurSpecialise": 0,
+  "sansCote": 0,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
@@ -119560,17 +119564,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11025408855,
-   "titre": "Rolex GMT-Master II „Batman\" von Enrique Napp",
-   "prix": 499,
-   "cote": 14400,
-   "score": 94,
-   "lien": "https://www.vinted.fr/items/11025408855-rolex-gmt-master-ii-batman-von-enrique-napp",
-   "date": 1796137211884,
-   "statut": "en vente",
-   "verifieA": 1796140835838
-  },
   {
    "id": 11046798724,
    "titre": "Squale 1545 NOS garanzia",
@@ -122859,6 +122852,16 @@
    "date": 1796608269759,
    "statut": "en vente",
    "verifieA": 1796611906989
+  },
+  {
+   "id": 11120362259,
+   "titre": "Controscatola Longines",
+   "prix": 5,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11120362259-controscatola-longines",
+   "date": 1796622752276,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-06"

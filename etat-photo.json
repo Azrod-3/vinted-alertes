@@ -1,16 +1,5 @@
 {
  "vues": [
-  "11108085298",
-  "11108080684",
-  "11108081178",
-  "11108077962",
-  "11108078008",
-  "11108111101",
-  "11108106462",
-  "11108097083",
-  "11108142113",
-  "11108117568",
-  "11108135654",
   "11108130989",
   "11108121288",
   "11108121987",
@@ -3999,7 +3988,18 @@
   "11131914212",
   "11131940397",
   "11131931560",
-  "11131936334"
+  "11131936334",
+  "11131955090",
+  "11131968993",
+  "11131957465",
+  "11131983943",
+  "11131986450",
+  "11132000508",
+  "11132017859",
+  "11132029718",
+  "11132030167",
+  "11132028196",
+  "11132017176"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4178,7 +4178,7 @@
    "niveau": "marque"
   },
   "marque:ricoh@3075": {
-   "date": 1796553288456,
+   "date": 1796689787893,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5264,34 +5264,6 @@
   },
   "modele:panasonic tz90 lumix|2@3075": {
    "date": 1796641001027,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony zv e10 wie|2@3075": {
-   "date": 1796516331595,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon s6600 y2k|2@3075": {
-   "date": 1796516586974,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony zv1|3@3075": {
-   "date": 1796516714013,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus e pl1 camara|2@3075": {
-   "date": 1796516714660,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16800,6 +16772,34 @@
   },
   "modele:canon sx270hs powershot|1@3075": {
    "date": 1796689027222,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:ricoh 16mp f 2 8|2@3075": {
+   "date": 1796689788423,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic gh5 rs3|3@3075": {
+   "date": 1796689915290,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a68 alpha|2@3075": {
+   "date": 1796689916188,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon ixus digitalkamera|1@3075": {
+   "date": 1796689917184,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -32096,8 +32096,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 232,
-   "vu": 1796689026572
+   "n": 235,
+   "vu": 1796689914818
   },
   "254768958": {
    "n": 2,
@@ -37468,8 +37468,8 @@
    "vu": 1796504126208
   },
   "3162009653": {
-   "n": 22,
-   "vu": 1796643192799
+   "n": 23,
+   "vu": 1796689660768
   },
   "3162028329": {
    "n": 5,
@@ -37824,8 +37824,8 @@
    "vu": 1795513283639
   },
   "3168798817": {
-   "n": 11,
-   "vu": 1796614598209
+   "n": 12,
+   "vu": 1796689281813
   },
   "3168862868": {
    "n": 2,
@@ -39276,8 +39276,8 @@
    "vu": 1795883062215
   },
   "3190730450": {
-   "n": 7,
-   "vu": 1794762685847
+   "n": 8,
+   "vu": 1796689155547
   },
   "3190779791": {
    "n": 3,
@@ -42082,19 +42082,19 @@
  },
  "bilan": {
   "depuis": 1796688647407,
-  "passages": 6,
-  "nouvelles": 5,
-  "marque": 2,
-  "etat": 0,
+  "passages": 21,
+  "nouvelles": 16,
+  "marque": 4,
+  "etat": 1,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 1,
-  "sansCote": 2,
-  "chere": 0,
+  "vendeurSpecialise": 5,
+  "sansCote": 5,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

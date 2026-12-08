@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11122721079",
-  "11122722245",
-  "11122714204",
-  "11122719088",
-  "11122765802",
-  "11122765869",
-  "11122758482",
-  "11122754873",
-  "11122754460",
   "11122759506",
   "11122758471",
   "11122756631",
@@ -3999,7 +3990,16 @@
   "11132483379",
   "11132478573",
   "11130864015",
-  "11129896097"
+  "11129896097",
+  "11132485418",
+  "11132484741",
+  "11132501637",
+  "11132511042",
+  "11132529326",
+  "11132527833",
+  "11132527360",
+  "11132520781",
+  "11132568072"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4262,7 +4262,7 @@
    "niveau": "marque"
   },
   "marque:enicar": {
-   "date": 1796571414127,
+   "date": 1796695029973,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4837,13 +4837,6 @@
   },
   "modele:citizen ecodrive|2": {
    "date": 1796655892885,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:q q relogio water|3": {
-   "date": 1796522225705,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5536,7 +5529,7 @@
    "niveau": "modèle"
   },
   "modele:festina multifonctions|1": {
-   "date": 1796560411932,
+   "date": 1796695800094,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11165,6 +11158,13 @@
   },
   "modele:fossil chronographe cadran|2": {
    "date": 1796694770855,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:enicar sherpagraph bracelets|2": {
+   "date": 1796695030491,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -70541,8 +70541,8 @@
    "vu": 1794570808661
   },
   "251175151": {
-   "n": 2,
-   "vu": 1796692706772
+   "n": 3,
+   "vu": 1796695158759
   },
   "251180560": {
    "n": 17,
@@ -83279,10 +83279,6 @@
   "311488558": {
    "n": 2,
    "vu": 1796048336006
-  },
-  "311489365": {
-   "n": 2,
-   "vu": 1794103136812
   },
   "311490346": {
    "n": 2,
@@ -116630,19 +116626,19 @@
   }
  },
  "bilan": {
-  "depuis": 1796691978683,
-  "passages": 67,
-  "nouvelles": 42,
-  "marque": 33,
+  "depuis": 1796695584823,
+  "passages": 5,
+  "nouvelles": 1,
+  "marque": 0,
   "etat": 0,
-  "prix": 1,
+  "prix": 0,
   "accessoire": 0,
   "lot": 0,
-  "fausse": 2,
+  "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 3,
-  "sansCote": 3,
+  "vendeurSpecialise": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

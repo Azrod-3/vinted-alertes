@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11092622738",
-  "11117822042",
-  "11117817667",
-  "11117834268",
-  "11117815775",
   "11117815859",
   "11117852183",
   "11117843977",
@@ -3999,7 +3994,12 @@
   "11144892766",
   "11144887829",
   "11144878354",
-  "11144879168"
+  "11144879168",
+  "11144944402",
+  "11144934602",
+  "11144948125",
+  "11144965908",
+  "11144971052"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13927,6 +13927,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony dsc w190 cyber|1@3075": {
+   "date": 1796773701459,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a700 dslr|2@3075": {
+   "date": 1796773828252,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:cosina nikon micro|2@3076": {
+   "date": 1796773955305,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony 600 a6700|2@3075": {
+   "date": 1796774082107,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -14693,10 +14721,6 @@
   "16499735": {
    "n": 14,
    "vu": 1794479153594
-  },
-  "16537480": {
-   "n": 4,
-   "vu": 1794181241108
   },
   "16545902": {
    "n": 3,
@@ -38511,8 +38535,8 @@
    "vu": 1796732221719
   },
   "3225595710": {
-   "n": 2,
-   "vu": 1796715583307
+   "n": 3,
+   "vu": 1796773700125
   },
   "3225655576": {
    "n": 3,
@@ -38524,24 +38548,24 @@
   }
  },
  "bilan": {
-  "depuis": 1796766419067,
-  "passages": 106,
-  "nouvelles": 172,
-  "marque": 47,
-  "etat": 1,
-  "prix": 10,
-  "accessoire": 3,
+  "depuis": 1796773635305,
+  "passages": 8,
+  "nouvelles": 5,
+  "marque": 1,
+  "etat": 0,
+  "prix": 0,
+  "accessoire": 0,
   "lot": 0,
-  "fausse": 1,
+  "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 24,
-  "sansCote": 83,
-  "chere": 2,
+  "vendeurSpecialise": 0,
+  "sansCote": 4,
+  "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 1
+  "alertes": 0
  },
  "panne": null,
  "panneDebut": null,
@@ -39984,7 +40008,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11144470879-rollei-compactline-130-blau-digitalkamera-10-mp-mit-ovp-zubehorer-preis-verhandelbar",
    "date": 1796769629195,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1796773256885
   }
  ],
  "dernierRecap": "2026-12-08"

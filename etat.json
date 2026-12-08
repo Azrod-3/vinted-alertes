@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11122732450",
-  "11122726766",
-  "11122727495",
-  "11122729521",
-  "11122729014",
-  "11122727669",
-  "11122728017",
-  "11122729126",
-  "11122721424",
-  "11122725828",
   "11122721079",
   "11122722245",
   "11122714204",
@@ -3999,7 +3989,17 @@
   "11132396856",
   "11132397972",
   "11132396991",
-  "11132394345"
+  "11132394345",
+  "11132401572",
+  "11069085022",
+  "11132436450",
+  "11132434605",
+  "11132432009",
+  "11132438867",
+  "11132483379",
+  "11132478573",
+  "11130864015",
+  "11129896097"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4837,20 +4837,6 @@
   },
   "modele:citizen ecodrive|2": {
    "date": 1796655892885,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:tissot pr50 j374 474|2": {
-   "date": 1796521192002,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:festina f 6833|2": {
-   "date": 1796521839201,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11172,6 +11158,13 @@
   },
   "modele:eterna kontiki neptune|3": {
    "date": 1796690781238,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fossil chronographe cadran|2": {
+   "date": 1796694770855,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -57100,8 +57093,8 @@
    "vu": 1796644730749
   },
   "168551870": {
-   "n": 358,
-   "vu": 1796690267006
+   "n": 359,
+   "vu": 1796694770179
   },
   "168567924": {
    "n": 41,
@@ -93375,6 +93368,10 @@
    "n": 2,
    "vu": 1796570884199
   },
+  "3157197782": {
+   "n": 3,
+   "vu": 1796694770178
+  },
   "3157227040": {
    "n": 5,
    "vu": 1794913471880
@@ -116634,9 +116631,9 @@
  },
  "bilan": {
   "depuis": 1796691978683,
-  "passages": 45,
-  "nouvelles": 32,
-  "marque": 25,
+  "passages": 67,
+  "nouvelles": 42,
+  "marque": 33,
   "etat": 0,
   "prix": 1,
   "accessoire": 0,
@@ -116645,7 +116642,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 3,
-  "sansCote": 1,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

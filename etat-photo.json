@@ -1,20 +1,5 @@
 {
  "vues": [
-  "11107973017",
-  "11107975066",
-  "11108012439",
-  "11108009758",
-  "11108005257",
-  "11108004329",
-  "11107990769",
-  "11107988755",
-  "11107978965",
-  "11108024235",
-  "11108013812",
-  "11108007483",
-  "11108045447",
-  "11108043512",
-  "11108044033",
   "11055923773",
   "11108029020",
   "11108028195",
@@ -3999,7 +3984,22 @@
   "11131747845",
   "11131737966",
   "11131746575",
-  "11127441587"
+  "11127441587",
+  "11131768014",
+  "11131756136",
+  "11131539364",
+  "11131747094",
+  "11131521146",
+  "11131794396",
+  "11131785794",
+  "11131784631",
+  "11131807274",
+  "11131802789",
+  "11131809164",
+  "11131826380",
+  "11131818287",
+  "11131837990",
+  "11131838990"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4997,7 +4997,7 @@
    "niveau": "modèle"
   },
   "marque:yashica@3075": {
-   "date": 1796597418961,
+   "date": 1796687633092,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5264,48 +5264,6 @@
   },
   "modele:panasonic tz90 lumix|2@3075": {
    "date": 1796641001027,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 400d camara|2@3075": {
-   "date": 1796514426875,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak m550 y2k|2@3075": {
-   "date": 1796514427507,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax 80v espio|2@3076": {
-   "date": 1796514428416,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon apparai|2@3075": {
-   "date": 1796514935802,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony rx1|2@3075": {
-   "date": 1796514936529,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak stampante|3@3075": {
-   "date": 1796515189495,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16800,6 +16758,41 @@
   },
   "modele:fujifilm 2800 bridge|2@3075": {
    "date": 1796686870208,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon t60 f 2 8|2@3076": {
+   "date": 1796687251429,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon t70 f 1 8|2@3076": {
+   "date": 1796687252140,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon t80 analogica|2@3076": {
+   "date": 1796687253005,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon z50 1 100|2@3075": {
+   "date": 1796687506040,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica camara digimate|4@3075": {
+   "date": 1796687633755,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -31588,8 +31581,8 @@
    "vu": 1794904817308
   },
   "248638618": {
-   "n": 29,
-   "vu": 1796681409711
+   "n": 30,
+   "vu": 1796688012500
   },
   "248653797": {
    "n": 2,
@@ -31682,6 +31675,10 @@
   "249643149": {
    "n": 4,
    "vu": 1795551670493
+  },
+  "249667160": {
+   "n": 3,
+   "vu": 1796687250602
   },
   "249742431": {
    "n": 5,
@@ -32088,8 +32085,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 225,
-   "vu": 1796685975423
+   "n": 228,
+   "vu": 1796687886235
   },
   "254768958": {
    "n": 2,
@@ -32540,8 +32537,8 @@
    "vu": 1796681409714
   },
   "262732977": {
-   "n": 31,
-   "vu": 1796685975423
+   "n": 35,
+   "vu": 1796688012501
   },
   "262753668": {
    "n": 2,
@@ -42074,18 +42071,18 @@
  },
  "bilan": {
   "depuis": 1796681431560,
-  "passages": 88,
-  "nouvelles": 142,
-  "marque": 45,
+  "passages": 103,
+  "nouvelles": 157,
+  "marque": 50,
   "etat": 12,
   "prix": 4,
-  "accessoire": 0,
+  "accessoire": 1,
   "lot": 1,
   "fausse": 1,
   "imitation": 0,
   "pro": 4,
-  "vendeurSpecialise": 27,
-  "sansCote": 139,
+  "vendeurSpecialise": 31,
+  "sansCote": 144,
   "chere": 4,
   "description": 0,
   "scoreFaible": 0,

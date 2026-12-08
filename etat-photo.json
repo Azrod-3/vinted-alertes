@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11108240275",
-  "11108238898",
-  "11108234047",
-  "11108226375",
-  "11108225518",
-  "11108232060",
   "11108224298",
   "11108219749",
   "11108209283",
@@ -3999,7 +3993,13 @@
   "11132604323",
   "11132616568",
   "11132631607",
-  "11132638749"
+  "11132638749",
+  "11132650271",
+  "11132656488",
+  "11132694901",
+  "11132708870",
+  "11127889376",
+  "11045341625"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -7727,7 +7727,7 @@
    "niveau": "modèle"
   },
   "modele:fujifilm x100f schwarz|1@3075": {
-   "date": 1796559853335,
+   "date": 1796697523567,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16751,6 +16751,27 @@
   },
   "modele:olympus 115 mju|2@3076": {
    "date": 1796691692402,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:zeiss ikon contessa lbe|2@3076": {
+   "date": 1796696764261,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d5300 objetivo|3@3075": {
+   "date": 1796697269928,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a7 alpha|2@3075": {
+   "date": 1796697396823,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -28218,10 +28239,6 @@
    "n": 2,
    "vu": 1794571997421
   },
-  "156675224": {
-   "n": 2,
-   "vu": 1794105244778
-  },
   "157034160": {
    "n": 2,
    "vu": 1795260174696
@@ -31455,8 +31472,8 @@
    "vu": 1794746714415
   },
   "247338723": {
-   "n": 36,
-   "vu": 1796582030932
+   "n": 37,
+   "vu": 1796697395985
   },
   "247380712": {
    "n": 3,
@@ -35214,10 +35231,6 @@
    "n": 3,
    "vu": 1795953293723
   },
-  "3125437135": {
-   "n": 2,
-   "vu": 1794105244778
-  },
   "3125526338": {
    "n": 2,
    "vu": 1795436687764
@@ -37047,8 +37060,8 @@
    "vu": 1796591757680
   },
   "3155244578": {
-   "n": 41,
-   "vu": 1796696635047
+   "n": 42,
+   "vu": 1796696763645
   },
   "3155310647": {
    "n": 20,
@@ -42033,19 +42046,19 @@
  },
  "bilan": {
   "depuis": 1796695868396,
-  "passages": 12,
-  "nouvelles": 7,
-  "marque": 4,
+  "passages": 27,
+  "nouvelles": 13,
+  "marque": 5,
   "etat": 2,
-  "prix": 1,
+  "prix": 2,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
-  "chere": 0,
+  "sansCote": 3,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

@@ -1,6 +1,5 @@
 {
  "vues": [
-  "11108219749",
   "11108209283",
   "11108211239",
   "11108222186",
@@ -3999,7 +3998,8 @@
   "11132708870",
   "11127889376",
   "11045341625",
-  "11132747619"
+  "11132747619",
+  "11132854247"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16772,6 +16772,13 @@
   },
   "modele:sony a7 alpha|2@3075": {
    "date": 1796697396823,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s2600|2@3075": {
+   "date": 1796699168504,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -42046,8 +42053,8 @@
  },
  "bilan": {
   "depuis": 1796695868396,
-  "passages": 42,
-  "nouvelles": 14,
+  "passages": 55,
+  "nouvelles": 15,
   "marque": 5,
   "etat": 2,
   "prix": 3,
@@ -42057,7 +42064,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 3,
+  "sansCote": 4,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11118732648",
-  "11118665802",
-  "11118662716",
-  "11118608892",
-  "11118584733",
-  "11118969295",
-  "11118836001",
-  "11118783829",
   "11118743875",
   "11118764783",
   "11118729140",
@@ -3999,7 +3991,15 @@
   "11146551713",
   "11146566207",
   "11146572955",
-  "11146573606"
+  "11146573606",
+  "11146573400",
+  "11146586322",
+  "11146586594",
+  "11129062192",
+  "11146611801",
+  "11146504533",
+  "11146621017",
+  "11146619947"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -14007,6 +14007,41 @@
   },
   "modele:nikon p510 coolpix|2@3075": {
    "date": 1796797527265,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dc tz90 30x|2@3075": {
+   "date": 1796797656911,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d7100 nikkor|2@3075": {
+   "date": 1796797783547,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon 4600 coolpix|2@3075": {
+   "date": 1796797784503,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic fz82 dek|4@3075": {
+   "date": 1796798415278,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:cosina c2 camara|2@3076": {
+   "date": 1796798543039,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -38605,9 +38640,9 @@
  },
  "bilan": {
   "depuis": 1796797274439,
-  "passages": 5,
-  "nouvelles": 3,
-  "marque": 2,
+  "passages": 20,
+  "nouvelles": 11,
+  "marque": 5,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -38616,7 +38651,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
+  "sansCote": 6,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11136530353",
-  "11136530017",
-  "11136525508",
-  "11136526617",
-  "11136525591",
   "11136464250",
   "11136523990",
   "11136522113",
@@ -3999,7 +3994,12 @@
   "11145840887",
   "11145846157",
   "11145893821",
-  "11145900103"
+  "11145900103",
+  "11145929362",
+  "11145925514",
+  "11145935917",
+  "11145902058",
+  "11145943832"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4094,7 +4094,7 @@
    "niveau": "marque"
   },
   "marque:longines": {
-   "date": 1796688466855,
+   "date": 1796785471466,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -10259,6 +10259,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:longines relogio boya|1": {
+   "date": 1796785472082,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -14525,6 +14532,10 @@
   "20427337": {
    "n": 8,
    "vu": 1796379633555
+  },
+  "20427689": {
+   "n": 2,
+   "vu": 1796785600956
   },
   "20432597": {
    "n": 5,
@@ -76575,8 +76586,8 @@
    "vu": 1794364962850
   },
   "288176953": {
-   "n": 58,
-   "vu": 1796773949764
+   "n": 59,
+   "vu": 1796785342235
   },
   "288184643": {
    "n": 58,
@@ -113181,9 +113192,9 @@
  },
  "bilan": {
   "depuis": 1796782370455,
-  "passages": 62,
-  "nouvelles": 16,
-  "marque": 11,
+  "passages": 78,
+  "nouvelles": 21,
+  "marque": 14,
   "etat": 0,
   "prix": 1,
   "accessoire": 1,
@@ -113192,8 +113203,8 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
-  "chere": 1,
+  "sansCote": 1,
+  "chere": 2,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

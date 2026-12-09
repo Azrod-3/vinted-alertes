@@ -1,22 +1,5 @@
 {
  "vues": [
-  "11121075176",
-  "11121077811",
-  "11121075419",
-  "11121063010",
-  "11121061394",
-  "11121060125",
-  "11121056748",
-  "11121052770",
-  "11121050208",
-  "11121041667",
-  "11121049020",
-  "11121034646",
-  "11121015889",
-  "11121003216",
-  "11120994393",
-  "11120996786",
-  "11094246257",
   "11120982998",
   "11120990361",
   "11120991321",
@@ -3999,7 +3982,24 @@
   "11146854488",
   "11146871158",
   "11146866965",
-  "11146865402"
+  "11146865402",
+  "11146877220",
+  "11146877491",
+  "11146872811",
+  "11146890165",
+  "10636683824",
+  "11146909067",
+  "11146907611",
+  "11146913647",
+  "11146930439",
+  "11146925502",
+  "11146940166",
+  "11146940569",
+  "11146938625",
+  "11146938238",
+  "11146934431",
+  "11142622608",
+  "11146944106"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4143,7 +4143,7 @@
    "niveau": "marque"
   },
   "marque:voigtlander@3076": {
-   "date": 1796681684828,
+   "date": 1796802484318,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -14186,6 +14186,62 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:pentax 120 y2k|2@3076": {
+   "date": 1796802483343,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:voigtlander vito anni|2@3076": {
+   "date": 1796802484976,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:praktica digitalkamera|2@3075": {
+   "date": 1796802864660,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic tz90 30x|2@3075": {
+   "date": 1796803117562,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s3300 coolpix|2@3075": {
+   "date": 1796803244266,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 5d mark|1@3075": {
+   "date": 1796803245210,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:lumix maquina|3@3075": {
+   "date": 1796803245902,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 700 camara|2@3075": {
+   "date": 1796803246571,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -16873,6 +16929,10 @@
    "n": 3,
    "vu": 1796027480069
   },
+  "31505118": {
+   "n": 2,
+   "vu": 1796802482554
+  },
   "31531623": {
    "n": 5,
    "vu": 1795801016987
@@ -18090,8 +18150,8 @@
    "vu": 1794232121590
   },
   "43413344": {
-   "n": 3,
-   "vu": 1795613205013
+   "n": 4,
+   "vu": 1796803243459
   },
   "43418188": {
    "n": 2,
@@ -18766,8 +18826,8 @@
    "vu": 1794831287329
   },
   "49361441": {
-   "n": 140,
-   "vu": 1796715583306
+   "n": 141,
+   "vu": 1796802863780
   },
   "49412459": {
    "n": 2,
@@ -30410,8 +30470,8 @@
    "vu": 1795617023852
   },
   "279233294": {
-   "n": 2,
-   "vu": 1796802225941
+   "n": 4,
+   "vu": 1796802863780
   },
   "279269956": {
    "n": 3,
@@ -34418,8 +34478,8 @@
    "vu": 1795016581297
   },
   "3164537749": {
-   "n": 90,
-   "vu": 1796649934586
+   "n": 91,
+   "vu": 1796802737898
   },
   "3164576746": {
    "n": 2,
@@ -37730,8 +37790,8 @@
    "vu": 1794240811136
   },
   "3211708834": {
-   "n": 4,
-   "vu": 1796199362000
+   "n": 5,
+   "vu": 1796803116799
   },
   "3211739630": {
    "n": 3,
@@ -38788,38 +38848,27 @@
  },
  "bilan": {
   "depuis": 1796797274439,
-  "passages": 80,
-  "nouvelles": 78,
-  "marque": 25,
-  "etat": 3,
+  "passages": 95,
+  "nouvelles": 95,
+  "marque": 28,
+  "etat": 4,
   "prix": 3,
   "accessoire": 1,
   "lot": 1,
   "fausse": 2,
   "imitation": 0,
-  "pro": 2,
-  "vendeurSpecialise": 7,
-  "sansCote": 32,
+  "pro": 3,
+  "vendeurSpecialise": 8,
+  "sansCote": 42,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 1
+  "alertes": 2
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11055283760,
-   "titre": "Digital Kamera digi cam 2000er retro vintage",
-   "prix": 14.99,
-   "cote": null,
-   "score": 20,
-   "lien": "https://www.vinted.fr/items/11055283760-digital-kamera-digi-cam-2000er-retro-vintage",
-   "date": 1796197705089,
-   "statut": "en vente",
-   "verifieA": 1796201355942
-  },
   {
    "id": 11055405800,
    "titre": "Fotoapparat",
@@ -40236,6 +40285,16 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11146781261-alte-kamera-zeiss-ikon-ikonta-30er-jahre",
    "date": 1796801210367,
+   "statut": null
+  },
+  {
+   "id": 11146872811,
+   "titre": "vintage Voigtländer Vito B anni 50 custodia in pelle originale",
+   "prix": 22,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11146872811-vintage-voigtlander-vito-b-anni-50-custodia-in-pelle-originale",
+   "date": 1796802485887,
    "statut": null
   }
  ],

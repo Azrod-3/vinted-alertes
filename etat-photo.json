@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11118257616",
-  "11118256386",
   "11118251020",
   "11118250073",
   "11118280295",
@@ -3999,7 +3997,9 @@
   "11146258449",
   "11146274106",
   "11146294376",
-  "11146309552"
+  "11146309552",
+  "11146325421",
+  "11146332564"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13951,6 +13951,13 @@
   },
   "modele:olympus fe 120 kompakt|2@3075": {
    "date": 1796791574397,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc s650 7 2mp|1@3075": {
+   "date": 1796792208233,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -38549,8 +38556,8 @@
  },
  "bilan": {
   "depuis": 1796790058253,
-  "passages": 29,
-  "nouvelles": 5,
+  "passages": 44,
+  "nouvelles": 7,
   "marque": 1,
   "etat": 1,
   "prix": 0,
@@ -38560,7 +38567,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 3,
+  "sansCote": 5,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

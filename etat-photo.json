@@ -1,25 +1,5 @@
 {
  "vues": [
-  "11119497072",
-  "11119510248",
-  "11119548413",
-  "11119566710",
-  "11119625645",
-  "11119659423",
-  "11119676480",
-  "11119726438",
-  "11119770787",
-  "11119815779",
-  "11119837648",
-  "11119863452",
-  "11119903987",
-  "11119916974",
-  "11119935515",
-  "11119946491",
-  "11119949339",
-  "11119993648",
-  "11120034620",
-  "11120074265",
   "11120104490",
   "11120137808",
   "11120172861",
@@ -3999,7 +3979,27 @@
   "11146723802",
   "11146722858",
   "11146729238",
-  "11146734143"
+  "11146734143",
+  "11146744139",
+  "11146743044",
+  "11146736967",
+  "11146740002",
+  "11146751941",
+  "11146747787",
+  "11146746948",
+  "11146756572",
+  "11146755305",
+  "11146758005",
+  "11146755471",
+  "11146768204",
+  "11146764737",
+  "11146762410",
+  "11146774941",
+  "11146772432",
+  "11146786964",
+  "11146781261",
+  "11146795167",
+  "11146788144"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4227,7 +4227,7 @@
    "niveau": "marque"
   },
   "marque:zeiss ikon@3076": {
-   "date": 1796681664662,
+   "date": 1796801208881,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -14109,6 +14109,48 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon 190 ixus|2@3075": {
+   "date": 1796800575239,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s6000 14mp|2@3075": {
+   "date": 1796800702706,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm s1000fd 12x|2@3075": {
+   "date": 1796800955296,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dc gx9 lumix|2@3075": {
+   "date": 1796801081958,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:zeiss ikon 30er alte|1@3076": {
+   "date": 1796801209407,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm x t3 1500|2@3075": {
+   "date": 1796801337924,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -15117,8 +15159,8 @@
    "vu": 1795958397844
   },
   "18003198": {
-   "n": 16,
-   "vu": 1796800446799
+   "n": 18,
+   "vu": 1796800828577
   },
   "18017880": {
    "n": 7,
@@ -15995,6 +16037,10 @@
   "24814876": {
    "n": 7,
    "vu": 1796566918205
+  },
+  "24836225": {
+   "n": 2,
+   "vu": 1796800828576
   },
   "24863355": {
    "n": 2,
@@ -31080,10 +31126,6 @@
    "n": 3,
    "vu": 1796647069579
   },
-  "292777875": {
-   "n": 2,
-   "vu": 1794208562544
-  },
   "292824483": {
    "n": 2,
    "vu": 1795009788194
@@ -35645,8 +35687,8 @@
    "vu": 1795354086070
   },
   "3187357243": {
-   "n": 4,
-   "vu": 1795450688851
+   "n": 5,
+   "vu": 1796800574510
   },
   "3187392731": {
    "n": 2,
@@ -38697,66 +38739,33 @@
    "vu": 1796759192353
   },
   "3226035833": {
-   "n": 2,
-   "vu": 1796799937861
+   "n": 3,
+   "vu": 1796800702002
   }
  },
  "bilan": {
   "depuis": 1796797274439,
-  "passages": 50,
-  "nouvelles": 40,
-  "marque": 13,
-  "etat": 1,
-  "prix": 0,
+  "passages": 65,
+  "nouvelles": 60,
+  "marque": 20,
+  "etat": 2,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 2,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 5,
-  "sansCote": 17,
+  "vendeurSpecialise": 7,
+  "sansCote": 25,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11053241756,
-   "titre": "Appareil Photo Argentique Vintage Mamiya/Sekor 1000 DTL + Objectif 55mm f/1.8",
-   "prix": 60,
-   "cote": null,
-   "score": 22,
-   "lien": "https://www.vinted.fr/items/11053241756-appareil-photo-argentique-vintage-mamiyasekor-1000-dtl-objectif-55mm-f18",
-   "date": 1796195685614,
-   "statut": "en vente",
-   "verifieA": 1796199294036
-  },
-  {
-   "id": 11053434004,
-   "titre": "Vintage Kameea",
-   "prix": 16,
-   "cote": null,
-   "score": 20,
-   "lien": "https://www.vinted.fr/items/11053434004-vintage-kameea",
-   "date": 1796195685706,
-   "statut": "en vente",
-   "verifieA": 1796199294851
-  },
-  {
-   "id": 11051879204,
-   "titre": "Voigtlander vitomatic 1a camera (550)",
-   "prix": 39.99,
-   "cote": null,
-   "score": 20,
-   "lien": "https://www.vinted.fr/items/11051879204-voigtlander-vitomatic-1a-camera-550",
-   "date": 1796195855008,
-   "statut": "en vente",
-   "verifieA": 1796199494435
-  },
   {
    "id": 11055283760,
    "titre": "Digital Kamera digi cam 2000er retro vintage",
@@ -40173,6 +40182,17 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11146545089-minox-35-el-foto-kamera-mit-ledertasche",
    "date": 1796797022208,
+   "statut": "en vente",
+   "verifieA": 1796800638929
+  },
+  {
+   "id": 11146781261,
+   "titre": "Alte Kamera Zeiss Ikon Ikonta 30er Jahre",
+   "prix": 25,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11146781261-alte-kamera-zeiss-ikon-ikonta-30er-jahre",
+   "date": 1796801210367,
    "statut": null
   }
  ],

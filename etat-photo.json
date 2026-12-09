@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11118240605",
-  "11118245410",
-  "11118260142",
   "11118257616",
   "11118256386",
   "11118251020",
@@ -3999,7 +3996,10 @@
   "11145503088",
   "11145273597",
   "11139141004",
-  "11146258449"
+  "11146258449",
+  "11146274106",
+  "11146294376",
+  "11146309552"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5159,13 +5159,6 @@
   },
   "modele:nikon d5100 spiegelreflexkamera|2@3075": {
    "date": 1796722001284,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon s2700 coolpix|2@3075": {
-   "date": 1796618907720,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13951,6 +13944,13 @@
   },
   "modele:kodak stampante|4@3075": {
    "date": 1796790814791,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus fe 120 kompakt|2@3075": {
+   "date": 1796791574397,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -38549,10 +38549,10 @@
  },
  "bilan": {
   "depuis": 1796790058253,
-  "passages": 14,
-  "nouvelles": 2,
+  "passages": 29,
+  "nouvelles": 5,
   "marque": 1,
-  "etat": 0,
+  "etat": 1,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
@@ -38560,7 +38560,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

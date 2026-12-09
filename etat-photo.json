@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11118493293",
-  "11118491622",
-  "11118542231",
-  "11118556347",
   "11118554088",
   "11118548091",
   "11118935301",
@@ -3999,7 +3995,11 @@
   "11146455521",
   "11146461559",
   "11146461315",
-  "11146467630"
+  "11146467630",
+  "11146482438",
+  "11146483968",
+  "11146499822",
+  "11146517829"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13979,6 +13979,20 @@
   },
   "modele:nikon d60 camara|2@3075": {
    "date": 1796794488131,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d80 obbiettivo|2@3075": {
+   "date": 1796795756092,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 4000d eos|3@3075": {
+   "date": 1796796513358,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -27931,8 +27945,8 @@
    "vu": 1796135231000
   },
   "240689733": {
-   "n": 122,
-   "vu": 1796726252077
+   "n": 123,
+   "vu": 1796796134126
   },
   "240691955": {
    "n": 3,
@@ -38577,9 +38591,9 @@
  },
  "bilan": {
   "depuis": 1796790058253,
-  "passages": 89,
-  "nouvelles": 25,
-  "marque": 4,
+  "passages": 104,
+  "nouvelles": 29,
+  "marque": 5,
   "etat": 2,
   "prix": 2,
   "accessoire": 1,
@@ -38587,8 +38601,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 2,
-  "sansCote": 14,
+  "vendeurSpecialise": 3,
+  "sansCote": 16,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,19 +1,5 @@
 {
  "vues": [
-  "11119061304",
-  "11119055867",
-  "11119057014",
-  "11119067922",
-  "11119121524",
-  "11119132485",
-  "11119145327",
-  "11119163386",
-  "11119175313",
-  "11119184271",
-  "11119224387",
-  "11119258987",
-  "11119278515",
-  "11119459520",
   "11119497072",
   "11119510248",
   "11119548413",
@@ -3999,7 +3985,21 @@
   "11146653303",
   "11144898689",
   "11146646735",
-  "11146673927"
+  "11146673927",
+  "11122713215",
+  "11146678046",
+  "11146678201",
+  "11146682742",
+  "11146684816",
+  "11146684959",
+  "11146702955",
+  "11146710282",
+  "11146710086",
+  "11146707098",
+  "11146723802",
+  "11146722858",
+  "11146729238",
+  "11146734143"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4346,7 +4346,7 @@
    "niveau": "marque"
   },
   "modele:canon 4000d eos|2@3075": {
-   "date": 1796681584483,
+   "date": 1796800066165,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5088,7 +5088,7 @@
    "niveau": "modèle"
   },
   "modele:canon 700d eos|2@3075": {
-   "date": 1796681503401,
+   "date": 1796799685954,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -14067,6 +14067,48 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:fujifilm camara finepix|2@3075": {
+   "date": 1796799558209,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 6d mark|2@3075": {
+   "date": 1796799559020,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dmc lz3 5mp|2@3075": {
+   "date": 1796799938489,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon p520 bridge|2@3075": {
+   "date": 1796800065289,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony 6500|2@3075": {
+   "date": 1796800066827,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon m100|2@3075": {
+   "date": 1796800320784,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -15075,8 +15117,8 @@
    "vu": 1795958397844
   },
   "18003198": {
-   "n": 14,
-   "vu": 1796028892072
+   "n": 16,
+   "vu": 1796800446799
   },
   "18017880": {
    "n": 7,
@@ -34322,10 +34364,6 @@
    "n": 4,
    "vu": 1796132273564
   },
-  "3165420366": {
-   "n": 2,
-   "vu": 1794208307372
-  },
   "3165503063": {
    "n": 2,
    "vu": 1794217455130
@@ -38657,22 +38695,26 @@
   "3225708087": {
    "n": 4,
    "vu": 1796759192353
+  },
+  "3226035833": {
+   "n": 2,
+   "vu": 1796799937861
   }
  },
  "bilan": {
   "depuis": 1796797274439,
-  "passages": 35,
-  "nouvelles": 26,
-  "marque": 10,
+  "passages": 50,
+  "nouvelles": 40,
+  "marque": 13,
   "etat": 1,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 2,
   "imitation": 0,
-  "pro": 0,
-  "vendeurSpecialise": 3,
-  "sansCote": 9,
+  "pro": 1,
+  "vendeurSpecialise": 5,
+  "sansCote": 17,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

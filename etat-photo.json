@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11117815859",
-  "11117852183",
-  "11117843977",
-  "11117844729",
-  "11117839390",
-  "11018706098",
   "11117881363",
   "11117877237",
   "11117864724",
@@ -3999,7 +3993,13 @@
   "11144934602",
   "11144948125",
   "11144965908",
-  "11144971052"
+  "11144971052",
+  "11144995651",
+  "11145008614",
+  "11145026668",
+  "11145041184",
+  "11145022288",
+  "11145068552"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4080,7 +4080,7 @@
    "niveau": "marque"
   },
   "marque:fujifilm@3076": {
-   "date": 1796681897600,
+   "date": 1796775097108,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13951,6 +13951,27 @@
   },
   "modele:sony 600 a6700|2@3075": {
    "date": 1796774082107,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s220 coolpix|2@3075": {
+   "date": 1796774463535,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus e pl9 pen|2@3075": {
+   "date": 1796774590400,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm xt30|2@3076": {
+   "date": 1796775097656,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -38549,18 +38570,18 @@
  },
  "bilan": {
   "depuis": 1796773635305,
-  "passages": 8,
-  "nouvelles": 5,
-  "marque": 1,
+  "passages": 23,
+  "nouvelles": 11,
+  "marque": 2,
   "etat": 0,
-  "prix": 0,
+  "prix": 2,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 4,
+  "sansCote": 7,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11146575975",
-  "11146575818",
-  "11126090288",
   "11126016553",
   "11126118112",
   "11146570763",
@@ -3999,7 +3996,10 @@
   "11158234915",
   "11158249791",
   "11158242992",
-  "11158265267"
+  "11158265267",
+  "11158296299",
+  "11158320811",
+  "11158344736"
  ],
  "cotes": {
   "marque:fossil": {
@@ -9576,6 +9576,13 @@
   },
   "modele:citizen w770 bz1040 09e|3": {
    "date": 1796868418032,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fossil nate uomo|4": {
+   "date": 1796869317132,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -111142,9 +111149,9 @@
  },
  "bilan": {
   "depuis": 1796867476198,
-  "passages": 30,
-  "nouvelles": 13,
-  "marque": 8,
+  "passages": 52,
+  "nouvelles": 16,
+  "marque": 10,
   "etat": 0,
   "prix": 1,
   "accessoire": 0,
@@ -111153,7 +111160,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 2,
-  "sansCote": 1,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

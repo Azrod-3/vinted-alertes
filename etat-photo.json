@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11141649169",
-  "11141457203",
-  "11141661325",
-  "11141628599",
-  "11141635163",
-  "11141641146",
   "11141564689",
   "11141608904",
   "11141609371",
@@ -3999,7 +3993,13 @@
   "11168142189",
   "11169876293",
   "11169948091",
-  "11169937567"
+  "11169937567",
+  "11169955925",
+  "11169969917",
+  "11169980657",
+  "11169993079",
+  "11170021284",
+  "11056425173"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4199,7 +4199,7 @@
    "niveau": "modèle"
   },
   "marque:fujica@3076": {
-   "date": 1796839806303,
+   "date": 1796953407295,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4374,7 +4374,7 @@
    "niveau": "modèle"
   },
   "modele:canon g7 powershot|2@3075": {
-   "date": 1796851333878,
+   "date": 1796953788159,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11424,6 +11424,20 @@
   },
   "modele:canon 750 eos|1@3076": {
    "date": 1796951630849,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus camara fotos|2@3075": {
+   "date": 1796953152563,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujica auto7 autofocus|1@3076": {
+   "date": 1796953407901,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -19984,8 +19998,8 @@
    "vu": 1794364509153
   },
   "90802791": {
-   "n": 26,
-   "vu": 1796840202705
+   "n": 27,
+   "vu": 1796953787397
   },
   "91238127": {
    "n": 4,
@@ -23174,6 +23188,10 @@
   "179685461": {
    "n": 2,
    "vu": 1795085662460
+  },
+  "179904407": {
+   "n": 2,
+   "vu": 1796953406438
   },
   "179904584": {
    "n": 3,
@@ -35710,18 +35728,18 @@
  },
  "bilan": {
   "depuis": 1796949266094,
-  "passages": 58,
-  "nouvelles": 35,
-  "marque": 15,
+  "passages": 73,
+  "nouvelles": 41,
+  "marque": 16,
   "etat": 0,
   "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 4,
+  "pro": 5,
   "vendeurSpecialise": 7,
-  "sansCote": 101,
+  "sansCote": 105,
   "chere": 4,
   "description": 0,
   "scoreFaible": 0,
@@ -37136,7 +37154,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11168334365-rollei-wildkamera-hd-32-uberwachungskamera-neu-nur-einmal-ausprobiert",
    "date": 1796949435642,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1796953088434
   },
   {
    "id": 11167987992,
@@ -37146,7 +37165,8 @@
    "score": 14,
    "lien": "https://www.vinted.fr/items/11167987992-zeiss-ikon-s310-fotokamera",
    "date": 1796949598270,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1796953216307
   }
  ],
  "dernierRecap": "2026-12-09"

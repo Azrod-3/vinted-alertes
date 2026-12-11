@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11141445529",
-  "11141424044",
-  "11141417868",
-  "11141454586",
   "11141433813",
   "11141436743",
   "11141045465",
@@ -3999,7 +3995,11 @@
   "11170732038",
   "11170732292",
   "11170740908",
-  "11170743854"
+  "11170743854",
+  "11170750517",
+  "11170756351",
+  "11170771824",
+  "11170780663"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4443,13 +4443,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:sony 6000 alpha|2@3075": {
-   "date": 1796794361272,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:canon 500n eos|1@3076": {
    "date": 1796890150150,
    "mediane": null,
@@ -4806,20 +4799,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:minolta subacquea|1@3076": {
-   "date": 1796793602243,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony digitalkamera diskettenkamera|1@3075": {
-   "date": 1796793982413,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:nikon d60 camara|2@3075": {
    "date": 1796794488131,
@@ -26289,8 +26268,8 @@
    "vu": 1795300932689
   },
   "260332438": {
-   "n": 41,
-   "vu": 1796966220112
+   "n": 42,
+   "vu": 1796966981561
   },
   "260358897": {
    "n": 4,
@@ -26349,8 +26328,8 @@
    "vu": 1794922755517
   },
   "261318453": {
-   "n": 14,
-   "vu": 1795593890111
+   "n": 16,
+   "vu": 1796966602311
   },
   "261461696": {
    "n": 3,
@@ -35611,9 +35590,9 @@
  },
  "bilan": {
   "depuis": 1796963746791,
-  "passages": 41,
-  "nouvelles": 12,
-  "marque": 1,
+  "passages": 55,
+  "nouvelles": 16,
+  "marque": 2,
   "etat": 0,
   "prix": 0,
   "accessoire": 1,
@@ -35621,7 +35600,7 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 7,
+  "vendeurSpecialise": 10,
   "sansCote": 3,
   "chere": 0,
   "description": 0,

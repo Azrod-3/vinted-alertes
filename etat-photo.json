@@ -1,6 +1,5 @@
 {
  "vues": [
-  "11141516593",
   "11141521520",
   "11141529938",
   "11141518135",
@@ -3999,7 +3998,8 @@
   "11170443862",
   "11170476267",
   "11170497100",
-  "11170493489"
+  "11170493489",
+  "11170581399"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4309,13 +4309,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
-  },
-  "marque:polaroid@3075": {
-   "date": 1796790052188,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "marque"
   },
   "modele:canon 4000d eos|2@3075": {
    "date": 1796895142216,
@@ -4820,76 +4813,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:fujifilm x100vi silver|2@3075": {
-   "date": 1796790049761,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 1000d|2@3075": {
-   "date": 1796790050626,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon a640 powershot|1@3075": {
-   "date": 1796790051232,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:polaroid t831 megapixels|1@3075": {
-   "date": 1796790052856,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony 230 camara|2@3075": {
-   "date": 1796790053758,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon g9 powershot|1@3075": {
-   "date": 1796790054573,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon a590 wc dc52|2@3075": {
-   "date": 1796790055281,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:mamiya 500tl sekor|1@3076": {
-   "date": 1796790056155,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:minolta 16qt|1@3076": {
-   "date": 1796790056883,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:yashica macchine fotografiche|1@3076": {
-   "date": 1796790057884,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:kodak stampante|4@3075": {
    "date": 1796790814791,
@@ -11480,6 +11403,13 @@
   },
   "modele:lumix g9 obj|2@3075": {
    "date": 1796960003244,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony nex c3 alpha|2@3075": {
+   "date": 1796962668623,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -34703,10 +34633,6 @@
    "n": 2,
    "vu": 1795551670494
   },
-  "3212761040": {
-   "n": 2,
-   "vu": 1794371051175
-  },
   "3212826603": {
    "n": 3,
    "vu": 1794596672159
@@ -35706,8 +35632,8 @@
  },
  "bilan": {
   "depuis": 1796956516820,
-  "passages": 95,
-  "nouvelles": 12,
+  "passages": 110,
+  "nouvelles": 13,
   "marque": 3,
   "etat": 0,
   "prix": 1,
@@ -35717,7 +35643,7 @@
   "imitation": 0,
   "pro": 5,
   "vendeurSpecialise": 1,
-  "sansCote": 2,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

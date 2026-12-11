@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11141572379",
-  "11141551249",
-  "11141554469",
   "11141533092",
   "11141459204",
   "11141516593",
@@ -3999,7 +3996,10 @@
   "11170320007",
   "11170361730",
   "11170406478",
-  "11170413978"
+  "11170413978",
+  "11170441892",
+  "11170443862",
+  "11170476267"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4227,7 +4227,7 @@
    "niveau": "marque"
   },
   "marque:lumix@3075": {
-   "date": 1796852100962,
+   "date": 1796960002662,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11477,6 +11477,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:lumix g9 obj|2@3075": {
+   "date": 1796960003244,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -18655,10 +18662,6 @@
   "72062493": {
    "n": 2,
    "vu": 1796681409718
-  },
-  "72079505": {
-   "n": 3,
-   "vu": 1794367968949
   },
   "72098695": {
    "n": 2,
@@ -29905,8 +29908,8 @@
    "vu": 1796688140449
   },
   "3138957823": {
-   "n": 223,
-   "vu": 1796959494412
+   "n": 224,
+   "vu": 1796960129668
   },
   "3138981905": {
    "n": 2,
@@ -35707,18 +35710,18 @@
  },
  "bilan": {
   "depuis": 1796956516820,
-  "passages": 50,
-  "nouvelles": 7,
-  "marque": 1,
+  "passages": 65,
+  "nouvelles": 10,
+  "marque": 2,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 4,
+  "pro": 5,
   "vendeurSpecialise": 1,
-  "sansCote": 1,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

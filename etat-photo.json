@@ -1,28 +1,5 @@
 {
  "vues": [
-  "11159507414",
-  "11159507303",
-  "11159505220",
-  "11159502453",
-  "11159502068",
-  "11159515995",
-  "11159518562",
-  "11159514314",
-  "11159479062",
-  "11159520197",
-  "11159554250",
-  "11159549061",
-  "11159539828",
-  "11159536359",
-  "11159534898",
-  "11159553466",
-  "11159547178",
-  "11159563712",
-  "11159556577",
-  "11159561264",
-  "11159560803",
-  "11159578144",
-  "11159571307",
   "11159589004",
   "11159577207",
   "11159603371",
@@ -3999,7 +3976,30 @@
   "11185264954",
   "11185261632",
   "11185120970",
-  "11185108511"
+  "11185108511",
+  "11185315034",
+  "11185310008",
+  "11185308895",
+  "11185300791",
+  "11185301036",
+  "11185297382",
+  "11185296453",
+  "11185305710",
+  "11185282646",
+  "11185345701",
+  "11185335175",
+  "11185333088",
+  "11185332707",
+  "11185328511",
+  "11185327366",
+  "11185325320",
+  "11185299167",
+  "11185321291",
+  "11185344113",
+  "11185343598",
+  "11185326918",
+  "11185326896",
+  "11185317019"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -11340,6 +11340,83 @@
   },
   "modele:minolta date|2@3076": {
    "date": 1797079471119,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm s5800 finepix|1@3075": {
+   "date": 1797079599668,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s8 coolpix|2@3075": {
+   "date": 1797079600388,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm exr zubehor|1@3075": {
+   "date": 1797079601218,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony rx100 m5|2@3075": {
+   "date": 1797079601982,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon ae 1 programm|2@3076": {
+   "date": 1797079602869,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony 12x digitalkamera|2@3075": {
+   "date": 1797079729921,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d3200 plus|2@3075": {
+   "date": 1797079730800,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 550d camara|2@3075": {
+   "date": 1797079731601,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d3100 complete|2@3075": {
+   "date": 1797079732701,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus mju zoom|1@3076": {
+   "date": 1797079733382,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minolta af2 matic|3@3076": {
+   "date": 1797079734011,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -21047,6 +21124,10 @@
    "n": 2,
    "vu": 1796028254545
   },
+  "126843694": {
+   "n": 2,
+   "vu": 1797079729137
+  },
   "126844525": {
    "n": 2,
    "vu": 1797004535673
@@ -21428,8 +21509,8 @@
    "vu": 1795701855138
   },
   "137208117": {
-   "n": 13,
-   "vu": 1796759192351
+   "n": 15,
+   "vu": 1797079729138
   },
   "137244743": {
    "n": 4,
@@ -28224,8 +28305,8 @@
    "vu": 1796479316287
   },
   "307091263": {
-   "n": 51,
-   "vu": 1797079209006
+   "n": 52,
+   "vu": 1797079729139
   },
   "307093041": {
    "n": 6,
@@ -29095,6 +29176,10 @@
    "n": 3,
    "vu": 1795008687224
   },
+  "3130648002": {
+   "n": 2,
+   "vu": 1797079729138
+  },
   "3130658071": {
    "n": 3,
    "vu": 1795078175525
@@ -29326,10 +29411,6 @@
   "3134514202": {
    "n": 3,
    "vu": 1794845807045
-  },
-  "3134515843": {
-   "n": 2,
-   "vu": 1794487732361
   },
   "3134516466": {
    "n": 30,
@@ -35378,19 +35459,19 @@
  },
  "bilan": {
   "depuis": 1797076358975,
-  "passages": 49,
-  "nouvelles": 261,
-  "marque": 70,
+  "passages": 53,
+  "nouvelles": 284,
+  "marque": 75,
   "etat": 7,
-  "prix": 7,
+  "prix": 8,
   "accessoire": 4,
-  "lot": 8,
+  "lot": 9,
   "fausse": 0,
   "imitation": 0,
   "pro": 11,
-  "vendeurSpecialise": 48,
-  "sansCote": 102,
-  "chere": 3,
+  "vendeurSpecialise": 50,
+  "sansCote": 115,
+  "chere": 4,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
@@ -35399,28 +35480,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11094115508,
-   "titre": "Superbe appareil photo Zeiss Ikon modèle Simplex",
-   "prix": 53,
-   "cote": null,
-   "score": 22,
-   "lien": "https://www.vinted.fr/items/11094115508-superbe-appareil-photo-zeiss-ikon-modele-simplex",
-   "date": 1796474817254,
-   "statut": "en vente",
-   "verifieA": 1796478468410
-  },
-  {
-   "id": 11093095686,
-   "titre": "Vito CSR Voigtländer analoge camera",
-   "prix": 15,
-   "cote": null,
-   "score": 18,
-   "lien": "https://www.vinted.fr/items/11093095686-vito-csr-voigtlander-analoge-camera",
-   "date": 1796474905560,
-   "statut": "en vente",
-   "verifieA": 1796478538590
-  },
   {
    "id": 11095233635,
    "titre": "Fotómetro Zeiss Ikon Ikophot",

@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11160936351",
-  "11160927466",
-  "11160951159",
-  "11160956970",
-  "11160955144",
-  "11160954061",
   "11160945680",
   "11160947910",
   "11160941539",
@@ -3999,7 +3993,13 @@
   "11193581548",
   "11193591364",
   "11193541454",
-  "11193616751"
+  "11193616751",
+  "11193621339",
+  "11193634261",
+  "11193652979",
+  "11193652349",
+  "11193671139",
+  "11193688369"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -11641,6 +11641,13 @@
   },
   "modele:sony a7s alpha|1@3075": {
    "date": 1797124506017,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 230 8x|2@3075": {
+   "date": 1797125525165,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -22204,6 +22211,10 @@
    "n": 2,
    "vu": 1795029456676
   },
+  "155011801": {
+   "n": 2,
+   "vu": 1797125020465
+  },
   "155122318": {
    "n": 81,
    "vu": 1796560510303
@@ -25953,8 +25964,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 361,
-   "vu": 1797124253419
+   "n": 364,
+   "vu": 1797125398409
   },
   "254768958": {
    "n": 2,
@@ -35426,24 +35437,24 @@
   }
  },
  "bilan": {
-  "depuis": 1797117946971,
-  "passages": 103,
-  "nouvelles": 98,
-  "marque": 22,
-  "etat": 12,
-  "prix": 3,
+  "depuis": 1797125209507,
+  "passages": 5,
+  "nouvelles": 2,
+  "marque": 0,
+  "etat": 1,
+  "prix": 0,
   "accessoire": 0,
-  "lot": 1,
+  "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 1,
-  "vendeurSpecialise": 25,
-  "sansCote": 126,
-  "chere": 2,
-  "description": 1,
+  "pro": 0,
+  "vendeurSpecialise": 0,
+  "sansCote": 1,
+  "chere": 0,
+  "description": 0,
   "scoreFaible": 0,
-  "blocages": 2,
-  "alertes": 5
+  "blocages": 0,
+  "alertes": 0
  },
  "panne": null,
  "panneDebut": null,

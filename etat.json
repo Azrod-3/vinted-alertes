@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11184527472",
-  "11184521037",
-  "11184525339",
-  "11184521369",
-  "11184526944",
   "11184519424",
   "11184523322",
   "11184522819",
@@ -3999,7 +3994,12 @@
   "11192528254",
   "11194055921",
   "11194071191",
-  "11194076910"
+  "11194076910",
+  "11194095472",
+  "11194109529",
+  "11194103814",
+  "11194111709",
+  "11194126446"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4366,27 +4366,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:bulova militaire horloge|1": {
-   "date": 1796959096582,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fossil heritage automatico|4": {
-   "date": 1796959097878,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:rado diastar|1": {
-   "date": 1796959100307,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "marque:molnija": {
    "date": 1797071119992,
    "mediane": null,
@@ -4394,117 +4373,12 @@
    "dispersion": null,
    "niveau": "marque"
   },
-  "modele:molnija taschino russo|1": {
-   "date": 1796959102157,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pulsar seiko damenarmbanduhr|1": {
-   "date": 1796959104018,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:tissot couturier cronografo|3": {
-   "date": 1796959104807,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:yema 401886 mecanique|1": {
-   "date": 1796959107688,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:festina chrono sport|2": {
-   "date": 1796959109002,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fossil brun|2": {
-   "date": 1796959109719,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fossil bracelet|2": {
-   "date": 1796959110283,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:timex allied|4": {
-   "date": 1796959110711,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fossil sport tourer|4": {
-   "date": 1796959111553,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "marque:accutron": {
-   "date": 1796959112135,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "marque"
-  },
-  "modele:accutron n3 2182|2": {
-   "date": 1796959112583,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:festina f20374 2 timeless|2": {
-   "date": 1796959113225,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "marque:sandoz": {
    "date": 1797071057168,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:sandoz panda chronograph|1": {
-   "date": 1796959114307,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:citizen nj0180 80l zenshin|4": {
-   "date": 1796959115610,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:tissot prx mouvement|2": {
-   "date": 1796959373674,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:nixon a045 2668 time|4": {
    "date": 1796959756873,
@@ -58320,8 +58194,8 @@
    "vu": 1794766419200
   },
   "217160504": {
-   "n": 2,
-   "vu": 1796907653307
+   "n": 3,
+   "vu": 1797131984272
   },
   "217178027": {
    "n": 8,
@@ -106350,9 +106224,9 @@
  },
  "bilan": {
   "depuis": 1797131513066,
-  "passages": 2,
-  "nouvelles": 0,
-  "marque": 0,
+  "passages": 24,
+  "nouvelles": 5,
+  "marque": 5,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,

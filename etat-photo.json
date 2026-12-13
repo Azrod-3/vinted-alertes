@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11160991050",
-  "11160991405",
   "11160983508",
   "11160989775",
   "11160982904",
@@ -3999,7 +3997,9 @@
   "11193783890",
   "11193784165",
   "11193807740",
-  "11193815990"
+  "11193815990",
+  "11193856081",
+  "11193855663"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4648,13 +4648,6 @@
   },
   "modele:canon macchinetta|2@3075": {
    "date": 1797067963740,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon f100|2@3075": {
-   "date": 1796954805114,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11655,6 +11648,13 @@
   },
   "modele:olympus fe 4020 camara|3@3075": {
    "date": 1797127430649,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon f 601 sacoche|2@3076": {
+   "date": 1797128063228,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -23283,8 +23283,8 @@
    "vu": 1795613547274
   },
   "184405956": {
-   "n": 2,
-   "vu": 1797126798398
+   "n": 3,
+   "vu": 1797128062500
   },
   "184667564": {
    "n": 81,
@@ -25975,8 +25975,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 371,
-   "vu": 1797127304011
+   "n": 372,
+   "vu": 1797128062500
   },
   "254768958": {
    "n": 2,
@@ -35449,8 +35449,8 @@
  },
  "bilan": {
   "depuis": 1797125209507,
-  "passages": 35,
-  "nouvelles": 18,
+  "passages": 50,
+  "nouvelles": 20,
   "marque": 2,
   "etat": 2,
   "prix": 0,
@@ -35459,8 +35459,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 5,
-  "sansCote": 7,
+  "vendeurSpecialise": 6,
+  "sansCote": 8,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
@@ -35470,17 +35470,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11028949757,
-   "titre": "Minox 36gt",
-   "prix": 60,
-   "cote": null,
-   "score": 22,
-   "lien": "https://www.vinted.fr/items/11028949757-minox-36gt",
-   "date": 1796522962796,
-   "statut": "en vente",
-   "verifieA": 1796526584692
-  },
   {
    "id": 11105930778,
    "titre": "Kompaktkamera Rollei originalverpackt",

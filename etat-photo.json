@@ -1,20 +1,5 @@
 {
  "vues": [
-  "11160763581",
-  "11160759056",
-  "11160752892",
-  "11160748608",
-  "11160766444",
-  "11160765940",
-  "11160753476",
-  "11160783781",
-  "11160771775",
-  "11160771987",
-  "11160786711",
-  "11160778013",
-  "11160775036",
-  "11160794497",
-  "11160809342",
   "11160804676",
   "11160793836",
   "11160802863",
@@ -3999,7 +3984,22 @@
   "11193225621",
   "11193272729",
   "11193304239",
-  "11193293440"
+  "11193293440",
+  "11193314760",
+  "11193318290",
+  "11193330674",
+  "11193344520",
+  "11193334889",
+  "11193357351",
+  "11193361557",
+  "11193387897",
+  "11193378383",
+  "11193323087",
+  "11193391464",
+  "11193403637",
+  "11193398483",
+  "11193399476",
+  "11193394067"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -12271,6 +12271,55 @@
   },
   "modele:pentax sf7 sf10|2@3076": {
    "date": 1797120189877,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d5200 camara|2@3075": {
+   "date": 1797120948349,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 600d|2@3075": {
+   "date": 1797121085336,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc hx60 cyber|4@3075": {
+   "date": 1797121590462,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:pentax 1000 f1 7|2@3076": {
+   "date": 1797121591328,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "marque:bronica@3076": {
+   "date": 1797121718824,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "marque"
+  },
+  "modele:bronica 645 zenza|1@3076": {
+   "date": 1797121719515,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus om 10 f 1 8|2@3076": {
+   "date": 1797121720421,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -21262,10 +21311,6 @@
    "n": 2,
    "vu": 1796036845364
   },
-  "111660322": {
-   "n": 2,
-   "vu": 1794529125742
-  },
   "111745020": {
    "n": 2,
    "vu": 1796768210802
@@ -23643,8 +23688,8 @@
    "vu": 1795975653268
   },
   "178279282": {
-   "n": 2,
-   "vu": 1795705293498
+   "n": 3,
+   "vu": 1797120821676
   },
   "178296894": {
    "n": 2,
@@ -25586,6 +25631,10 @@
    "n": 2,
    "vu": 1795629571041
   },
+  "238735475": {
+   "n": 2,
+   "vu": 1797121718001
+  },
   "238749044": {
    "n": 2,
    "vu": 1795992520435
@@ -26227,8 +26276,8 @@
    "vu": 1795712510293
   },
   "250268637": {
-   "n": 87,
-   "vu": 1797120315841
+   "n": 88,
+   "vu": 1797121589812
   },
   "250363993": {
    "n": 6,
@@ -26583,8 +26632,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 346,
-   "vu": 1797120568071
+   "n": 351,
+   "vu": 1797121718000
   },
   "254768958": {
    "n": 2,
@@ -31643,8 +31692,8 @@
    "vu": 1797016249315
   },
   "3162009653": {
-   "n": 33,
-   "vu": 1797119553884
+   "n": 34,
+   "vu": 1797121211310
   },
   "3162028329": {
    "n": 5,
@@ -36061,19 +36110,19 @@
  },
  "bilan": {
   "depuis": 1797117946971,
-  "passages": 43,
-  "nouvelles": 46,
-  "marque": 13,
-  "etat": 2,
+  "passages": 58,
+  "nouvelles": 61,
+  "marque": 14,
+  "etat": 7,
   "prix": 2,
   "accessoire": 0,
   "lot": 1,
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 11,
-  "sansCote": 109,
-  "chere": 1,
+  "vendeurSpecialise": 13,
+  "sansCote": 115,
+  "chere": 2,
   "description": 1,
   "scoreFaible": 0,
   "blocages": 2,
@@ -37124,7 +37173,8 @@
    "score": 18,
    "lien": "https://www.vinted.fr/items/11192550956-rollei-compactline-203-digitalkamera",
    "date": 1797117946962,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797121591970
   },
   {
    "id": 11192691991,
@@ -37134,7 +37184,8 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11192691991-fotocamera-zeiss-ikon-nettar",
    "date": 1797118116304,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797121721016
   },
   {
    "id": 11191915262,

@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11160983508",
-  "11160989775",
-  "11160982904",
-  "11160979661",
   "11161019255",
   "11161019384",
   "11161019486",
@@ -3999,7 +3995,11 @@
   "11193807740",
   "11193815990",
   "11193856081",
-  "11193855663"
+  "11193855663",
+  "11193901445",
+  "11193859829",
+  "11193916222",
+  "11193930853"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4648,13 +4648,6 @@
   },
   "modele:canon macchinetta|2@3075": {
    "date": 1797067963740,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 110 12 1|1@3075": {
-   "date": 1796956327032,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11655,6 +11648,13 @@
   },
   "modele:nikon f 601 sacoche|2@3076": {
    "date": 1797128063228,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d80 nikkor|2@3075": {
+   "date": 1797129199877,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -23283,8 +23283,8 @@
    "vu": 1795613547274
   },
   "184405956": {
-   "n": 3,
-   "vu": 1797128062500
+   "n": 4,
+   "vu": 1797129199142
   },
   "184667564": {
    "n": 81,
@@ -25619,8 +25619,8 @@
    "vu": 1795712510293
   },
   "250268637": {
-   "n": 92,
-   "vu": 1797124253419
+   "n": 93,
+   "vu": 1797128694634
   },
   "250363993": {
    "n": 6,
@@ -25975,8 +25975,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 372,
-   "vu": 1797128062500
+   "n": 374,
+   "vu": 1797128947070
   },
   "254768958": {
    "n": 2,
@@ -35449,18 +35449,18 @@
  },
  "bilan": {
   "depuis": 1797125209507,
-  "passages": 50,
-  "nouvelles": 20,
+  "passages": 65,
+  "nouvelles": 24,
   "marque": 2,
-  "etat": 2,
+  "etat": 3,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 6,
-  "sansCote": 8,
+  "vendeurSpecialise": 8,
+  "sansCote": 9,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

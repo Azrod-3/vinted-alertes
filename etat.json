@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11184527885",
-  "11184528025",
-  "11184527568",
   "11184527472",
   "11184521037",
   "11184525339",
@@ -3999,7 +3996,10 @@
   "11192756993",
   "11191833953",
   "11193996287",
-  "11192528254"
+  "11192528254",
+  "11194055921",
+  "11194071191",
+  "11194076910"
  ],
  "cotes": {
   "marque:fossil": {
@@ -83167,6 +83167,10 @@
    "n": 3,
    "vu": 1797085658853
   },
+  "3151893572": {
+   "n": 2,
+   "vu": 1797131469536
+  },
   "3151912904": {
    "n": 17,
    "vu": 1796568929168
@@ -88038,10 +88042,6 @@
   "3172104159": {
    "n": 43,
    "vu": 1795302809652
-  },
-  "3172161809": {
-   "n": 2,
-   "vu": 1794539147884
   },
   "3172168638": {
    "n": 2,
@@ -106349,23 +106349,23 @@
   }
  },
  "bilan": {
-  "depuis": 1797127872809,
-  "passages": 63,
-  "nouvelles": 34,
-  "marque": 29,
+  "depuis": 1797131513066,
+  "passages": 2,
+  "nouvelles": 0,
+  "marque": 0,
   "etat": 0,
-  "prix": 1,
+  "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 2,
-  "sansCote": 5,
-  "chere": 2,
+  "vendeurSpecialise": 0,
+  "sansCote": 0,
+  "chere": 0,
   "description": 0,
   "scoreFaible": 0,
-  "blocages": 1,
+  "blocages": 0,
   "alertes": 0
  },
  "panne": null,
@@ -109129,7 +109129,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11193624328-livre-tissot-histoire-de-la-manufacture-horlogere",
    "date": 1797127872799,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797131512404
   }
  ],
  "dernierRecap": "2026-12-11"

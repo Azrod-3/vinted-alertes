@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11184712782",
-  "11184714498",
-  "11184713043",
-  "11184704208",
-  "11184710551",
-  "11184704845",
   "11184709279",
   "11184706041",
   "11184700023",
@@ -3999,7 +3993,13 @@
   "11194727549",
   "11194724229",
   "11173371877",
-  "11194721946"
+  "11194721946",
+  "11194732702",
+  "11194732422",
+  "11194731010",
+  "11194730823",
+  "11194730649",
+  "11194729532"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4379,13 +4379,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:festina f16671 sonderedition|2": {
-   "date": 1796972908496,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:bulova 1970er jahren aus|1": {
    "date": 1796973297635,
@@ -8918,6 +8911,13 @@
   },
   "modele:ice watch armbanduhr|2": {
    "date": 1797145703280,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fossil fs4656 machine|2": {
+   "date": 1797145833469,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -36038,8 +36038,8 @@
    "vu": 1795370562612
   },
   "78981189": {
-   "n": 813,
-   "vu": 1797074678893
+   "n": 814,
+   "vu": 1797145832836
   },
   "78997760": {
    "n": 3,
@@ -77686,8 +77686,8 @@
    "vu": 1795412778916
   },
   "3128906629": {
-   "n": 3,
-   "vu": 1796971343007
+   "n": 4,
+   "vu": 1797145832835
   },
   "3128917966": {
    "n": 2,
@@ -106188,13 +106188,17 @@
   "3227613238": {
    "n": 2,
    "vu": 1797127855591
+  },
+  "3227710864": {
+   "n": 2,
+   "vu": 1797145832835
   }
  },
  "bilan": {
   "depuis": 1797142410055,
-  "passages": 77,
-  "nouvelles": 93,
-  "marque": 63,
+  "passages": 80,
+  "nouvelles": 99,
+  "marque": 68,
   "etat": 1,
   "prix": 2,
   "accessoire": 0,
@@ -106203,7 +106207,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 5,
-  "sansCote": 12,
+  "sansCote": 13,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,

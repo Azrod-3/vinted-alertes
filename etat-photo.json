@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11161008185",
-  "11160997753",
-  "11161019612",
-  "11161012771",
   "11161031554",
   "11161029732",
   "11161017434",
@@ -3999,7 +3995,11 @@
   "11193973058",
   "11193983781",
   "11193979537",
-  "11193968194"
+  "11193968194",
+  "11194008947",
+  "11194021132",
+  "11194034652",
+  "11194002922"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4648,13 +4648,6 @@
   },
   "modele:canon macchinetta|2@3075": {
    "date": 1797067963740,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc tz81 lumix|2@3075": {
-   "date": 1796957848800,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11662,6 +11655,13 @@
   },
   "modele:minolta 3xi dynax|2@3076": {
    "date": 1797129832057,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak maquina|4@3075": {
+   "date": 1797130842686,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -21138,8 +21138,8 @@
    "vu": 1795438887030
   },
   "123819299": {
-   "n": 12,
-   "vu": 1796790048988
+   "n": 13,
+   "vu": 1797130589869
   },
   "123853073": {
    "n": 3,
@@ -25626,8 +25626,8 @@
    "vu": 1795712510293
   },
   "250268637": {
-   "n": 95,
-   "vu": 1797130209780
+   "n": 96,
+   "vu": 1797131094863
   },
   "250363993": {
    "n": 6,
@@ -25982,8 +25982,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 376,
-   "vu": 1797129957949
+   "n": 377,
+   "vu": 1797130463872
   },
   "254768958": {
    "n": 2,
@@ -35452,8 +35452,8 @@
  },
  "bilan": {
   "depuis": 1797125209507,
-  "passages": 80,
-  "nouvelles": 32,
+  "passages": 95,
+  "nouvelles": 36,
   "marque": 3,
   "etat": 3,
   "prix": 0,
@@ -35462,8 +35462,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 4,
-  "vendeurSpecialise": 12,
-  "sansCote": 10,
+  "vendeurSpecialise": 15,
+  "sansCote": 11,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

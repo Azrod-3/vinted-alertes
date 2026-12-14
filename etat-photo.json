@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11180828292",
-  "11180823082",
-  "11180668065",
   "11180789064",
   "11180600765",
   "11180781120",
@@ -3999,7 +3996,10 @@
   "11209492701",
   "11209517602",
   "11209524843",
-  "11209531688"
+  "11209531688",
+  "11209537413",
+  "11209571171",
+  "11209574861"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -14077,6 +14077,13 @@
   },
   "modele:fujifilm pro|1@3075": {
    "date": 1797226872593,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a5100 mnd|2@3075": {
+   "date": 1797228136081,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -28057,8 +28064,8 @@
    "vu": 1795712510293
   },
   "250268637": {
-   "n": 128,
-   "vu": 1797226871745
+   "n": 129,
+   "vu": 1797228135513
   },
   "250363993": {
    "n": 6,
@@ -37906,19 +37913,19 @@
   }
  },
  "bilan": {
-  "depuis": 1797220235098,
-  "passages": 110,
-  "nouvelles": 30,
-  "marque": 3,
-  "etat": 1,
-  "prix": 2,
+  "depuis": 1797227441696,
+  "passages": 11,
+  "nouvelles": 3,
+  "marque": 0,
+  "etat": 0,
+  "prix": 0,
   "accessoire": 0,
-  "lot": 1,
+  "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 0,
-  "vendeurSpecialise": 12,
-  "sansCote": 11,
+  "pro": 1,
+  "vendeurSpecialise": 1,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

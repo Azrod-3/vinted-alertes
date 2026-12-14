@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11181605241",
-  "11181335577",
-  "11173793828",
-  "11181316217",
-  "11181300097",
   "11180972179",
   "11181299001",
   "11181279679",
@@ -3999,7 +3994,12 @@
   "11209304996",
   "11209310472",
   "11209281107",
-  "11209327539"
+  "11209327539",
+  "11007377577",
+  "11209385675",
+  "11209364582",
+  "11209394868",
+  "11209398573"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -14028,6 +14028,34 @@
   },
   "modele:sony videocamara|3@3075": {
    "date": 1797222068023,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 600 extra|1@3075": {
+   "date": 1797223584696,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak 133 x camara|2@3076": {
+   "date": 1797223711580,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 115 camara|2@3076": {
+   "date": 1797223964662,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dmc fx40 32gb|2@3075": {
+   "date": 1797224091242,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -28008,8 +28036,8 @@
    "vu": 1795712510293
   },
   "250268637": {
-   "n": 123,
-   "vu": 1797223204084
+   "n": 124,
+   "vu": 1797223837580
   },
   "250363993": {
    "n": 6,
@@ -34359,10 +34387,6 @@
    "n": 3,
    "vu": 1796759192354
   },
-  "3178612515": {
-   "n": 2,
-   "vu": 1794631943204
-  },
   "3178626882": {
    "n": 2,
    "vu": 1795008621661
@@ -37808,8 +37832,8 @@
    "vu": 1796949244805
   },
   "3226035833": {
-   "n": 5,
-   "vu": 1797061847771
+   "n": 6,
+   "vu": 1797224090678
   },
   "3226092431": {
    "n": 2,
@@ -37854,12 +37878,16 @@
   "3227758408": {
    "n": 3,
    "vu": 1797161986004
+  },
+  "3228158439": {
+   "n": 2,
+   "vu": 1797223963917
   }
  },
  "bilan": {
   "depuis": 1797220235098,
-  "passages": 50,
-  "nouvelles": 10,
+  "passages": 65,
+  "nouvelles": 15,
   "marque": 1,
   "etat": 1,
   "prix": 2,
@@ -37868,8 +37896,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 4,
-  "sansCote": 2,
+  "vendeurSpecialise": 5,
+  "sansCote": 6,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

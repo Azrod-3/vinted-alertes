@@ -1,12 +1,5 @@
 {
  "vues": [
-  "11180560977",
-  "11180583432",
-  "11180491882",
-  "11180570575",
-  "11180381390",
-  "11180556498",
-  "11180537852",
   "11180535867",
   "11180522026",
   "11180206705",
@@ -3999,7 +3992,14 @@
   "11209609097",
   "11209604578",
   "11209611634",
-  "11209581694"
+  "11209581694",
+  "11209617750",
+  "11209624439",
+  "11209621195",
+  "11209640641",
+  "11209639301",
+  "11209647983",
+  "11209652312"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -14098,6 +14098,20 @@
   },
   "modele:fujifilm x t30 solo|2@3075": {
    "date": 1797228265130,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 140 ixus|2@3075": {
+   "date": 1797229150403,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 115 zoom|3@3076": {
+   "date": 1797229655413,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -37928,9 +37942,9 @@
  },
  "bilan": {
   "depuis": 1797227441696,
-  "passages": 26,
-  "nouvelles": 11,
-  "marque": 2,
+  "passages": 41,
+  "nouvelles": 18,
+  "marque": 6,
   "etat": 1,
   "prix": 0,
   "accessoire": 0,
@@ -37939,7 +37953,7 @@
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 3,
-  "sansCote": 3,
+  "sansCote": 6,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

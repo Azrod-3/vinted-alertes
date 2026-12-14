@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11182187909",
-  "11182180085",
-  "11173558629",
-  "11176054706",
-  "11176310043",
   "11182174962",
   "11182121963",
   "11182160750",
@@ -3999,7 +3994,12 @@
   "11208967676",
   "11208977436",
   "11208976622",
-  "11209024539"
+  "11209024539",
+  "11209049239",
+  "11201248158",
+  "11209024107",
+  "11209090151",
+  "11209112288"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13993,6 +13993,13 @@
   },
   "modele:panasonic dc tz99e k lumix|4@3075": {
    "date": 1797216628567,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus mju limited|2@3076": {
+   "date": 1797217770502,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -27973,8 +27980,8 @@
    "vu": 1795712510293
   },
   "250268637": {
-   "n": 116,
-   "vu": 1797217263753
+   "n": 117,
+   "vu": 1797218022824
   },
   "250363993": {
    "n": 6,
@@ -35869,8 +35876,8 @@
    "vu": 1797117924649
   },
   "3201107056": {
-   "n": 115,
-   "vu": 1797212991165
+   "n": 116,
+   "vu": 1797217769944
   },
   "3201116497": {
    "n": 3,
@@ -37823,18 +37830,18 @@
  },
  "bilan": {
   "depuis": 1797213012502,
-  "passages": 73,
-  "nouvelles": 24,
-  "marque": 6,
+  "passages": 88,
+  "nouvelles": 29,
+  "marque": 7,
   "etat": 0,
-  "prix": 1,
+  "prix": 2,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 4,
-  "vendeurSpecialise": 2,
-  "sansCote": 102,
+  "vendeurSpecialise": 4,
+  "sansCote": 103,
   "chere": 2,
   "description": 1,
   "scoreFaible": 0,
@@ -38765,7 +38772,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11208836021-camara-analogica-compacta-mamiya-u-35mm-f28-vintage-anos-80",
    "date": 1797214859301,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797218464533
   }
  ],
  "dernierRecap": "2026-12-11"

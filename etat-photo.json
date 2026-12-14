@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11182297130",
-  "11182292380",
-  "11182288703",
-  "11182278097",
-  "11182273209",
-  "11182268991",
-  "11182262452",
-  "11182259789",
   "11182246661",
   "11182241792",
   "11182235307",
@@ -3999,7 +3991,15 @@
   "11205385199",
   "11208741568",
   "11204629638",
-  "11208748138"
+  "11208748138",
+  "11206584494",
+  "11204364624",
+  "11208785912",
+  "11204213432",
+  "11208792683",
+  "11208452574",
+  "11208836379",
+  "11208836021"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4052,7 +4052,7 @@
    "niveau": "marque"
   },
   "marque:mamiya@3076": {
-   "date": 1797118200819,
+   "date": 1797214857521,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13951,6 +13951,41 @@
   },
   "modele:canon bellows adapter|1@3076": {
    "date": 1797213591686,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 1100d eos|1@3075": {
+   "date": 1797213972486,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:konica pop super|2@3076": {
+   "date": 1797214099399,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus om 4 filtres|1@3076": {
+   "date": 1797214226050,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak charmera yellow|2@3075": {
+   "date": 1797214730727,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:mamiya f 2 8 camara|2@3076": {
+   "date": 1797214858211,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -23867,8 +23902,8 @@
    "vu": 1795001016543
   },
   "134476699": {
-   "n": 8,
-   "vu": 1795829145613
+   "n": 9,
+   "vu": 1797214225291
   },
   "134496208": {
    "n": 13,
@@ -27607,8 +27642,8 @@
    "vu": 1797061847773
   },
   "245175341": {
-   "n": 2,
-   "vu": 1795978697168
+   "n": 3,
+   "vu": 1797214098671
   },
   "245250443": {
    "n": 2,
@@ -32051,8 +32086,8 @@
    "vu": 1796688140449
   },
   "3138957823": {
-   "n": 239,
-   "vu": 1797213843597
+   "n": 240,
+   "vu": 1797214352153
   },
   "3138981905": {
    "n": 2,
@@ -37781,23 +37816,23 @@
  },
  "bilan": {
   "depuis": 1797213012502,
-  "passages": 13,
-  "nouvelles": 7,
-  "marque": 1,
+  "passages": 28,
+  "nouvelles": 15,
+  "marque": 2,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 1,
-  "vendeurSpecialise": 0,
-  "sansCote": 97,
+  "pro": 2,
+  "vendeurSpecialise": 1,
+  "sansCote": 101,
   "chere": 2,
   "description": 1,
   "scoreFaible": 0,
   "blocages": 2,
-  "alertes": 5
+  "alertes": 6
  },
  "panne": null,
  "panneDebut": null,
@@ -38708,6 +38743,16 @@
    "score": 18,
    "lien": "https://www.vinted.fr/items/11206549625-macchina-fotografica-vintage-voigtlander-vitoret-con-custodia",
    "date": 1797213270406,
+   "statut": null
+  },
+  {
+   "id": 11208836021,
+   "titre": "Cámara analógica compacta Mamiya U 35mm f/2.8 vintage años 80",
+   "prix": 16.15,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11208836021-camara-analogica-compacta-mamiya-u-35mm-f28-vintage-anos-80",
+   "date": 1797214859301,
    "statut": null
   }
  ],

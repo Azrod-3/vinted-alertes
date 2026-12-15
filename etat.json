@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11205398780",
-  "11205393690",
-  "11205397215",
-  "11205396735",
-  "11205395090",
-  "11205394589",
-  "11205392611",
-  "11205392960",
   "11182305541",
   "11205394470",
   "11205390469",
@@ -3999,7 +3991,15 @@
   "11221114494",
   "11221127132",
   "11221131455",
-  "11221130510"
+  "11221130510",
+  "11221161153",
+  "11221157812",
+  "11221156536",
+  "11221164587",
+  "11221172613",
+  "11221171347",
+  "11221176721",
+  "11221187220"
  ],
  "cotes": {
   "marque:fossil": {
@@ -8925,6 +8925,13 @@
   },
   "modele:tissot 1853 swiss|2": {
    "date": 1797302100581,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:tissot 100 t049 410 44 067 00|1": {
+   "date": 1797306188708,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -89036,6 +89043,10 @@
    "n": 6,
    "vu": 1796413614997
   },
+  "3186186106": {
+   "n": 2,
+   "vu": 1797306316443
+  },
   "3186224055": {
    "n": 2,
    "vu": 1796312294160
@@ -93169,8 +93180,8 @@
    "vu": 1796212747625
   },
   "3199186445": {
-   "n": 49,
-   "vu": 1797305804805
+   "n": 50,
+   "vu": 1797306188244
   },
   "3199200884": {
    "n": 4,
@@ -103367,9 +103378,9 @@
  },
  "bilan": {
   "depuis": 1797304953140,
-  "passages": 24,
-  "nouvelles": 4,
-  "marque": 4,
+  "passages": 46,
+  "nouvelles": 12,
+  "marque": 9,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -103378,12 +103389,12 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -105884,6 +105895,16 @@
    "date": 1797302101130,
    "statut": "en vente",
    "verifieA": 1797305719933
+  },
+  {
+   "id": 11221161153,
+   "titre": "Montre homme Tissot PR 100 Titanium – Réf. T049.410.44.067.00",
+   "prix": 115,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11221161153-montre-homme-tissot-pr-100-titanium-ref-t0494104406700",
+   "date": 1797306189290,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-13"

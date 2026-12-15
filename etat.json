@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11205779172",
-  "11205774607",
-  "11205776482",
-  "11205773910",
-  "11205770298",
-  "11205772582",
-  "11205772926",
-  "11205771924",
-  "11205772337",
-  "11205771743",
   "11205773775",
   "11205770093",
   "11205769556",
@@ -3999,7 +3989,17 @@
   "11221786913",
   "11221786955",
   "11221786525",
-  "11221785475"
+  "11221785475",
+  "11221799359",
+  "11221800105",
+  "11221799520",
+  "11221797280",
+  "11221796455",
+  "11221797601",
+  "11221797603",
+  "11221797441",
+  "11221796565",
+  "11221793666"
  ],
  "cotes": {
   "marque:fossil": {
@@ -8999,6 +8999,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:baume mercier riviera|2": {
+   "date": 1797319237953,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:hamilton h32215142 jazzmaster|4": {
+   "date": 1797319238775,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "marque:squale": {
+   "date": 1797319239388,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "marque"
+  },
+  "modele:squale 70 80 tessera|2": {
+   "date": 1797319239771,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -12427,8 +12455,8 @@
    "vu": 1796650769386
   },
   "19333156": {
-   "n": 1053,
-   "vu": 1797318724128
+   "n": 1054,
+   "vu": 1797319237087
   },
   "19338248": {
    "n": 2,
@@ -18543,8 +18571,8 @@
    "vu": 1795242172237
   },
   "36206260": {
-   "n": 13,
-   "vu": 1797073251748
+   "n": 14,
+   "vu": 1797319237086
   },
   "36210022": {
    "n": 3,
@@ -22233,6 +22261,10 @@
   "47726524": {
    "n": 2,
    "vu": 1796495054494
+  },
+  "47727643": {
+   "n": 2,
+   "vu": 1797319237086
   },
   "47738934": {
    "n": 2,
@@ -34527,8 +34559,8 @@
    "vu": 1796380281011
   },
   "77056682": {
-   "n": 34,
-   "vu": 1796739548424
+   "n": 35,
+   "vu": 1797319237086
   },
   "77059106": {
    "n": 3,
@@ -76902,6 +76934,10 @@
    "n": 17,
    "vu": 1796311768756
   },
+  "3134848884": {
+   "n": 2,
+   "vu": 1797319237087
+  },
   "3134850437": {
    "n": 5,
    "vu": 1796315533656
@@ -98702,10 +98738,6 @@
    "n": 2,
    "vu": 1794737145517
   },
-  "3214841879": {
-   "n": 2,
-   "vu": 1794727149444
-  },
   "3214847449": {
    "n": 8,
    "vu": 1796658385678
@@ -103469,23 +103501,23 @@
  },
  "bilan": {
   "depuis": 1797315815095,
-  "passages": 77,
-  "nouvelles": 190,
-  "marque": 128,
+  "passages": 81,
+  "nouvelles": 200,
+  "marque": 132,
   "etat": 2,
-  "prix": 5,
-  "accessoire": 5,
+  "prix": 7,
+  "accessoire": 6,
   "lot": 0,
   "fausse": 16,
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 14,
-  "sansCote": 8,
-  "chere": 8,
+  "sansCote": 9,
+  "chere": 9,
   "description": 2,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 1
+  "alertes": 2
  },
  "panne": null,
  "panneDebut": null,
@@ -106006,6 +106038,16 @@
    "score": 24,
    "lien": "https://www.vinted.fr/items/11221649341-vostok-perfetto",
    "date": 1797316546166,
+   "statut": null
+  },
+  {
+   "id": 11221797603,
+   "titre": "Tessera Garanzia Internazionale Squale vintage anni 70/80",
+   "prix": 36,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11221797603-tessera-garanzia-internazionale-squale-vintage-anni-7080",
+   "date": 1797319240572,
    "statut": null
   }
  ],

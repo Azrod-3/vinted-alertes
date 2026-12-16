@@ -1,19 +1,5 @@
 {
  "vues": [
-  "11200299550",
-  "11200293791",
-  "11200293435",
-  "11200290852",
-  "11200280961",
-  "11200349328",
-  "11200337855",
-  "11200331172",
-  "11200322345",
-  "11200316182",
-  "11200342333",
-  "11200327095",
-  "11200306511",
-  "11200320667",
   "11200368438",
   "11200364178",
   "11200358364",
@@ -3999,7 +3985,21 @@
   "11232919118",
   "11233035048",
   "11233033565",
-  "11233033347"
+  "11233033347",
+  "11233042859",
+  "11233042798",
+  "11223213989",
+  "11233065806",
+  "11233065262",
+  "11233077462",
+  "11233074517",
+  "11233075470",
+  "11233083880",
+  "11233095272",
+  "11233092057",
+  "11233084757",
+  "11233088431",
+  "11233087513"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4346,7 +4346,7 @@
    "niveau": "modèle"
   },
   "marque:polaroid@3075": {
-   "date": 1797270872632,
+   "date": 1797406139400,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12422,6 +12422,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:panasonic tz70 30x|2@3075": {
+   "date": 1797405378253,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus af 10 mini|1@3076": {
+   "date": 1797405758838,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minox frischer batterie|2@3076": {
+   "date": 1797405885607,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus d 700 12mp|2@3075": {
+   "date": 1797406138542,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:polaroid carte|2@3075": {
+   "date": 1797406140161,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -16922,8 +16957,8 @@
    "vu": 1796298058699
   },
   "52027624": {
-   "n": 2,
-   "vu": 1797070147970
+   "n": 3,
+   "vu": 1797405377593
   },
   "52051581": {
    "n": 2,
@@ -19242,8 +19277,8 @@
    "vu": 1796537545058
   },
   "74206040": {
-   "n": 5,
-   "vu": 1796759192351
+   "n": 6,
+   "vu": 1797406137869
   },
   "74206614": {
    "n": 2,
@@ -21322,8 +21357,8 @@
    "vu": 1795192538579
   },
   "120698422": {
-   "n": 11,
-   "vu": 1796897602710
+   "n": 12,
+   "vu": 1797405377593
   },
   "120704287": {
    "n": 11,
@@ -27438,8 +27473,8 @@
    "vu": 1796485134542
   },
   "281835500": {
-   "n": 12,
-   "vu": 1797347985295
+   "n": 13,
+   "vu": 1797406137869
   },
   "281874187": {
    "n": 27,
@@ -30912,6 +30947,10 @@
   "3160083846": {
    "n": 5,
    "vu": 1795854400979
+  },
+  "3160226229": {
+   "n": 2,
+   "vu": 1797405884911
   },
   "3160384177": {
    "n": 2,
@@ -35276,19 +35315,19 @@
  },
  "bilan": {
   "depuis": 1797401488760,
-  "passages": 58,
-  "nouvelles": 54,
-  "marque": 17,
-  "etat": 1,
+  "passages": 73,
+  "nouvelles": 68,
+  "marque": 23,
+  "etat": 2,
   "prix": 2,
   "accessoire": 1,
   "lot": 1,
   "fausse": 0,
   "imitation": 0,
   "pro": 3,
-  "vendeurSpecialise": 7,
-  "sansCote": 109,
-  "chere": 8,
+  "vendeurSpecialise": 8,
+  "sansCote": 114,
+  "chere": 9,
   "description": 1,
   "scoreFaible": 0,
   "blocages": 3,
@@ -35297,17 +35336,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11146781261,
-   "titre": "Alte Kamera Zeiss Ikon Ikonta 30er Jahre",
-   "prix": 25,
-   "cote": null,
-   "score": 20,
-   "lien": "https://www.vinted.fr/items/11146781261-alte-kamera-zeiss-ikon-ikonta-30er-jahre",
-   "date": 1796801210367,
-   "statut": "en vente",
-   "verifieA": 1796804838329
-  },
   {
    "id": 11146872811,
    "titre": "vintage Voigtländer Vito B anni 50 custodia in pelle originale",
@@ -36229,7 +36257,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11180551038-rollei-a26-c26",
    "date": 1797401658069,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797405314618
   },
   {
    "id": 11231100361,
@@ -36239,7 +36268,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11231100361-maquina-fotografica-vintage-voigtlander-vito-c-flash",
    "date": 1797401744797,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797405379051
   },
   {
    "id": 11230565240,
@@ -36249,7 +36279,8 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11230565240-camara-analogica-vintage-zeiss-ikon-contina-lk-35mm-funda",
    "date": 1797401744922,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797405379972
   },
   {
    "id": 11232900903,

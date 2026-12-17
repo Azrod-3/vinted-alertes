@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11218403097",
-  "11218390303",
-  "11208331729",
   "11218344248",
   "11218381016",
   "11218382915",
@@ -3999,7 +3996,10 @@
   "11243053251",
   "11243174382",
   "11243193236",
-  "11243211571"
+  "11243211571",
+  "11243239269",
+  "11243251309",
+  "11243265391"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13433,6 +13433,13 @@
   },
   "modele:canon f 1|1@3076": {
    "date": 1797478483758,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon r 100 eos|3@3075": {
+   "date": 1797479242619,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -31896,6 +31903,10 @@
    "n": 3,
    "vu": 1796195578404
   },
+  "3160933944": {
+   "n": 2,
+   "vu": 1797479115794
+  },
   "3160934770": {
    "n": 4,
    "vu": 1797078432494
@@ -36183,9 +36194,9 @@
  },
  "bilan": {
   "depuis": 1797477978576,
-  "passages": 11,
-  "nouvelles": 2,
-  "marque": 0,
+  "passages": 26,
+  "nouvelles": 5,
+  "marque": 1,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -36194,8 +36205,8 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 2,
-  "chere": 0,
+  "sansCote": 3,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

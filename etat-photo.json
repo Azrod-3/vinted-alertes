@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11218349556",
-  "11218398542",
   "11218389708",
   "11218383817",
   "11218407890",
@@ -3999,7 +3997,9 @@
   "11242890380",
   "11227891846",
   "11242910052",
-  "11242989778"
+  "11242989778",
+  "11243011040",
+  "11243053251"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13419,6 +13419,13 @@
   },
   "modele:minolta 115ex|1@3076": {
    "date": 1797473555670,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm xt 3 accessoires|1@3075": {
+   "date": 1797475073042,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -35155,8 +35162,8 @@
    "vu": 1796518992975
   },
   "3214529529": {
-   "n": 3,
-   "vu": 1797463522369
+   "n": 4,
+   "vu": 1797475703539
   },
   "3214546536": {
    "n": 9,
@@ -36169,9 +36176,9 @@
  },
  "bilan": {
   "depuis": 1797470771785,
-  "passages": 65,
-  "nouvelles": 14,
-  "marque": 2,
+  "passages": 80,
+  "nouvelles": 16,
+  "marque": 3,
   "etat": 2,
   "prix": 1,
   "accessoire": 1,
@@ -36180,7 +36187,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 4,
-  "sansCote": 4,
+  "sansCote": 5,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

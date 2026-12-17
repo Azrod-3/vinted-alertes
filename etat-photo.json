@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11218379288",
-  "11218371939",
-  "11218372823",
-  "11216044724",
-  "11208333000",
-  "11218364097",
   "11218358371",
   "11218361431",
   "11218358328",
@@ -3999,7 +3993,13 @@
   "11242723777",
   "11242788740",
   "11242806468",
-  "11242802266"
+  "11242802266",
+  "11242831083",
+  "11242840643",
+  "11242836467",
+  "11242859410",
+  "11242868073",
+  "11193738475"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13391,6 +13391,27 @@
   },
   "modele:canon 5d 21 1mp|1@3075": {
    "date": 1797470770298,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 700d sac|2@3075": {
+   "date": 1797472414747,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm 120v point|2@3076": {
+   "date": 1797472667580,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus t 100|1@3075": {
+   "date": 1797472920379,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -25434,10 +25455,6 @@
    "n": 2,
    "vu": 1797415480249
   },
-  "219127375": {
-   "n": 2,
-   "vu": 1794880575274
-  },
   "219157298": {
    "n": 3,
    "vu": 1797003668146
@@ -27693,6 +27710,10 @@
   "268950532": {
    "n": 2,
    "vu": 1795613205014
+  },
+  "268970149": {
+   "n": 2,
+   "vu": 1797472287972
   },
   "269057477": {
    "n": 2,
@@ -36137,10 +36158,10 @@
  },
  "bilan": {
   "depuis": 1797470771785,
-  "passages": 20,
-  "nouvelles": 4,
-  "marque": 0,
-  "etat": 0,
+  "passages": 35,
+  "nouvelles": 10,
+  "marque": 1,
+  "etat": 2,
   "prix": 0,
   "accessoire": 1,
   "lot": 0,
@@ -36148,7 +36169,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 3,
-  "sansCote": 0,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11218324628",
-  "11218324374",
-  "11218317374",
   "11218354512",
   "11218344802",
   "11218344028",
@@ -3999,7 +3996,10 @@
   "11242473292",
   "11242528265",
   "11242541367",
-  "11242549487"
+  "11242549487",
+  "11242581169",
+  "11242587653",
+  "11242594461"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -7104,7 +7104,7 @@
    "niveau": "modèle"
   },
   "modele:canon eos2000d|2@3075": {
-   "date": 1797351205993,
+   "date": 1797468747434,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13377,6 +13377,13 @@
   },
   "modele:sony camara cyber|2@3075": {
    "date": 1797467988366,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus centurion zoom|2@3075": {
+   "date": 1797468874098,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -34200,10 +34207,6 @@
    "n": 5,
    "vu": 1795478530429
   },
-  "3201305806": {
-   "n": 3,
-   "vu": 1794877089409
-  },
   "3201448637": {
    "n": 3,
    "vu": 1796559396411
@@ -36131,9 +36134,9 @@
  },
  "bilan": {
   "depuis": 1797463544363,
-  "passages": 74,
-  "nouvelles": 44,
-  "marque": 6,
+  "passages": 89,
+  "nouvelles": 47,
+  "marque": 7,
   "etat": 3,
   "prix": 2,
   "accessoire": 0,
@@ -36142,7 +36145,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 7,
-  "sansCote": 33,
+  "sansCote": 35,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

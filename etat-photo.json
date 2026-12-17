@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11218381016",
-  "11218382915",
   "11218377284",
   "11218395716",
   "11218439257",
@@ -3999,7 +3997,9 @@
   "11243239269",
   "11243251309",
   "11243265391",
-  "11243298533"
+  "11243298533",
+  "11243343524",
+  "11243350610"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13444,6 +13444,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony alpha|2@3075": {
+   "date": 1797481264259,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -15064,8 +15071,8 @@
    "vu": 1797401467218
   },
   "24460475": {
-   "n": 27,
-   "vu": 1797440951521
+   "n": 28,
+   "vu": 1797481390601
   },
   "24495415": {
    "n": 5,
@@ -36194,8 +36201,8 @@
  },
  "bilan": {
   "depuis": 1797477978576,
-  "passages": 41,
-  "nouvelles": 6,
+  "passages": 56,
+  "nouvelles": 8,
   "marque": 2,
   "etat": 0,
   "prix": 0,
@@ -36204,8 +36211,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 0,
-  "sansCote": 3,
+  "vendeurSpecialise": 1,
+  "sansCote": 4,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

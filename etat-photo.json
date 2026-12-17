@@ -1,22 +1,5 @@
 {
  "vues": [
-  "11218673670",
-  "11218667368",
-  "11218667300",
-  "11218659112",
-  "11218663201",
-  "11218677405",
-  "11218682037",
-  "11218672837",
-  "11218685581",
-  "11218675700",
-  "11218699771",
-  "11218723203",
-  "11218720234",
-  "11218719712",
-  "11218707126",
-  "11218718136",
-  "11218711353",
   "11218698606",
   "11218703162",
   "11218747338",
@@ -3999,7 +3982,24 @@
   "11243785355",
   "11243799035",
   "11243806637",
-  "11243806214"
+  "11243806214",
+  "11243811171",
+  "11243817328",
+  "11243829506",
+  "11243826365",
+  "11243832459",
+  "11243835262",
+  "11243845511",
+  "11243840526",
+  "11243843817",
+  "11243850358",
+  "11243848597",
+  "11243860063",
+  "11243860157",
+  "11243869302",
+  "11243863534",
+  "11243869254",
+  "11243869194"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4073,7 +4073,7 @@
    "niveau": "marque"
   },
   "marque:yashica@3076": {
-   "date": 1797401656808,
+   "date": 1797492931354,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13570,6 +13570,62 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony 10 1 cyber|3@3075": {
+   "date": 1797492295753,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm t350|1@3075": {
+   "date": 1797492422446,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d200|2@3075": {
+   "date": 1797492549418,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon analoge spiegelreflexkamera|2@3076": {
+   "date": 1797492676291,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus sp 560uz|1@3075": {
+   "date": 1797492803479,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc t90 dsc|2@3075": {
+   "date": 1797492930355,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica analogica anni|2@3076": {
+   "date": 1797492932009,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:pentax 105g 38mm 105mm|2@3076": {
+   "date": 1797492933083,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -14596,10 +14652,6 @@
   "18689417": {
    "n": 2,
    "vu": 1795516039504
-  },
-  "18704286": {
-   "n": 2,
-   "vu": 1794900150572
   },
   "18708766": {
    "n": 4,
@@ -24018,8 +24070,8 @@
    "vu": 1797003668148
   },
   "168131149": {
-   "n": 47,
-   "vu": 1797491788939
+   "n": 48,
+   "vu": 1797492042859
   },
   "168317990": {
    "n": 3,
@@ -24194,8 +24246,8 @@
    "vu": 1795613205015
   },
   "172970876": {
-   "n": 22,
-   "vu": 1797007498958
+   "n": 23,
+   "vu": 1797492548504
   },
   "173015797": {
    "n": 5,
@@ -25588,10 +25640,6 @@
   "218264953": {
    "n": 6,
    "vu": 1795348038040
-  },
-  "218426010": {
-   "n": 2,
-   "vu": 1794900405173
   },
   "218588010": {
    "n": 6,
@@ -29737,6 +29785,10 @@
    "n": 2,
    "vu": 1796300780021
   },
+  "310901536": {
+   "n": 2,
+   "vu": 1797492675362
+  },
   "310905731": {
    "n": 6,
    "vu": 1797017397348
@@ -31374,8 +31426,8 @@
    "vu": 1795701855134
   },
   "3150290417": {
-   "n": 5,
-   "vu": 1797491534030
+   "n": 6,
+   "vu": 1797492042859
   },
   "3150291862": {
    "n": 5,
@@ -36308,18 +36360,18 @@
  },
  "bilan": {
   "depuis": 1797488745786,
-  "passages": 51,
-  "nouvelles": 47,
-  "marque": 14,
-  "etat": 0,
-  "prix": 1,
+  "passages": 66,
+  "nouvelles": 64,
+  "marque": 17,
+  "etat": 1,
+  "prix": 3,
   "accessoire": 0,
   "lot": 1,
   "fausse": 0,
   "imitation": 0,
-  "pro": 6,
-  "vendeurSpecialise": 8,
-  "sansCote": 17,
+  "pro": 7,
+  "vendeurSpecialise": 9,
+  "sansCote": 26,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
@@ -36329,28 +36381,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11159032594,
-   "titre": "Diaprojektor Voigtländer VP135A",
-   "prix": 20,
-   "cote": null,
-   "score": 22,
-   "lien": "https://www.vinted.fr/items/11159032594-diaprojektor-voigtlander-vp135a",
-   "date": 1796888038334,
-   "statut": "en vente",
-   "verifieA": 1796891682892
-  },
-  {
-   "id": 11157834567,
-   "titre": "Voigtländer Vito Fotocamera Vintage con Custodia Originale",
-   "prix": 25,
-   "cote": null,
-   "score": 22,
-   "lien": "https://www.vinted.fr/items/11157834567-voigtlander-vito-fotocamera-vintage-con-custodia-originale",
-   "date": 1796888110393,
-   "statut": "en vente",
-   "verifieA": 1796891746633
-  },
   {
    "id": 11141182769,
    "titre": "Vintage camera Zeiss IKON",

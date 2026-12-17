@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11235759324",
-  "11235783363",
-  "11235781668",
-  "11235782019",
-  "11235782465",
-  "11235781013",
-  "11235783019",
-  "11235584919",
   "11235781525",
   "11235781314",
   "11235780151",
@@ -3999,7 +3991,15 @@
   "11243420570",
   "11243432324",
   "11243430082",
-  "11243434289"
+  "11243434289",
+  "11243444640",
+  "11243449184",
+  "11243456613",
+  "11243462198",
+  "11243462026",
+  "11243473271",
+  "11243482019",
+  "11243479008"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4330,27 +4330,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:citizen promaster eco|1": {
-   "date": 1797311169191,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:lorenz tako automatico|2": {
-   "date": 1797311298085,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:tissot automatique locle|2": {
-   "date": 1797311553054,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:briston chronographe clubmaster|2": {
    "date": 1797312958453,
@@ -8694,6 +8673,13 @@
   },
   "modele:citizen 67 9054 monaco|1": {
    "date": 1797482795413,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:festina f16569 2 herrenarmbanduhr|2": {
+   "date": 1797483693042,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -43934,8 +43920,8 @@
    "vu": 1795009713730
   },
   "144079117": {
-   "n": 59,
-   "vu": 1797229265811
+   "n": 60,
+   "vu": 1797484076422
   },
   "144080541": {
    "n": 2,
@@ -57216,10 +57202,6 @@
   "242501843": {
    "n": 37,
    "vu": 1795983739715
-  },
-  "242504018": {
-   "n": 14,
-   "vu": 1794891859854
   },
   "242510086": {
    "n": 2,
@@ -82018,8 +82000,8 @@
    "vu": 1797418818981
   },
   "3176369199": {
-   "n": 16,
-   "vu": 1797431732765
+   "n": 17,
+   "vu": 1797484460463
   },
   "3176381466": {
    "n": 2,
@@ -91650,8 +91632,8 @@
    "vu": 1796767833063
   },
   "3209703991": {
-   "n": 11,
-   "vu": 1797430441405
+   "n": 12,
+   "vu": 1797484587889
   },
   "3209705847": {
    "n": 2,
@@ -97409,6 +97391,10 @@
    "n": 2,
    "vu": 1797464886175
   },
+  "3224206008": {
+   "n": 3,
+   "vu": 1797483948578
+  },
   "3224235075": {
    "n": 2,
    "vu": 1796465326842
@@ -98443,24 +98429,24 @@
   }
  },
  "bilan": {
-  "depuis": 1797480485159,
-  "passages": 74,
-  "nouvelles": 25,
-  "marque": 19,
+  "depuis": 1797484118809,
+  "passages": 11,
+  "nouvelles": 3,
+  "marque": 1,
   "etat": 0,
-  "prix": 1,
+  "prix": 0,
   "accessoire": 0,
   "lot": 0,
-  "fausse": 1,
+  "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 0,
-  "sansCote": 2,
-  "chere": 1,
+  "vendeurSpecialise": 2,
+  "sansCote": 0,
+  "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 1
+  "alertes": 0
  },
  "panne": null,
  "panneDebut": null,

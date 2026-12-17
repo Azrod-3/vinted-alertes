@@ -1,6 +1,5 @@
 {
  "vues": [
-  "11218439257",
   "11218438458",
   "11218431566",
   "11218420973",
@@ -3999,7 +3998,8 @@
   "11243343524",
   "11243350610",
   "11243366569",
-  "11243371045"
+  "11243371045",
+  "11194662984"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13454,6 +13454,13 @@
   },
   "modele:canon f 1|2@3076": {
    "date": 1797481541597,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 1030sw myu|1@3075": {
+   "date": 1797483308389,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -24628,10 +24635,6 @@
   "187711526": {
    "n": 10,
    "vu": 1797156434785
-  },
-  "187712163": {
-   "n": 2,
-   "vu": 1794891131047
   },
   "187748289": {
    "n": 2,
@@ -36212,8 +36215,8 @@
  },
  "bilan": {
   "depuis": 1797481542039,
-  "passages": 15,
-  "nouvelles": 2,
+  "passages": 30,
+  "nouvelles": 3,
   "marque": 2,
   "etat": 0,
   "prix": 0,
@@ -36223,7 +36226,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

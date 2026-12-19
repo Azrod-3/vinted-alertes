@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11248236267",
-  "11248233614",
-  "11248225134",
-  "11248020610",
-  "11248214735",
-  "11248210438",
   "11248211973",
   "11248190188",
   "11248202230",
@@ -3999,7 +3993,13 @@
   "11268989838",
   "11268975486",
   "11268983122",
-  "11268990580"
+  "11268990580",
+  "11269003346",
+  "11269040724",
+  "11269038079",
+  "11269035642",
+  "11269040863",
+  "11269026668"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4590,13 +4590,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "marque:zorki@3076": {
-   "date": 1797533998362,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "marque"
-  },
   "modele:olympus 105 mju|2@3076": {
    "date": 1797683766175,
    "mediane": null,
@@ -5173,48 +5166,6 @@
   },
   "modele:panasonic camara lumix|2@3075": {
    "date": 1797674043102,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony hx 100v dsc|1@3075": {
-   "date": 1797533996769,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon a3000 powershot|2@3075": {
-   "date": 1797533997417,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:zorki 133355|1@3076": {
-   "date": 1797533998981,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus e pl5|2@3075": {
-   "date": 1797534125748,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony rx100 mark|2@3075": {
-   "date": 1797534126681,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:minolta af35 riva|2@3076": {
-   "date": 1797534127361,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17416,6 +17367,27 @@
   },
   "modele:nikon d3300 roja|3@3075": {
    "date": 1797706693882,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic tz10 lumix|2@3075": {
+   "date": 1797706949764,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:ricoh s 30 annees|1@3076": {
+   "date": 1797706950524,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus argentiques trip|1@3076": {
+   "date": 1797706951431,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -31032,8 +31004,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 582,
-   "vu": 1797706563844
+   "n": 584,
+   "vu": 1797706948919
   },
   "254775519": {
    "n": 7,
@@ -34772,8 +34744,8 @@
    "vu": 1796551116951
   },
   "3141134507": {
-   "n": 2,
-   "vu": 1797706693230
+   "n": 4,
+   "vu": 1797706948920
   },
   "3141299076": {
    "n": 4,
@@ -40382,9 +40354,9 @@
  },
  "bilan": {
   "depuis": 1797703489417,
-  "passages": 51,
-  "nouvelles": 164,
-  "marque": 61,
+  "passages": 54,
+  "nouvelles": 170,
+  "marque": 63,
   "etat": 7,
   "prix": 6,
   "accessoire": 2,
@@ -40392,8 +40364,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 26,
-  "sansCote": 58,
+  "vendeurSpecialise": 27,
+  "sansCote": 61,
   "chere": 0,
   "description": 1,
   "scoreFaible": 0,
@@ -41467,7 +41439,8 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11268415159-fotocamera-minox-35gl",
    "date": 1797703231858,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797706885961
   },
   {
    "id": 11268736440,

@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11250875927",
-  "11250872447",
-  "11250864708",
-  "11250851846",
   "11250612662",
   "11250850049",
   "11250859105",
@@ -3999,7 +3995,11 @@
   "11270595715",
   "11271781310",
   "11271787897",
-  "11271790865"
+  "11271790865",
+  "11271800978",
+  "11271811180",
+  "11271810642",
+  "11271834531"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4248,7 +4248,7 @@
    "niveau": "modèle"
   },
   "marque:polaroid@3075": {
-   "date": 1797615234686,
+   "date": 1797732694826,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5257,13 +5257,6 @@
   },
   "modele:sony zve10|2@3075": {
    "date": 1797651153123,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm 18x finepix|2@3075": {
-   "date": 1797560603902,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17679,6 +17672,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:polaroid a500|2@3075": {
+   "date": 1797732695382,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica electro analogkamera|1@3076": {
+   "date": 1797732948787,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -23045,10 +23052,6 @@
   "58676129": {
    "n": 4,
    "vu": 1796790048989
-  },
-  "58679947": {
-   "n": 2,
-   "vu": 1795140964765
   },
   "58720790": {
    "n": 81,
@@ -29397,6 +29400,10 @@
   "203163720": {
    "n": 31,
    "vu": 1797354325029
+  },
+  "203257363": {
+   "n": 2,
+   "vu": 1797732948328
   },
   "203481846": {
    "n": 2,
@@ -40581,8 +40588,8 @@
  },
  "bilan": {
   "depuis": 1797732375273,
-  "passages": 3,
-  "nouvelles": 2,
+  "passages": 18,
+  "nouvelles": 6,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -40592,7 +40599,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 2,
+  "sansCote": 6,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

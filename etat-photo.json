@@ -1,21 +1,5 @@
 {
  "vues": [
-  "11250708056",
-  "11250744076",
-  "11250742204",
-  "11250739630",
-  "11250722764",
-  "11250727148",
-  "11250678193",
-  "11250768089",
-  "11250761409",
-  "11250388091",
-  "11250751912",
-  "11250748518",
-  "11250750220",
-  "11250768469",
-  "11250765061",
-  "11250760845",
   "11250760876",
   "11250779476",
   "11250776796",
@@ -3999,7 +3983,23 @@
   "11271386470",
   "11271384923",
   "11271382347",
-  "11271388477"
+  "11271388477",
+  "11271411257",
+  "11271405477",
+  "11271421235",
+  "11271419436",
+  "11271415930",
+  "11271423561",
+  "11271436165",
+  "11271445699",
+  "11271443738",
+  "11271361748",
+  "11271439398",
+  "11271438634",
+  "11271445319",
+  "11271444877",
+  "11271449744",
+  "11271462789"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4178,7 +4178,7 @@
    "niveau": "marque"
   },
   "modele:canon 2000d eos|2@3075": {
-   "date": 1797624320032,
+   "date": 1797726490795,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4227,7 +4227,7 @@
    "niveau": "marque"
   },
   "modele:canon 2000d eos|3@3075": {
-   "date": 1797615166579,
+   "date": 1797726620892,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17574,6 +17574,62 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon s3600 coolpix|1@3075": {
+   "date": 1797725983336,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minolta 101 f 2 8|2@3076": {
+   "date": 1797725983985,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm jx600 finepix|1@3075": {
+   "date": 1797726236767,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon a3350 powershot|2@3075": {
+   "date": 1797726363427,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony zv e10 camara|2@3075": {
+   "date": 1797726491526,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon a2200 powershot|2@3075": {
+   "date": 1797726492244,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s6400 12x|1@3075": {
+   "date": 1797726492963,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:carl zeiss t4 yashica|1@3076": {
+   "date": 1797726493979,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -25909,6 +25965,10 @@
    "n": 2,
    "vu": 1796398784191
   },
+  "104834238": {
+   "n": 2,
+   "vu": 1797726236213
+  },
   "104979171": {
    "n": 2,
    "vu": 1797267571443
@@ -32586,8 +32646,8 @@
    "vu": 1795789347061
   },
   "282232565": {
-   "n": 47,
-   "vu": 1797712452217
+   "n": 49,
+   "vu": 1797726489873
   },
   "282301646": {
    "n": 4,
@@ -39186,8 +39246,8 @@
    "vu": 1797339246852
   },
   "3211786856": {
-   "n": 5,
-   "vu": 1797725221088
+   "n": 7,
+   "vu": 1797726489873
   },
   "3211788828": {
    "n": 49,
@@ -40492,19 +40552,19 @@
  },
  "bilan": {
   "depuis": 1797725158180,
-  "passages": 12,
-  "nouvelles": 9,
-  "marque": 3,
+  "passages": 27,
+  "nouvelles": 25,
+  "marque": 4,
   "etat": 0,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 1,
-  "sansCote": 5,
-  "chere": 0,
+  "vendeurSpecialise": 4,
+  "sansCote": 15,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

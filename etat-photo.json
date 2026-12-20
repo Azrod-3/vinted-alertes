@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11250612662",
-  "11250850049",
   "11250859105",
   "11250856667",
   "11250895902",
@@ -3999,7 +3997,9 @@
   "11271800978",
   "11271811180",
   "11271810642",
-  "11271834531"
+  "11271834531",
+  "11271863184",
+  "11271859130"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4346,7 +4346,7 @@
    "niveau": "modèle"
   },
   "modele:kodak charmera|4@3075": {
-   "date": 1797615164336,
+   "date": 1797733834542,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4492,22 +4492,8 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:canon 350d eos|1@3075": {
-   "date": 1797561085354,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:sony cyber shot|1@3075": {
    "date": 1797619049366,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon fm2|2@3076": {
-   "date": 1797561094890,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5164,36 +5150,8 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:nikon tokina pro|3@3075": {
-   "date": 1797561093984,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus 300 pack|2@3075": {
-   "date": 1797561093138,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:nikon 3100 coolpix|2@3075": {
    "date": 1797670062081,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:ricoh gf 2 external|2@3075": {
-   "date": 1797561092380,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony hx400v 50x|4@3075": {
-   "date": 1797561090894,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5206,64 +5164,8 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:panasonic dmc ft5 lumix|1@3075": {
-   "date": 1797561089175,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 800d eos|3@3075": {
-   "date": 1797561088753,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon fotocamere analogiche|2@3076": {
-   "date": 1797561095699,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony a7s alpha|1@3075": {
-   "date": 1797561087542,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony a6300 24 2mp|2@3075": {
-   "date": 1797561086808,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon g7x mark|3@3075": {
-   "date": 1797561086190,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm x100vi digitalkamera|2@3075": {
-   "date": 1797561084249,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:sony zve10|2@3075": {
    "date": 1797651153123,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon d7100 sigma|1@3075": {
-   "date": 1797561286486,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17682,6 +17584,13 @@
   },
   "modele:yashica electro analogkamera|1@3076": {
    "date": 1797732948787,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon coolpix not|2@3075": {
+   "date": 1797733833800,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -40588,8 +40497,8 @@
  },
  "bilan": {
   "depuis": 1797732375273,
-  "passages": 18,
-  "nouvelles": 6,
+  "passages": 33,
+  "nouvelles": 8,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -40599,7 +40508,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 6,
+  "sansCote": 8,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

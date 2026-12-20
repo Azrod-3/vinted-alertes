@@ -1,16 +1,5 @@
 {
  "vues": [
-  "11250521574",
-  "11250670417",
-  "11250667249",
-  "11250661214",
-  "11250703525",
-  "11250697623",
-  "11250681076",
-  "11250700781",
-  "11250719492",
-  "11250722822",
-  "11250714055",
   "11250708056",
   "11250744076",
   "11250742204",
@@ -3999,7 +3988,18 @@
   "11271329081",
   "11271326192",
   "11271335479",
-  "11271335790"
+  "11271335790",
+  "11271348862",
+  "11271345490",
+  "11271358040",
+  "11271353332",
+  "11271357275",
+  "11271367466",
+  "11271363304",
+  "11271386470",
+  "11271384923",
+  "11271382347",
+  "11271388477"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4080,7 +4080,7 @@
    "niveau": "marque"
   },
   "marque:fujifilm@3076": {
-   "date": 1797724420025,
+   "date": 1797724967177,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17513,35 +17513,63 @@
    "niveau": "modèle"
   },
   "modele:canon a2500 powershot|1@3075": {
-   "date": 1797724293321,
+   "date": 1797724966377,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
   },
   "modele:fujifilm camara analogica|3@3076": {
-   "date": 1797724420814,
+   "date": 1797724968218,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
   },
   "modele:canon 250d|2@3075": {
-   "date": 1797724799534,
+   "date": 1797724964753,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
   },
   "modele:pentax e65 64gb|2@3075": {
-   "date": 1797724800153,
+   "date": 1797724965359,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
   },
   "modele:sony alpha7 nueva|2@3075": {
-   "date": 1797724927133,
+   "date": 1797724963754,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony cybershot|4@3075": {
+   "date": 1797725094827,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minolta f 1 7 camara|2@3076": {
+   "date": 1797725221962,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a7c small|3@3075": {
+   "date": 1797725349085,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 400 camara|2@3075": {
+   "date": 1797725602463,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17762,8 +17790,8 @@
    "vu": 1796552900246
   },
   "12381077": {
-   "n": 8,
-   "vu": 1797724926531
+   "n": 9,
+   "vu": 1797725094109
   },
   "12417389": {
    "n": 3,
@@ -21750,8 +21778,8 @@
    "vu": 1796073891825
   },
   "49361441": {
-   "n": 197,
-   "vu": 1797707860053
+   "n": 198,
+   "vu": 1797725221088
   },
   "49387893": {
    "n": 4,
@@ -35865,6 +35893,10 @@
    "n": 26,
    "vu": 1797418263544
   },
+  "3158570335": {
+   "n": 2,
+   "vu": 1797725221088
+  },
   "3158624838": {
    "n": 5,
    "vu": 1797418560459
@@ -38659,7 +38691,7 @@
   },
   "3205117872": {
    "n": 104,
-   "vu": 1797724546706
+   "vu": 1797724963019
   },
   "3205135346": {
    "n": 2,
@@ -39154,8 +39186,8 @@
    "vu": 1797339246852
   },
   "3211786856": {
-   "n": 4,
-   "vu": 1797724419203
+   "n": 5,
+   "vu": 1797725221088
   },
   "3211788828": {
    "n": 49,
@@ -40459,20 +40491,20 @@
   }
  },
  "bilan": {
-  "depuis": 1797717940236,
-  "passages": 110,
-  "nouvelles": 131,
-  "marque": 37,
-  "etat": 3,
-  "prix": 6,
-  "accessoire": 3,
+  "depuis": 1797725158180,
+  "passages": 12,
+  "nouvelles": 9,
+  "marque": 3,
+  "etat": 0,
+  "prix": 0,
+  "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 5,
-  "vendeurSpecialise": 22,
-  "sansCote": 54,
-  "chere": 1,
+  "pro": 0,
+  "vendeurSpecialise": 1,
+  "sansCote": 5,
+  "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

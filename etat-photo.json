@@ -1,18 +1,5 @@
 {
  "vues": [
-  "11250984218",
-  "11250980212",
-  "11250979363",
-  "11250975960",
-  "11250970867",
-  "11250983111",
-  "11250978468",
-  "11272284736",
-  "11272299581",
-  "11272302821",
-  "11250971053",
-  "11250964635",
-  "11251000754",
   "11250998417",
   "11250986123",
   "11250984142",
@@ -3999,7 +3986,20 @@
   "11282524939",
   "11282538051",
   "11282528867",
-  "11282536682"
+  "11282536682",
+  "11250954410",
+  "11250947917",
+  "11250947349",
+  "11250958164",
+  "11272253314",
+  "11270613947",
+  "11282551395",
+  "11282558562",
+  "11282571559",
+  "11282581553",
+  "11282594480",
+  "11282602810",
+  "11282606293"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5299,20 +5299,6 @@
   },
   "modele:kodak wpz2 pixpro|3@3075": {
    "date": 1797760993707,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus c 765 4 0mp|2@3075": {
-   "date": 1797638461654,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:konica f 2 hexar|1@3076": {
-   "date": 1797638905782,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -19639,6 +19625,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony dsc w630 vendo|2@3075": {
+   "date": 1797811152853,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon f50 corpo|2@3076": {
+   "date": 1797811281600,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d3400|1@3075": {
+   "date": 1797811787195,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -24451,8 +24458,8 @@
    "vu": 1795951865825
   },
   "53546011": {
-   "n": 2,
-   "vu": 1796398784191
+   "n": 3,
+   "vu": 1797811533928
   },
   "53559111": {
    "n": 2,
@@ -24543,8 +24550,8 @@
    "vu": 1795950380252
   },
   "54194747": {
-   "n": 31,
-   "vu": 1797804144521
+   "n": 32,
+   "vu": 1797811407766
   },
   "54210925": {
    "n": 2,
@@ -26901,10 +26908,6 @@
   "78385893": {
    "n": 2,
    "vu": 1795742227250
-  },
-  "78490260": {
-   "n": 3,
-   "vu": 1795219193303
   },
   "78541719": {
    "n": 2,
@@ -42889,9 +42892,9 @@
  },
  "bilan": {
   "depuis": 1797804980256,
-  "passages": 96,
-  "nouvelles": 132,
-  "marque": 31,
+  "passages": 111,
+  "nouvelles": 139,
+  "marque": 33,
   "etat": 7,
   "prix": 15,
   "accessoire": 0,
@@ -42899,8 +42902,8 @@
   "fausse": 1,
   "imitation": 0,
   "pro": 11,
-  "vendeurSpecialise": 12,
-  "sansCote": 54,
+  "vendeurSpecialise": 13,
+  "sansCote": 58,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,12 +1,5 @@
 {
  "vues": [
-  "11282636276",
-  "11282646783",
-  "11282676654",
-  "11282680935",
-  "11250998417",
-  "11250986123",
-  "11250984142",
   "11251005539",
   "11251025941",
   "11284652753",
@@ -3999,7 +3992,14 @@
   "11284465788",
   "11292734411",
   "11292742496",
-  "11292745982"
+  "11292745982",
+  "11292754237",
+  "11292751943",
+  "11292761081",
+  "11292760946",
+  "11292769063",
+  "11292766999",
+  "11292779521"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5306,20 +5306,6 @@
   },
   "modele:nikon s3600 coolpix|1@3075": {
    "date": 1797896225344,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "marque:konica minolta@3076": {
-   "date": 1797748273662,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "marque"
-  },
-  "modele:konica minolta analogica dynax|3@3076": {
-   "date": 1797748274264,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18939,6 +18925,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:mamiya 135 camara|1@3076": {
+   "date": 1797920956553,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -28482,10 +28475,6 @@
    "n": 35,
    "vu": 1797815751364
   },
-  "136692344": {
-   "n": 3,
-   "vu": 1795329064094
-  },
   "136767133": {
    "n": 16,
    "vu": 1797269780728
@@ -35083,8 +35072,8 @@
    "vu": 1796681409718
   },
   "307760113": {
-   "n": 34,
-   "vu": 1797920828030
+   "n": 37,
+   "vu": 1797921335641
   },
   "307884460": {
    "n": 9,
@@ -41250,10 +41239,6 @@
    "n": 2,
    "vu": 1796416599825
   },
-  "3218405945": {
-   "n": 2,
-   "vu": 1795329700279
-  },
   "3218430767": {
    "n": 2,
    "vu": 1796839452156
@@ -42109,9 +42094,9 @@
  },
  "bilan": {
   "depuis": 1797917916854,
-  "passages": 46,
-  "nouvelles": 21,
-  "marque": 9,
+  "passages": 61,
+  "nouvelles": 28,
+  "marque": 12,
   "etat": 1,
   "prix": 0,
   "accessoire": 1,
@@ -42120,12 +42105,12 @@
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 1,
-  "sansCote": 8,
+  "sansCote": 11,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -43273,6 +43258,16 @@
    "date": 1797896297986,
    "statut": "en vente",
    "verifieA": 1797899912481
+  },
+  {
+   "id": 11292754237,
+   "titre": "Cámara Analógica Mamiya 135 EE",
+   "prix": 49,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11292754237-camara-analogica-mamiya-135-ee",
+   "date": 1797920957269,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-21"

@@ -1,16 +1,5 @@
 {
  "vues": [
-  "11282158753",
-  "11282154700",
-  "11282152373",
-  "11282166777",
-  "11282162585",
-  "11282182853",
-  "11282182105",
-  "11282167933",
-  "11282196395",
-  "11282210165",
-  "11282205634",
   "11282227808",
   "11282221066",
   "11282221000",
@@ -3999,7 +3988,18 @@
   "11291701962",
   "11291699214",
   "11291708137",
-  "11291708028"
+  "11291708028",
+  "11291716074",
+  "11291713725",
+  "11291732086",
+  "11291727982",
+  "11291742232",
+  "11291742576",
+  "11291743270",
+  "11291754656",
+  "11291759323",
+  "11291758186",
+  "11291771668"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4703,7 +4703,7 @@
    "niveau": "modèle"
   },
   "modele:nikon d3000|3@3075": {
-   "date": 1797762647673,
+   "date": 1797899784719,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5067,7 +5067,7 @@
    "niveau": "marque"
   },
   "modele:canon camara|2@3075": {
-   "date": 1797790557411,
+   "date": 1797899531668,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5327,48 +5327,6 @@
   },
   "modele:nikon s3600 coolpix|1@3075": {
    "date": 1797896225344,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm jx600 finepix|1@3075": {
-   "date": 1797726236767,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon a3350 powershot|2@3075": {
-   "date": 1797726363427,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony zv e10 camara|2@3075": {
-   "date": 1797726491526,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon a2200 powershot|2@3075": {
-   "date": 1797726492244,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon s6400 12x|1@3075": {
-   "date": 1797726492963,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:carl zeiss t4 yashica|1@3076": {
-   "date": 1797726493979,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -32666,8 +32624,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 744,
-   "vu": 1797898893584
+   "n": 748,
+   "vu": 1797899783823
   },
   "254775519": {
    "n": 7,
@@ -35513,6 +35471,10 @@
    "n": 3,
    "vu": 1797525055469
   },
+  "315858589": {
+   "n": 2,
+   "vu": 1797899152075
+  },
   "315974187": {
    "n": 2,
    "vu": 1797457383117
@@ -38298,8 +38260,8 @@
    "vu": 1796124543357
   },
   "3173618569": {
-   "n": 19,
-   "vu": 1797897500701
+   "n": 20,
+   "vu": 1797899911817
   },
   "3173739920": {
    "n": 2,
@@ -41678,8 +41640,8 @@
    "vu": 1797440951519
   },
   "3223568637": {
-   "n": 5,
-   "vu": 1797896206000
+   "n": 6,
+   "vu": 1797899278517
   },
   "3223676820": {
    "n": 2,
@@ -42132,18 +42094,18 @@
  },
  "bilan": {
   "depuis": 1797896227280,
-  "passages": 44,
-  "nouvelles": 33,
-  "marque": 11,
+  "passages": 59,
+  "nouvelles": 44,
+  "marque": 13,
   "etat": 6,
-  "prix": 1,
+  "prix": 2,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 8,
-  "sansCote": 11,
+  "vendeurSpecialise": 13,
+  "sansCote": 14,
   "chere": 3,
   "description": 0,
   "scoreFaible": 0,
@@ -43294,7 +43256,8 @@
    "score": 18,
    "lien": "https://www.vinted.fr/items/11291386450-voigtlander-vito-cl-analogkamera-color-skopar-2850",
    "date": 1797896297986,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797899912481
   }
  ],
  "dernierRecap": "2026-12-21"

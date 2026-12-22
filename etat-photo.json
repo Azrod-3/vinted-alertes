@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11284647942",
-  "11284635754",
-  "11284605198",
-  "11284613184",
-  "11284598130",
-  "11284625850",
-  "11284624294",
-  "11284612305",
-  "11284606929",
-  "11284592769",
   "11284572955",
   "11284585919",
   "11284577294",
@@ -3999,7 +3989,17 @@
   "11292810742",
   "11292818962",
   "11292819000",
-  "11292817749"
+  "11292817749",
+  "11292822687",
+  "11292826889",
+  "11292829978",
+  "11284850753",
+  "11292832143",
+  "11292831661",
+  "11292837440",
+  "11292845965",
+  "11292855324",
+  "11292852684"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -18932,6 +18932,48 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:ricoh gr4|2@3075": {
+   "date": 1797922858898,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a6700 f 3 5 5 6|2@3075": {
+   "date": 1797922985717,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc p30 64mb|2@3075": {
+   "date": 1797923112798,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 100 ixus|2@3075": {
+   "date": 1797923113774,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a7 alpha|2@3075": {
+   "date": 1797923240555,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak c143 easyshare|2@3075": {
+   "date": 1797923367178,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -32024,8 +32066,8 @@
    "vu": 1796076966924
   },
   "246009942": {
-   "n": 15,
-   "vu": 1797833763140
+   "n": 16,
+   "vu": 1797923619388
   },
   "246049307": {
    "n": 9,
@@ -39020,8 +39062,8 @@
    "vu": 1797770028791
   },
   "3186729686": {
-   "n": 21,
-   "vu": 1797854785692
+   "n": 22,
+   "vu": 1797923619388
   },
   "3186757841": {
    "n": 3,
@@ -39858,10 +39900,6 @@
   "3199925717": {
    "n": 2,
    "vu": 1796306360844
-  },
-  "3199950719": {
-   "n": 4,
-   "vu": 1795331235546
   },
   "3199987793": {
    "n": 3,
@@ -42086,18 +42124,18 @@
  },
  "bilan": {
   "depuis": 1797917916854,
-  "passages": 76,
-  "nouvelles": 36,
-  "marque": 13,
+  "passages": 91,
+  "nouvelles": 46,
+  "marque": 14,
   "etat": 1,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 2,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 1,
-  "sansCote": 15,
+  "vendeurSpecialise": 3,
+  "sansCote": 21,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

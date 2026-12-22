@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11251018923",
-  "11272318367",
-  "11272317574",
-  "11272322902",
-  "11272320930",
-  "11251010006",
-  "11250998626",
-  "11251008891",
-  "11251012303",
-  "11251046221",
-  "11251043995",
-  "11282694292",
   "11282704358",
   "11282714525",
   "11282708754",
@@ -3999,7 +3987,19 @@
   "11293029698",
   "11293021440",
   "11293036938",
-  "11293041436"
+  "11293041436",
+  "11293061358",
+  "11293070923",
+  "11293078998",
+  "11293077473",
+  "11293074196",
+  "11293073978",
+  "11293085826",
+  "11293096100",
+  "11293094792",
+  "11293092002",
+  "11293101363",
+  "11293097814"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4772,13 +4772,6 @@
    "dispersion": null,
    "niveau": "marque"
   },
-  "modele:canon 500 eos|2@3076": {
-   "date": 1797755508519,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "marque:carl zeiss@3075": {
    "date": 1797864481199,
    "mediane": null,
@@ -5325,57 +5318,8 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:sony dsc hx60 4mp|1@3075": {
-   "date": 1797754742661,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus pt 032 underwater|1@3075": {
-   "date": 1797754743427,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony cybernetique shot|2@3075": {
-   "date": 1797754744269,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon 9500 comme|2@3075": {
-   "date": 1797754871013,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:voigtlander vitoret|1@3076": {
    "date": 1797864225163,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 130 prima|2@3076": {
-   "date": 1797755253839,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic lumix gepaste|2@3075": {
-   "date": 1797755635353,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon dsc hx90v g7x|2@3075": {
-   "date": 1797755636110,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18981,6 +18925,48 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon t70|3@3076": {
+   "date": 1797927815373,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:pentax k100d super|2@3075": {
+   "date": 1797927942410,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 60d eos|2@3075": {
+   "date": 1797928069537,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 550d eos|1@3075": {
+   "date": 1797928196247,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 600d eos|1@3075": {
+   "date": 1797928323406,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus e 520 camara|2@3075": {
+   "date": 1797928324041,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -23189,8 +23175,8 @@
    "vu": 1796073891825
   },
   "49361441": {
-   "n": 219,
-   "vu": 1797879329119
+   "n": 220,
+   "vu": 1797927941783
   },
   "49387893": {
    "n": 4,
@@ -27513,8 +27499,8 @@
    "vu": 1797794033537
   },
   "108285202": {
-   "n": 28,
-   "vu": 1797927052307
+   "n": 29,
+   "vu": 1797927941783
   },
   "108336139": {
    "n": 10,
@@ -39869,8 +39855,8 @@
    "vu": 1797265513805
   },
   "3199503399": {
-   "n": 18,
-   "vu": 1797888434444
+   "n": 19,
+   "vu": 1797927688258
   },
   "3199513857": {
    "n": 2,
@@ -42103,18 +42089,18 @@
  },
  "bilan": {
   "depuis": 1797925148319,
-  "passages": 37,
-  "nouvelles": 42,
-  "marque": 12,
-  "etat": 2,
+  "passages": 52,
+  "nouvelles": 54,
+  "marque": 14,
+  "etat": 3,
   "prix": 3,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 5,
-  "sansCote": 17,
+  "vendeurSpecialise": 8,
+  "sansCote": 23,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,
@@ -43298,7 +43284,8 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11292868769-macchina-fotografica-zeiss-ikon-contina",
    "date": 1797924002967,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1797927625253
   }
  ],
  "dernierRecap": "2026-12-21"

@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11282478997",
-  "11282491837",
   "11282494929",
   "11282494531",
   "11282488609",
@@ -3999,7 +3997,9 @@
   "11292225362",
   "11292222946",
   "11292228533",
-  "11292270706"
+  "11292270706",
+  "11292314565",
+  "11292315749"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4143,7 +4143,7 @@
    "niveau": "marque"
   },
   "marque:pentax@3075": {
-   "date": 1797797755464,
+   "date": 1797909280463,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18900,6 +18900,13 @@
   },
   "modele:canon 130|2@3075": {
    "date": 1797907507079,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:pentax p70 4x|2@3075": {
+   "date": 1797909281045,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -37796,8 +37803,8 @@
    "vu": 1797833763140
   },
   "3164902237": {
-   "n": 36,
-   "vu": 1797906747629
+   "n": 37,
+   "vu": 1797909279594
   },
   "3165192039": {
    "n": 4,
@@ -39026,6 +39033,10 @@
   "3187018102": {
    "n": 5,
    "vu": 1796293643311
+  },
+  "3187047681": {
+   "n": 2,
+   "vu": 1797909279593
   },
   "3187064259": {
    "n": 4,
@@ -42066,8 +42077,8 @@
  },
  "bilan": {
   "depuis": 1797903454568,
-  "passages": 80,
-  "nouvelles": 26,
+  "passages": 95,
+  "nouvelles": 28,
   "marque": 7,
   "etat": 0,
   "prix": 8,
@@ -42076,8 +42087,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 6,
-  "sansCote": 5,
+  "vendeurSpecialise": 7,
+  "sansCote": 6,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11282501330",
-  "11282511601",
   "11282524678",
   "11282524939",
   "11282538051",
@@ -3999,7 +3997,9 @@
   "11292315749",
   "11292359703",
   "11292382564",
-  "11292408603"
+  "11292408603",
+  "11292463879",
+  "11292485547"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -18914,6 +18914,13 @@
   },
   "modele:nikon l27 y2k|2@3075": {
    "date": 1797910166881,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon epoca zendaya|1@3076": {
+   "date": 1797912571495,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -37810,8 +37817,8 @@
    "vu": 1797833763140
   },
   "3164902237": {
-   "n": 39,
-   "vu": 1797911305226
+   "n": 40,
+   "vu": 1797913075923
   },
   "3165192039": {
    "n": 4,
@@ -42084,8 +42091,8 @@
  },
  "bilan": {
   "depuis": 1797910673788,
-  "passages": 26,
-  "nouvelles": 1,
+  "passages": 41,
+  "nouvelles": 3,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -42094,8 +42101,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 1,
-  "sansCote": 0,
+  "vendeurSpecialise": 2,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

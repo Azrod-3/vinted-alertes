@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11251005539",
-  "11251025941",
-  "11284652753",
-  "11284579855",
-  "11284657144",
-  "11284649788",
-  "11284634472",
-  "11284633947",
   "11284647942",
   "11284635754",
   "11284605198",
@@ -3999,7 +3991,15 @@
   "11292760946",
   "11292769063",
   "11292766999",
-  "11292779521"
+  "11292779521",
+  "11292784181",
+  "11292795422",
+  "11292810130",
+  "11292808484",
+  "11292810742",
+  "11292818962",
+  "11292819000",
+  "11292817749"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4444,7 +4444,7 @@
    "niveau": "marque"
   },
   "modele:nikon d3000|2@3075": {
-   "date": 1797803889934,
+   "date": 1797922727487,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5306,34 +5306,6 @@
   },
   "modele:nikon s3600 coolpix|1@3075": {
    "date": 1797896225344,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak retinette|1@3076": {
-   "date": 1797749412239,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:voigtlander analogica anni|2@3076": {
-   "date": 1797749413035,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc tz18 16x|1@3075": {
-   "date": 1797749541322,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon d60 spiegelreflexkamera|1@3075": {
-   "date": 1797749922810,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18932,6 +18904,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:olympus 170 camedia|1@3075": {
+   "date": 1797922473876,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak sacoche notisse|2@3076": {
+   "date": 1797922600531,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:rollei camara|2@3075": {
+   "date": 1797922728162,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon ixus originele|1@3075": {
+   "date": 1797922729808,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -22663,10 +22663,6 @@
    "n": 2,
    "vu": 1797765635117
   },
-  "44487039": {
-   "n": 5,
-   "vu": 1795329963875
-  },
   "44514005": {
    "n": 46,
    "vu": 1796762672700
@@ -23266,10 +23262,6 @@
   "50133445": {
    "n": 14,
    "vu": 1797161201133
-  },
-  "50148011": {
-   "n": 2,
-   "vu": 1795330091106
   },
   "50157774": {
    "n": 3,
@@ -24232,8 +24224,8 @@
    "vu": 1796305835169
   },
   "57479013": {
-   "n": 3,
-   "vu": 1797453675337
+   "n": 4,
+   "vu": 1797921842490
   },
   "57495932": {
    "n": 34,
@@ -32588,8 +32580,8 @@
    "vu": 1797617499457
   },
   "254482832": {
-   "n": 2,
-   "vu": 1797835675006
+   "n": 3,
+   "vu": 1797922472954
   },
   "254492571": {
    "n": 2,
@@ -37416,8 +37408,8 @@
    "vu": 1797783025527
   },
   "3158352210": {
-   "n": 5,
-   "vu": 1797753599742
+   "n": 6,
+   "vu": 1797922094554
   },
   "3158379178": {
    "n": 6,
@@ -42094,23 +42086,23 @@
  },
  "bilan": {
   "depuis": 1797917916854,
-  "passages": 61,
-  "nouvelles": 28,
-  "marque": 12,
+  "passages": 76,
+  "nouvelles": 36,
+  "marque": 13,
   "etat": 1,
   "prix": 0,
-  "accessoire": 1,
+  "accessoire": 2,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 1,
+  "pro": 2,
   "vendeurSpecialise": 1,
-  "sansCote": 11,
+  "sansCote": 15,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 1
+  "alertes": 2
  },
  "panne": null,
  "panneDebut": null,
@@ -43267,6 +43259,16 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11292754237-camara-analogica-mamiya-135-ee",
    "date": 1797920957269,
+   "statut": null
+  },
+  {
+   "id": 11292819000,
+   "titre": "Cámara rollei",
+   "prix": 40,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11292819000-camara-rollei",
+   "date": 1797922729917,
    "statut": null
   }
  ],

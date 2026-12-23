@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11286045985",
-  "11286040507",
-  "11286036979",
   "11286036436",
   "11286063590",
   "11286058895",
@@ -3999,7 +3996,10 @@
   "11300167924",
   "11300178613",
   "11300188336",
-  "11300212511"
+  "11300212511",
+  "11300264822",
+  "11300266865",
+  "11300291157"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4199,7 +4199,7 @@
    "niveau": "marque"
   },
   "modele:sony cyber shot|2@3075": {
-   "date": 1797873384775,
+   "date": 1797990509589,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16419,6 +16419,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:fujifilm x100vi|2@3075": {
+   "date": 1797990382794,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc wx200 10x|2@3075": {
+   "date": 1797990888663,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -22373,6 +22387,10 @@
   "65113041": {
    "n": 2,
    "vu": 1797857342607
+  },
+  "65140191": {
+   "n": 2,
+   "vu": 1797990381884
   },
   "65140469": {
    "n": 2,
@@ -39153,8 +39171,8 @@
  },
  "bilan": {
   "depuis": 1797984547568,
-  "passages": 90,
-  "nouvelles": 33,
+  "passages": 105,
+  "nouvelles": 36,
   "marque": 9,
   "etat": 2,
   "prix": 0,
@@ -39164,7 +39182,7 @@
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 6,
-  "sansCote": 14,
+  "sansCote": 17,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

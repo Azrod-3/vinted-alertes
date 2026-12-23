@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11286030003",
-  "11286031053",
-  "11286024505",
   "11286037833",
   "11286050051",
   "11286047352",
@@ -3999,7 +3996,10 @@
   "11299996974",
   "11300093656",
   "11300098146",
-  "11300098203"
+  "11300098203",
+  "11300105895",
+  "11300108491",
+  "11300132426"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16674,6 +16674,27 @@
   },
   "modele:panasonic g7 camara|2@3075": {
    "date": 1797987207050,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 200 y2k|2@3075": {
+   "date": 1797987461489,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujica single 8 px300|2@3076": {
+   "date": 1797987588514,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:polaroid 2x instant|2@3076": {
+   "date": 1797987967385,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -39416,8 +39437,8 @@
  },
  "bilan": {
   "depuis": 1797984547568,
-  "passages": 45,
-  "nouvelles": 25,
+  "passages": 60,
+  "nouvelles": 28,
   "marque": 9,
   "etat": 2,
   "prix": 0,
@@ -39427,7 +39448,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 6,
-  "sansCote": 8,
+  "sansCote": 11,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

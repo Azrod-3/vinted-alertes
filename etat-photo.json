@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11286145478",
-  "11286148874",
-  "11286172951",
-  "11286170951",
-  "11286167179",
-  "11286157324",
-  "11286158093",
-  "11286177730",
-  "11286176400",
   "11285919110",
   "11286168306",
   "11287591993",
@@ -3999,7 +3990,16 @@
   "11300943699",
   "11300944797",
   "11300951063",
-  "11300950638"
+  "11300950638",
+  "11300958309",
+  "11300955473",
+  "11300960461",
+  "11300970473",
+  "11300977733",
+  "11300978934",
+  "11297186946",
+  "11300985478",
+  "11300984478"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5261,13 +5261,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
-  },
-  "marque:lumix@3076": {
-   "date": 1797835546888,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "marque"
   },
   "modele:canon 3000 eos|2@3076": {
    "date": 1797939055934,
@@ -16380,6 +16373,48 @@
   },
   "modele:sony dsc s750 cyber|2@3075": {
    "date": 1798006981515,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d1300|3@3075": {
+   "date": 1798008499366,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 4000d wifi|2@3075": {
+   "date": 1798008879199,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:voigtlander 2 8 50 vito|2@3076": {
+   "date": 1798009068807,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 70d gutem|2@3075": {
+   "date": 1798009134068,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a6000 lenses|2@3075": {
+   "date": 1798009260803,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus e m10 mark|3@3075": {
+   "date": 1798009261635,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -31559,10 +31594,6 @@
    "n": 3,
    "vu": 1796402904852
   },
-  "289181665": {
-   "n": 2,
-   "vu": 1795416747640
-  },
   "289193108": {
    "n": 3,
    "vu": 1795901746510
@@ -39098,23 +39129,23 @@
  },
  "bilan": {
   "depuis": 1798006221426,
-  "passages": 33,
-  "nouvelles": 12,
-  "marque": 2,
+  "passages": 48,
+  "nouvelles": 21,
+  "marque": 3,
   "etat": 0,
   "prix": 4,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 0,
+  "pro": 1,
   "vendeurSpecialise": 3,
-  "sansCote": 3,
+  "sansCote": 9,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -40262,6 +40293,16 @@
    "date": 1797975093236,
    "statut": "en vente",
    "verifieA": 1797978729891
+  },
+  {
+   "id": 11300977733,
+   "titre": "Voigtländer Vito CLR analoge Kamera mit Color-Skopar 2.8/50",
+   "prix": 40,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11300977733-voigtlander-vito-clr-analoge-kamera-mit-color-skopar-2850",
+   "date": 1798009070283,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-22"

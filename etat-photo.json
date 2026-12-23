@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11287639674",
-  "11287649998",
-  "11287649332",
-  "11287591781",
-  "11287635099",
-  "11287659395",
-  "11287669827",
-  "11287668755",
-  "11287660656",
-  "11287668952",
   "11287667939",
   "11287663179",
   "11287652545",
@@ -3999,7 +3989,17 @@
   "11301095117",
   "11301090376",
   "11300814922",
-  "11301093496"
+  "11301093496",
+  "11301102924",
+  "11301101069",
+  "11301113601",
+  "11301122447",
+  "11301129749",
+  "11301133330",
+  "11301131924",
+  "11301130451",
+  "11301139913",
+  "11301138142"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4269,7 +4269,7 @@
    "niveau": "modèle"
   },
   "marque:yashica@3075": {
-   "date": 1797896219037,
+   "date": 1798012938695,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16401,6 +16401,20 @@
   },
   "modele:olympus 700 stylus|2@3075": {
    "date": 1798012051520,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon g9x|2@3075": {
+   "date": 1798012811768,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica macchinetta digimate|4@3075": {
+   "date": 1798012939322,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -29980,6 +29994,10 @@
    "n": 4,
    "vu": 1797620014520
   },
+  "259649319": {
+   "n": 2,
+   "vu": 1798012937846
+  },
   "259774468": {
    "n": 4,
    "vu": 1797265513806
@@ -30259,10 +30277,6 @@
   "264665974": {
    "n": 2,
    "vu": 1795975823588
-  },
-  "264692327": {
-   "n": 7,
-   "vu": 1795420298469
   },
   "264808802": {
    "n": 3,
@@ -31857,8 +31871,8 @@
    "vu": 1796427242615
   },
   "294300558": {
-   "n": 2,
-   "vu": 1797928706692
+   "n": 3,
+   "vu": 1798013065440
   },
   "294304469": {
    "n": 2,
@@ -39107,18 +39121,18 @@
  },
  "bilan": {
   "depuis": 1798006221426,
-  "passages": 93,
-  "nouvelles": 55,
-  "marque": 12,
+  "passages": 108,
+  "nouvelles": 65,
+  "marque": 17,
   "etat": 3,
-  "prix": 4,
+  "prix": 5,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 2,
+  "pro": 3,
   "vendeurSpecialise": 9,
-  "sansCote": 22,
+  "sansCote": 25,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,
@@ -40280,7 +40294,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11300977733-voigtlander-vito-clr-analoge-kamera-mit-color-skopar-2850",
    "date": 1798009070283,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1798012684931
   }
  ],
  "dernierRecap": "2026-12-22"

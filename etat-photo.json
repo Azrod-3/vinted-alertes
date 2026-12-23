@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11285992751",
-  "11285992159",
-  "11285991621",
-  "11285989173",
-  "11285984265",
-  "11285978204",
-  "11285997113",
-  "11286001042",
-  "11286001299",
   "11286000393",
   "11285999995",
   "11285994660",
@@ -3999,7 +3990,16 @@
   "11299951520",
   "11299960815",
   "11299984179",
-  "11299981700"
+  "11299981700",
+  "11299999927",
+  "11299998490",
+  "11300009294",
+  "11300006306",
+  "11300009646",
+  "11300027798",
+  "11300022670",
+  "11300021693",
+  "11300042034"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4976,7 +4976,7 @@
    "niveau": "modèle"
   },
   "marque:panasonic@3076": {
-   "date": 1797889463534,
+   "date": 1797985750818,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16643,6 +16643,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:panasonic dmc g5 dmc|2@3076": {
+   "date": 1797985751510,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony vendo maquina|2@3075": {
+   "date": 1797985815210,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -24311,8 +24325,8 @@
    "vu": 1797353291494
   },
   "88208515": {
-   "n": 34,
-   "vu": 1797985432917
+   "n": 36,
+   "vu": 1797986067385
   },
   "88335471": {
    "n": 3,
@@ -30837,6 +30851,10 @@
   "270920211": {
    "n": 2,
    "vu": 1796563912707
+  },
+  "270943867": {
+   "n": 2,
+   "vu": 1797986067385
   },
   "271067067": {
    "n": 7,
@@ -39381,18 +39399,18 @@
  },
  "bilan": {
   "depuis": 1797984547568,
-  "passages": 15,
-  "nouvelles": 7,
-  "marque": 1,
-  "etat": 1,
+  "passages": 30,
+  "nouvelles": 16,
+  "marque": 6,
+  "etat": 2,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 3,
-  "sansCote": 2,
+  "vendeurSpecialise": 4,
+  "sansCote": 4,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

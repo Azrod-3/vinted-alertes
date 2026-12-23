@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11286000393",
-  "11285999995",
-  "11285994660",
-  "11286013690",
-  "11286018571",
-  "11286019978",
-  "11286020468",
-  "11286015573",
-  "11286033581",
   "11286030003",
   "11286031053",
   "11286024505",
@@ -3999,7 +3990,16 @@
   "11300027798",
   "11300022670",
   "11300021693",
-  "11300042034"
+  "11300042034",
+  "11300057226",
+  "11300060154",
+  "11300069042",
+  "11300076620",
+  "11300085951",
+  "11299996974",
+  "11300093656",
+  "11300098146",
+  "11300098203"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -10212,7 +10212,7 @@
    "niveau": "modèle"
   },
   "modele:kodak fz45|4@3075": {
-   "date": 1797882796144,
+   "date": 1797986826822,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16657,6 +16657,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:panasonic tz3 lumix|1@3075": {
+   "date": 1797986953557,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon a1300 powershot|4@3075": {
+   "date": 1797987080260,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic g7 camara|2@3075": {
+   "date": 1797987207050,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -21360,10 +21381,6 @@
    "n": 2,
    "vu": 1796398784191
   },
-  "53737486": {
-   "n": 3,
-   "vu": 1795394631761
-  },
   "53751515": {
    "n": 2,
    "vu": 1795577754438
@@ -24325,8 +24342,8 @@
    "vu": 1797353291494
   },
   "88208515": {
-   "n": 36,
-   "vu": 1797986067385
+   "n": 38,
+   "vu": 1797987333116
   },
   "88335471": {
    "n": 3,
@@ -39399,9 +39416,9 @@
  },
  "bilan": {
   "depuis": 1797984547568,
-  "passages": 30,
-  "nouvelles": 16,
-  "marque": 6,
+  "passages": 45,
+  "nouvelles": 25,
+  "marque": 9,
   "etat": 2,
   "prix": 0,
   "accessoire": 0,
@@ -39409,8 +39426,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 4,
-  "sansCote": 4,
+  "vendeurSpecialise": 6,
+  "sansCote": 8,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

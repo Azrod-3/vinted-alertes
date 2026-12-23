@@ -1,12 +1,5 @@
 {
  "vues": [
-  "11287585702",
-  "11287574929",
-  "11287481387",
-  "11287578535",
-  "11287576083",
-  "11287579507",
-  "11287590981",
   "11287583035",
   "11287574182",
   "11287614545",
@@ -3999,7 +3992,14 @@
   "11300986837",
   "11300990607",
   "11300999962",
-  "11301001981"
+  "11301001981",
+  "11301019629",
+  "11301026910",
+  "11301040677",
+  "11301038081",
+  "11301048876",
+  "11301052026",
+  "11301053853"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5264,20 +5264,6 @@
   },
   "modele:canon 3000 eos|2@3076": {
    "date": 1797939055934,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax ist|2@3075": {
-   "date": 1797837508968,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax waterproof|2@3075": {
-   "date": 1797837509612,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16398,6 +16384,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:fujifilm x100t compactcamera|2@3075": {
+   "date": 1798010276177,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus is 300|2@3076": {
+   "date": 1798010402914,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon etanche|2@3075": {
+   "date": 1798011034101,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dmc fs10 lumix|2@3075": {
+   "date": 1798011160841,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -23686,8 +23700,8 @@
    "vu": 1795706714972
   },
   "81019152": {
-   "n": 19,
-   "vu": 1797533098813
+   "n": 20,
+   "vu": 1798011160195
   },
   "81212130": {
    "n": 6,
@@ -39108,9 +39122,9 @@
  },
  "bilan": {
   "depuis": 1798006221426,
-  "passages": 63,
-  "nouvelles": 26,
-  "marque": 6,
+  "passages": 78,
+  "nouvelles": 33,
+  "marque": 7,
   "etat": 0,
   "prix": 4,
   "accessoire": 0,
@@ -39118,9 +39132,9 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 4,
-  "sansCote": 10,
-  "chere": 0,
+  "vendeurSpecialise": 5,
+  "sansCote": 14,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

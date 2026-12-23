@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11286059607",
-  "11286075381",
   "11286075752",
   "11286071451",
   "11286071625",
@@ -3999,7 +3997,9 @@
   "11300399250",
   "11300025426",
   "11300465337",
-  "11300476206"
+  "11300476206",
+  "11300504199",
+  "11300526945"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16436,6 +16436,20 @@
   },
   "modele:canon r5 como|2@3075": {
    "date": 1797992279868,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc w110 dsc|2@3075": {
+   "date": 1797995309632,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 60d eos|3@3075": {
+   "date": 1797995814127,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -39174,8 +39188,8 @@
  },
  "bilan": {
   "depuis": 1797991772886,
-  "passages": 51,
-  "nouvelles": 6,
+  "passages": 66,
+  "nouvelles": 8,
   "marque": 4,
   "etat": 0,
   "prix": 0,
@@ -39185,7 +39199,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

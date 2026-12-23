@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11286085651",
-  "11286105851",
   "11286105844",
   "11286105424",
   "11286093495",
@@ -3999,7 +3997,9 @@
   "11300731254",
   "11300737006",
   "11300755438",
-  "11300785888"
+  "11300785888",
+  "11300816236",
+  "11300821358"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5543,7 +5543,7 @@
    "niveau": "modèle"
   },
   "modele:nikon d5600|2@3075": {
-   "date": 1797840428215,
+   "date": 1798004196455,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16482,6 +16482,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:panasonic tz55 lumix|2@3075": {
+   "date": 1798003943476,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -19988,10 +19995,6 @@
   "43721220": {
    "n": 2,
    "vu": 1797866036139
-  },
-  "43733831": {
-   "n": 3,
-   "vu": 1795412308208
   },
   "43755238": {
    "n": 3,
@@ -39200,8 +39203,8 @@
  },
  "bilan": {
   "depuis": 1797999009532,
-  "passages": 72,
-  "nouvelles": 6,
+  "passages": 87,
+  "nouvelles": 8,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -39211,7 +39214,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 1,
-  "sansCote": 4,
+  "sansCote": 6,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

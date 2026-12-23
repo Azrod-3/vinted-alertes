@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11294573164",
-  "11294600780",
-  "11294599815",
-  "11294599217",
-  "11294600056",
-  "11294614067",
-  "11294621079",
-  "11294618526",
-  "11294617208",
-  "11294613164",
-  "11294612611",
-  "11294610674",
   "11294620209",
   "11288012723",
   "11294613000",
@@ -3999,7 +3987,19 @@
   "11306881353",
   "11306883730",
   "11306878129",
-  "11306880981"
+  "11306880981",
+  "11306890973",
+  "11306901436",
+  "11306908607",
+  "11306904254",
+  "11306903818",
+  "11306904250",
+  "11306918030",
+  "11306926613",
+  "11306927460",
+  "11306938430",
+  "11306932841",
+  "11306935888"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -15337,6 +15337,62 @@
   },
   "modele:nikon d200 aufsatz|1@3075": {
    "date": 1798067536459,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s3100 camara|2@3075": {
+   "date": 1798067665511,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak wpz2 camara|4@3075": {
+   "date": 1798067918722,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic gh5 f1 7|4@3075": {
+   "date": 1798067919536,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:pentax super chinon|2@3076": {
+   "date": 1798067920375,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:praktica sk750 analog|3@3076": {
+   "date": 1798068236334,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus af 10 super|2@3076": {
+   "date": 1798068363152,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica dv 36|1@3076": {
+   "date": 1798068363971,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d70s getestet|1@3075": {
+   "date": 1798068427721,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -28737,8 +28793,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 783,
-   "vu": 1798067535782
+   "n": 784,
+   "vu": 1798068299328
   },
   "254775519": {
    "n": 7,
@@ -33757,8 +33813,8 @@
    "vu": 1797683701749
   },
   "3162009653": {
-   "n": 50,
-   "vu": 1798066140782
+   "n": 51,
+   "vu": 1798068046565
   },
   "3162028329": {
    "n": 5,
@@ -34259,6 +34315,10 @@
   "3171811423": {
    "n": 2,
    "vu": 1797069630804
+  },
+  "3171879941": {
+   "n": 2,
+   "vu": 1798067918073
   },
   "3171912967": {
    "n": 16,
@@ -38183,9 +38243,9 @@
  },
  "bilan": {
   "depuis": 1798066582903,
-  "passages": 15,
-  "nouvelles": 25,
-  "marque": 8,
+  "passages": 30,
+  "nouvelles": 37,
+  "marque": 9,
   "etat": 2,
   "prix": 3,
   "accessoire": 0,
@@ -38193,8 +38253,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 3,
-  "sansCote": 6,
+  "vendeurSpecialise": 5,
+  "sansCote": 15,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11295117872",
-  "11295110600",
-  "11295113730",
-  "11295137983",
-  "11295133736",
-  "11295129977",
-  "11295131292",
-  "11295128714",
   "11295143262",
   "11295136599",
   "11295128803",
@@ -3999,7 +3991,15 @@
   "11307925887",
   "11306637156",
   "11307925876",
-  "11307932018"
+  "11307932018",
+  "11307929722",
+  "11307934562",
+  "11307940862",
+  "11307947492",
+  "11307948743",
+  "11307946947",
+  "11307950661",
+  "11307954294"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5159,27 +5159,6 @@
   },
   "modele:sony a7 alpha|2@3075": {
    "date": 1798014713772,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak c143 easyshare|2@3075": {
-   "date": 1797923367178,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:zeiss ikon contina|1@3076": {
-   "date": 1797924001310,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon prima twin|2@3076": {
-   "date": 1797924002854,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -15152,6 +15131,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:konica pop junior|2@3076": {
+   "date": 1798096131728,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon 3100|2@3075": {
+   "date": 1798096637667,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -17312,8 +17305,8 @@
    "vu": 1795960004959
   },
   "29636980": {
-   "n": 131,
-   "vu": 1798095750629
+   "n": 132,
+   "vu": 1798096763800
   },
   "29663111": {
    "n": 14,
@@ -28512,8 +28505,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 874,
-   "vu": 1798095876996
+   "n": 878,
+   "vu": 1798096889732
   },
   "254775519": {
    "n": 7,
@@ -37942,18 +37935,18 @@
  },
  "bilan": {
   "depuis": 1798095434994,
-  "passages": 9,
-  "nouvelles": 9,
-  "marque": 2,
-  "etat": 1,
+  "passages": 24,
+  "nouvelles": 17,
+  "marque": 3,
+  "etat": 2,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
-  "fausse": 0,
+  "fausse": 1,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 4,
-  "sansCote": 2,
+  "vendeurSpecialise": 7,
+  "sansCote": 4,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

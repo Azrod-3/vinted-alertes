@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11299463418",
-  "11299459706",
-  "11299456591",
-  "11299453335",
-  "11299463606",
-  "11299460714",
-  "11299475398",
-  "11299475210",
   "11299474148",
   "11299473965",
   "11299476677",
@@ -3999,7 +3991,15 @@
   "11311607398",
   "11311614249",
   "11311631797",
-  "11311640008"
+  "11311640008",
+  "11311649206",
+  "11311645590",
+  "11311656564",
+  "11311654237",
+  "11311666207",
+  "11311675566",
+  "11311675856",
+  "11311669948"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5023,62 +5023,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:minolta f35 big|2@3076": {
-   "date": 1797978346399,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 300d eos|1@3075": {
-   "date": 1797978536468,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony zve|2@3075": {
-   "date": 1797978536928,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony dsc p1 cybershot|1@3075": {
-   "date": 1797978663734,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:yashica 105 analogica|2@3076": {
-   "date": 1797978727885,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus 7000bf rullino|2@3076": {
-   "date": 1797978729151,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "marque:chinon@3076": {
-   "date": 1797978983001,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "marque"
-  },
-  "modele:chinon genesis lll|2@3076": {
-   "date": 1797978983793,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:canon r6|2@3075": {
    "date": 1797979429086,
@@ -13178,6 +13122,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony filtro astronomik|2@3075": {
+   "date": 1798151197639,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak c1 camara|3@3075": {
+   "date": 1798151324274,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm srb3000 neu|4@3075": {
+   "date": 1798151703257,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dmc g5 lumix|2@3075": {
+   "date": 1798151704150,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica mini super|2@3076": {
+   "date": 1798151704866,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -19460,10 +19439,6 @@
   "69763766": {
    "n": 13,
    "vu": 1797851746871
-  },
-  "69866133": {
-   "n": 2,
-   "vu": 1795559167661
   },
   "69906745": {
    "n": 4,
@@ -32013,10 +31988,6 @@
    "n": 17,
    "vu": 1797785636033
   },
-  "3172707079": {
-   "n": 3,
-   "vu": 1795559551607
-  },
   "3172851691": {
    "n": 10,
    "vu": 1797748146678
@@ -32334,8 +32305,8 @@
    "vu": 1796555627460
   },
   "3178404712": {
-   "n": 7,
-   "vu": 1797265513801
+   "n": 8,
+   "vu": 1798151576590
   },
   "3178508721": {
    "n": 9,
@@ -33974,8 +33945,8 @@
    "vu": 1797015864774
   },
   "3205321251": {
-   "n": 129,
-   "vu": 1798151069207
+   "n": 130,
+   "vu": 1798151323565
   },
   "3205553224": {
    "n": 2,
@@ -35912,8 +35883,8 @@
  },
  "bilan": {
   "depuis": 1798148027393,
-  "passages": 48,
-  "nouvelles": 46,
+  "passages": 63,
+  "nouvelles": 54,
   "marque": 15,
   "etat": 1,
   "prix": 2,
@@ -35922,8 +35893,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 4,
-  "sansCote": 20,
+  "vendeurSpecialise": 6,
+  "sansCote": 26,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

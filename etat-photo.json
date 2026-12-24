@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11294728478",
-  "11294724491",
-  "11294722897",
-  "11294727833",
-  "11294748810",
-  "11294748506",
-  "11294746915",
-  "11294745455",
   "11294742657",
   "11294755315",
   "11294741650",
@@ -3999,7 +3991,15 @@
   "11307199301",
   "11307210028",
   "11307219679",
-  "11307229532"
+  "11307229532",
+  "11307239681",
+  "11307241979",
+  "11307249827",
+  "11307254815",
+  "11307259718",
+  "11307265739",
+  "11307269891",
+  "11307279812"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5145,13 +5145,6 @@
   },
   "modele:canon 350d eos|2@3075": {
    "date": 1798045027964,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 1200d f 1 8|2@3075": {
-   "date": 1797901809019,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -15204,6 +15197,20 @@
   },
   "modele:fujifilm a850 zilver|2@3075": {
    "date": 1798072734930,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dmc fz8 camara|2@3075": {
+   "date": 1798074255800,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony 6000|2@3075": {
+   "date": 1798074762525,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -28568,8 +28575,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 807,
-   "vu": 1798074000598
+   "n": 812,
+   "vu": 1798075140849
   },
   "254775519": {
    "n": 7,
@@ -37994,18 +38001,18 @@
  },
  "bilan": {
   "depuis": 1798073811341,
-  "passages": 6,
-  "nouvelles": 1,
-  "marque": 0,
-  "etat": 1,
+  "passages": 21,
+  "nouvelles": 9,
+  "marque": 1,
+  "etat": 4,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "vendeurSpecialise": 2,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

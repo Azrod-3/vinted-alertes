@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11299599003",
-  "11299595744",
-  "11299599341",
-  "11299615294",
-  "11299609319",
   "11299617020",
   "11299615734",
   "11299624371",
@@ -3999,7 +3994,12 @@
   "11311812839",
   "11311817859",
   "11311825710",
-  "11311833084"
+  "11311833084",
+  "11311863585",
+  "11311862870",
+  "11311869233",
+  "11311865351",
+  "11311874515"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4066,7 +4066,7 @@
    "niveau": "marque"
   },
   "marque:minolta@3076": {
-   "date": 1798052704799,
+   "date": 1798156321791,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4094,7 +4094,7 @@
    "niveau": "marque"
   },
   "marque:olympus@3076": {
-   "date": 1798065505268,
+   "date": 1798156449274,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4344,13 +4344,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:kodak c1 pixpro|4@3075": {
-   "date": 1797983896838,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:canon ixus|2@3075": {
    "date": 1798034864257,
@@ -5012,20 +5005,6 @@
   },
   "modele:canon 5d eos|2@3075": {
    "date": 1798115277720,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak m35 reusable|2@3076": {
-   "date": 1797983577354,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:lomography fisheye|4@3076": {
-   "date": 1797983960727,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13101,6 +13080,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:minolta xd7|1@3076": {
+   "date": 1798156322301,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 210 camara|2@3076": {
+   "date": 1798156449756,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s3000|2@3075": {
+   "date": 1798156639439,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -19007,10 +19007,6 @@
   "65457452": {
    "n": 14,
    "vu": 1797962822745
-  },
-  "65502198": {
-   "n": 2,
-   "vu": 1795564757572
   },
   "65547142": {
    "n": 2,
@@ -30237,8 +30233,8 @@
    "vu": 1797943548552
   },
   "3141779185": {
-   "n": 171,
-   "vu": 1798126293357
+   "n": 172,
+   "vu": 1798156448217
   },
   "3141801005": {
    "n": 2,
@@ -35815,8 +35811,8 @@
  },
  "bilan": {
   "depuis": 1798155248958,
-  "passages": 9,
-  "nouvelles": 1,
+  "passages": 24,
+  "nouvelles": 6,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -35825,8 +35821,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 1,
-  "sansCote": 0,
+  "vendeurSpecialise": 2,
+  "sansCote": 4,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

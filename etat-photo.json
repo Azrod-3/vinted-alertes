@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11294867339",
-  "11294867669",
-  "11294864256",
-  "11294864681",
-  "11294870833",
   "11294867500",
   "11294862117",
   "11294860997",
@@ -3999,7 +3994,12 @@
   "11307507489",
   "11307517067",
   "11307528107",
-  "11307536828"
+  "11307536828",
+  "11307546968",
+  "11307562514",
+  "11307570039",
+  "11307570538",
+  "11307571876"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5145,13 +5145,6 @@
   },
   "modele:canon 350d eos|2@3075": {
    "date": 1798045027964,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax p70 4x|2@3075": {
-   "date": 1797909281045,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -15183,6 +15176,20 @@
   },
   "modele:canon 300 eos|2@3076": {
    "date": 1798080827998,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 740|2@3075": {
+   "date": 1798082468131,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon f 301 spiegelreflexkamera|1@3076": {
+   "date": 1798082658464,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -28543,8 +28550,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 835,
-   "vu": 1798081583926
+   "n": 837,
+   "vu": 1798082341511
   },
   "254775519": {
    "n": 7,
@@ -36594,6 +36601,10 @@
    "n": 2,
    "vu": 1797843349856
   },
+  "3213199899": {
+   "n": 2,
+   "vu": 1798082594791
+  },
   "3213378616": {
    "n": 3,
    "vu": 1797265513805
@@ -37965,10 +37976,10 @@
  },
  "bilan": {
   "depuis": 1798081017296,
-  "passages": 12,
-  "nouvelles": 3,
-  "marque": 0,
-  "etat": 0,
+  "passages": 27,
+  "nouvelles": 8,
+  "marque": 1,
+  "etat": 2,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
@@ -37976,7 +37987,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 3,
-  "sansCote": 0,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

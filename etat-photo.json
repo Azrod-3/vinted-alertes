@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11294698767",
-  "11294721262",
-  "11294720131",
-  "11294721101",
-  "11294717978",
-  "11294718011",
   "11294715599",
   "11294712677",
   "11294737886",
@@ -3999,7 +3993,13 @@
   "11307130539",
   "11307140258",
   "11307136187",
-  "11307141998"
+  "11307141998",
+  "11307153025",
+  "11307166709",
+  "11307170214",
+  "11307174417",
+  "11307177965",
+  "11307188594"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4456,13 +4456,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:nikon d3000|3@3075": {
-   "date": 1797899784719,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:canon g7x powershot|2@3075": {
    "date": 1798027435304,
@@ -15208,6 +15201,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:fujifilm a850 zilver|2@3075": {
+   "date": 1798072734930,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -22775,6 +22775,10 @@
    "n": 2,
    "vu": 1795881060536
   },
+  "86836127": {
+   "n": 2,
+   "vu": 1798072671133
+  },
   "86898331": {
    "n": 14,
    "vu": 1797966119134
@@ -28572,8 +28576,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 799,
-   "vu": 1798072164666
+   "n": 803,
+   "vu": 1798073113607
   },
   "254775519": {
    "n": 7,
@@ -37998,18 +38002,18 @@
  },
  "bilan": {
   "depuis": 1798066582903,
-  "passages": 90,
-  "nouvelles": 86,
-  "marque": 17,
+  "passages": 105,
+  "nouvelles": 92,
+  "marque": 19,
   "etat": 4,
   "prix": 3,
   "accessoire": 0,
   "lot": 0,
   "fausse": 1,
-  "imitation": 0,
+  "imitation": 1,
   "pro": 2,
-  "vendeurSpecialise": 32,
-  "sansCote": 26,
+  "vendeurSpecialise": 34,
+  "sansCote": 27,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

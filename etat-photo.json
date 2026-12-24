@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11295143262",
-  "11295136599",
-  "11295128803",
-  "11295127333",
-  "11295154166",
-  "11295144942",
-  "11295145303",
-  "11295144164",
-  "11295143349",
-  "11295153877",
   "11295147334",
   "11295172332",
   "11294553697",
@@ -3999,7 +3989,17 @@
   "11307948743",
   "11307946947",
   "11307950661",
-  "11307954294"
+  "11307954294",
+  "11307958372",
+  "11307961704",
+  "11307965442",
+  "11307968543",
+  "11307978351",
+  "11307977911",
+  "11307984451",
+  "11307980736",
+  "11307986845",
+  "11307985075"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4583,13 +4583,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:canon camara|3@3075": {
-   "date": 1797924384133,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:canon r10 eos|2@3075": {
    "date": 1798026022366,
    "mediane": null,
@@ -4599,13 +4592,6 @@
   },
   "modele:canon 185 ixus|1@3075": {
    "date": 1798049367401,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus mju champagne|2@3076": {
-   "date": 1797924510844,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5159,41 +5145,6 @@
   },
   "modele:sony a7 alpha|2@3075": {
    "date": 1798014713772,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus vg 120 rot|2@3075": {
-   "date": 1797924256177,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax 105 zoom|1@3076": {
-   "date": 1797924256848,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon d3400|2@3075": {
-   "date": 1797924638277,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:mamiya camara|2@3076": {
-   "date": 1797924767231,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc fz18 18x|1@3075": {
-   "date": 1797925020380,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -15145,6 +15096,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon l22 12mp|1@3075": {
+   "date": 1798097774738,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 132 ixus|2@3075": {
+   "date": 1798097775745,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -17305,8 +17270,8 @@
    "vu": 1795960004959
   },
   "29636980": {
-   "n": 132,
-   "vu": 1798096763800
+   "n": 135,
+   "vu": 1798097901932
   },
   "29663111": {
    "n": 14,
@@ -28505,8 +28470,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 878,
-   "vu": 1798096889732
+   "n": 881,
+   "vu": 1798097648032
   },
   "254775519": {
    "n": 7,
@@ -28631,6 +28596,10 @@
   "256931611": {
    "n": 2,
    "vu": 1795975653274
+  },
+  "256943606": {
+   "n": 2,
+   "vu": 1798097901932
   },
   "257199002": {
    "n": 12,
@@ -37935,9 +37904,9 @@
  },
  "bilan": {
   "depuis": 1798095434994,
-  "passages": 24,
-  "nouvelles": 17,
-  "marque": 3,
+  "passages": 39,
+  "nouvelles": 27,
+  "marque": 5,
   "etat": 2,
   "prix": 0,
   "accessoire": 0,
@@ -37945,8 +37914,8 @@
   "fausse": 1,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 7,
-  "sansCote": 4,
+  "vendeurSpecialise": 12,
+  "sansCote": 7,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

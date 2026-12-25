@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11299710669",
-  "11299709501",
   "11299729046",
   "11299721337",
   "11299727171",
@@ -3999,7 +3997,9 @@
   "11311958259",
   "11311959783",
   "11311968749",
-  "11311967623"
+  "11311967623",
+  "11311973018",
+  "11311985622"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4646,13 +4646,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:kodak fz45|4@3075": {
-   "date": 1797986826822,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:sony cybershot|1@3075": {
    "date": 1798047034001,
    "mediane": null,
@@ -5005,41 +4998,6 @@
   },
   "modele:canon 5d eos|2@3075": {
    "date": 1798115277720,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic tz3 lumix|1@3075": {
-   "date": 1797986953557,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon a1300 powershot|4@3075": {
-   "date": 1797987080260,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic g7 camara|2@3075": {
-   "date": 1797987207050,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 200 y2k|2@3075": {
-   "date": 1797987461489,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujica single 8 px300|2@3076": {
-   "date": 1797987588514,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13132,6 +13090,13 @@
   },
   "modele:kodak retina iif|2@3076": {
    "date": 1798159611913,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak c1|2@3075": {
+   "date": 1798159803402,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -24911,6 +24876,10 @@
    "n": 2,
    "vu": 1797415480249
   },
+  "218837069": {
+   "n": 2,
+   "vu": 1798160181547
+  },
   "219157298": {
    "n": 3,
    "vu": 1797003668146
@@ -35846,8 +35815,8 @@
  },
  "bilan": {
   "depuis": 1798155248958,
-  "passages": 69,
-  "nouvelles": 31,
+  "passages": 84,
+  "nouvelles": 33,
   "marque": 7,
   "etat": 0,
   "prix": 1,
@@ -35857,7 +35826,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 10,
-  "sansCote": 13,
+  "sansCote": 15,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

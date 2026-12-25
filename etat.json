@@ -1,20 +1,5 @@
 {
  "vues": [
-  "11308866218",
-  "11308865707",
-  "11308864612",
-  "11308865727",
-  "11308865359",
-  "11308864706",
-  "11308865124",
-  "11308885263",
-  "11308883973",
-  "11308882720",
-  "11308882988",
-  "11308882194",
-  "11308881870",
-  "11308881719",
-  "11308881470",
   "11308880312",
   "11308881016",
   "11308881205",
@@ -3999,7 +3984,22 @@
   "11312053191",
   "11312052559",
   "11312056179",
-  "11312055120"
+  "11312055120",
+  "11312060415",
+  "11312058908",
+  "11312067271",
+  "11312066917",
+  "11312066277",
+  "11312065403",
+  "11312065327",
+  "11312073628",
+  "11312076299",
+  "11312075480",
+  "11312073223",
+  "11312078776",
+  "11312078632",
+  "11312077685",
+  "11312077165"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4248,7 +4248,7 @@
    "niveau": "marque"
   },
   "marque:hanhart": {
-   "date": 1798023749456,
+   "date": 1798163210711,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11340,6 +11340,27 @@
   },
   "modele:cauny relogio prima|2": {
    "date": 1798161714486,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:hanhart stoppuhr|1": {
+   "date": 1798163211260,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:tissot pr516|2": {
+   "date": 1798163723050,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:festina men blue|4": {
+   "date": 1798163723609,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -59420,8 +59441,8 @@
    "vu": 1797603637498
   },
   "234352857": {
-   "n": 2,
-   "vu": 1798162697277
+   "n": 3,
+   "vu": 1798162955033
   },
   "234368186": {
    "n": 2,
@@ -87896,8 +87917,8 @@
    "vu": 1795885934239
   },
   "3183943295": {
-   "n": 20,
-   "vu": 1798155863586
+   "n": 22,
+   "vu": 1798163594851
   },
   "3183962839": {
    "n": 2,
@@ -94734,6 +94755,10 @@
   "3207664745": {
    "n": 16,
    "vu": 1797730577534
+  },
+  "3207682977": {
+   "n": 3,
+   "vu": 1798163722484
   },
   "3207686016": {
    "n": 40,
@@ -103597,39 +103622,28 @@
   }
  },
  "bilan": {
-  "depuis": 1798159790856,
-  "passages": 71,
-  "nouvelles": 97,
-  "marque": 75,
-  "etat": 1,
-  "prix": 2,
-  "accessoire": 2,
-  "lot": 1,
-  "fausse": 4,
+  "depuis": 1798163424305,
+  "passages": 8,
+  "nouvelles": 8,
+  "marque": 5,
+  "etat": 0,
+  "prix": 1,
+  "accessoire": 0,
+  "lot": 0,
+  "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 5,
-  "sansCote": 3,
+  "vendeurSpecialise": 0,
+  "sansCote": 1,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 3
+  "alertes": 0
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11272528129,
-   "titre": "Uhr Vostok",
-   "prix": 99,
-   "cote": null,
-   "score": 22,
-   "lien": "https://www.vinted.fr/items/11272528129-uhr-vostok",
-   "date": 1797751171213,
-   "statut": "en vente",
-   "verifieA": 1797755139856
-  },
   {
    "id": 11272565951,
    "titre": "Junghans Herren Armbanduhr in Braun",
@@ -106894,7 +106908,8 @@
    "score": 18,
    "lien": "https://www.vinted.fr/items/11311782021-montre-tissot-quartz-noire-cadran-quadrille",
    "date": 1798159919593,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1798163552196
   },
   {
    "id": 11312011432,
@@ -106914,6 +106929,16 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11312015225-relogio-tissot-f1",
    "date": 1798161330565,
+   "statut": null
+  },
+  {
+   "id": 11312065403,
+   "titre": "Hanhart-Stoppuhr",
+   "prix": 35,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11312065403-hanhart-stoppuhr",
+   "date": 1798163211828,
    "statut": null
   }
  ],

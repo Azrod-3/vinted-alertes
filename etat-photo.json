@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11307045685",
-  "11307058415",
-  "11307055977",
-  "11307070658",
-  "11307080034",
-  "11307078582",
-  "11307083244",
-  "11305513796",
   "11307096893",
   "11307096123",
   "11307104484",
@@ -3999,7 +3991,15 @@
   "11317071412",
   "11317066516",
   "11317077926",
-  "11317087772"
+  "11317087772",
+  "11317090506",
+  "11317094760",
+  "11317097095",
+  "11317110159",
+  "11317125655",
+  "11317140190",
+  "11317135665",
+  "11317140507"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4809,20 +4809,6 @@
   },
   "modele:olympus af 10 super|2@3076": {
    "date": 1798196638484,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak wpz2 pixpro|4@3075": {
-   "date": 1798069061748,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon aw100 camara|1@3075": {
-   "date": 1798069314770,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12744,6 +12730,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony zv e10|4@3075": {
+   "date": 1798241839660,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon sx620 maquina|3@3075": {
+   "date": 1798242596475,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon r100 maquina|2@3075": {
+   "date": 1798242597260,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20620,8 +20627,8 @@
    "vu": 1795819673220
   },
   "98089498": {
-   "n": 15,
-   "vu": 1798241458194
+   "n": 16,
+   "vu": 1798241965447
   },
   "98280924": {
    "n": 2,
@@ -21670,6 +21677,10 @@
   "128551164": {
    "n": 13,
    "vu": 1797962822746
+  },
+  "128559823": {
+   "n": 2,
+   "vu": 1798242595785
   },
   "128717679": {
    "n": 3,
@@ -26020,8 +26031,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 983,
-   "vu": 1798241710636
+   "n": 987,
+   "vu": 1798242723129
   },
   "254775519": {
    "n": 7,
@@ -35438,8 +35449,8 @@
  },
  "bilan": {
   "depuis": 1798238726579,
-  "passages": 48,
-  "nouvelles": 72,
+  "passages": 63,
+  "nouvelles": 80,
   "marque": 26,
   "etat": 2,
   "prix": 2,
@@ -35448,8 +35459,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 18,
-  "sansCote": 23,
+  "vendeurSpecialise": 23,
+  "sansCote": 26,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11299864506",
-  "11299882829",
-  "11299895008",
-  "11299899286",
-  "11299909950",
-  "11299918488",
-  "11299928092",
-  "11299937005",
   "11299949420",
   "11299956472",
   "11299951520",
@@ -3999,7 +3991,15 @@
   "11299790462",
   "11299802239",
   "11299813167",
-  "11312174860"
+  "11312174860",
+  "11299819409",
+  "11299831758",
+  "11299833817",
+  "11299831810",
+  "11299859960",
+  "11312176940",
+  "11312179046",
+  "11312184130"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -13104,6 +13104,20 @@
   },
   "modele:nikon l22 coolpix|1@3075": {
    "date": 1798163756085,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak maquina charmera|4@3075": {
+   "date": 1798168172653,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a350 incluye alpha|3@3075": {
+   "date": 1798168425513,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -35830,8 +35844,8 @@
  },
  "bilan": {
   "depuis": 1798163377284,
-  "passages": 75,
-  "nouvelles": 10,
+  "passages": 90,
+  "nouvelles": 13,
   "marque": 6,
   "etat": 0,
   "prix": 0,
@@ -35841,7 +35855,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 2,
-  "sansCote": 1,
+  "sansCote": 4,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

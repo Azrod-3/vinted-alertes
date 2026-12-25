@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11300167924",
-  "11300178613",
-  "11300188336",
-  "11300212511",
-  "11300264822",
-  "11300266865",
-  "11300291157",
-  "11300323519",
-  "11300332676",
-  "11300353972",
-  "11300358683",
-  "11300399250",
   "11300025426",
   "11300465337",
   "11300476206",
@@ -3999,7 +3987,19 @@
   "11300042034",
   "11300057226",
   "11300060154",
-  "11300069042"
+  "11300069042",
+  "11300076620",
+  "11300085951",
+  "11299996974",
+  "11300093656",
+  "11300098146",
+  "11300098203",
+  "11300105895",
+  "11300108491",
+  "11300132426",
+  "11300154079",
+  "11312260647",
+  "11311339728"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4045,7 +4045,7 @@
    "niveau": "marque"
   },
   "marque:olympus@3075": {
-   "date": 1798063593060,
+   "date": 1798172841073,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4562,13 +4562,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:zeiss 6000 sony|2@3075": {
-   "date": 1797999767937,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:canon 285hs ixus|2@3075": {
    "date": 1798044996877,
    "mediane": null,
@@ -5005,13 +4998,6 @@
   },
   "modele:fujifilm x100vi|2@3075": {
    "date": 1798126466441,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus om10|2@3076": {
-   "date": 1797999960392,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13097,6 +13083,13 @@
   },
   "modele:sony a350 incluye alpha|3@3075": {
    "date": 1798168425513,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus e 500|2@3075": {
+   "date": 1798172841653,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -35815,9 +35808,9 @@
  },
  "bilan": {
   "depuis": 1798170633225,
-  "passages": 20,
-  "nouvelles": 1,
-  "marque": 0,
+  "passages": 35,
+  "nouvelles": 3,
+  "marque": 1,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -35826,7 +35819,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 1,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11301509629",
-  "11301505974",
-  "11301488390",
-  "11301488054",
-  "11301481547",
-  "11301485315",
   "11301480388",
   "11301479023",
   "11301475297",
@@ -3999,7 +3993,13 @@
   "11312419845",
   "11312423681",
   "11312426142",
-  "11312428683"
+  "11312428683",
+  "11312435612",
+  "11312439222",
+  "11312444705",
+  "11312449812",
+  "11312449399",
+  "11312452690"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4639,13 +4639,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:canon 127hs ixus|2@3075": {
-   "date": 1798011415940,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:canon r10 eos|4@3075": {
    "date": 1798020512094,
    "mediane": null,
@@ -4984,27 +4977,6 @@
   },
   "modele:fujifilm x100vi|2@3075": {
    "date": 1798126466441,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon etanche|2@3075": {
-   "date": 1798011034101,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc fs10 lumix|2@3075": {
-   "date": 1798011160841,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:rollei fotoapparat|1@3076": {
-   "date": 1798011542609,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13031,6 +13003,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon w100 2mp|2@3075": {
+   "date": 1798183757115,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -16730,10 +16709,6 @@
    "n": 213,
    "vu": 1797973681855
   },
-  "45907271": {
-   "n": 2,
-   "vu": 1795591597872
-  },
   "45930228": {
    "n": 2,
    "vu": 1797962822746
@@ -18579,8 +18554,8 @@
    "vu": 1798115914120
   },
   "62290873": {
-   "n": 3,
-   "vu": 1797790815664
+   "n": 5,
+   "vu": 1798184262124
   },
   "62299699": {
    "n": 3,
@@ -21197,10 +21172,6 @@
   "106653344": {
    "n": 2,
    "vu": 1796903907219
-  },
-  "106661321": {
-   "n": 2,
-   "vu": 1795592362089
   },
   "106817346": {
    "n": 10,
@@ -25894,10 +25865,6 @@
    "n": 4,
    "vu": 1798046762867
   },
-  "249019033": {
-   "n": 2,
-   "vu": 1795591724825
-  },
   "249023726": {
    "n": 16,
    "vu": 1798146246868
@@ -27313,10 +27280,6 @@
   "274851487": {
    "n": 13,
    "vu": 1797078432494
-  },
-  "274853710": {
-   "n": 14,
-   "vu": 1795592362089
   },
   "274883669": {
    "n": 2,
@@ -35733,18 +35696,18 @@
  },
  "bilan": {
   "depuis": 1798177889341,
-  "passages": 70,
-  "nouvelles": 21,
-  "marque": 7,
+  "passages": 85,
+  "nouvelles": 27,
+  "marque": 10,
   "etat": 2,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 1,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 1,
-  "sansCote": 9,
+  "sansCote": 11,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

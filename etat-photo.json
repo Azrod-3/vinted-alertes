@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11299648865",
-  "11299652397",
-  "11299652600",
-  "11299665617",
-  "11299663145",
-  "11299661382",
-  "11299659353",
-  "11299678608",
   "11299674689",
   "11299672660",
   "11299682083",
@@ -3999,7 +3991,15 @@
   "11311898576",
   "11311896727",
   "11311894353",
-  "11311911910"
+  "11311911910",
+  "11311913195",
+  "11311912617",
+  "11311925184",
+  "11311932133",
+  "11311934641",
+  "11311938544",
+  "11311935636",
+  "11311938313"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5005,27 +5005,6 @@
   },
   "modele:canon 5d eos|2@3075": {
    "date": 1798115277720,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony zv1 tripod|2@3075": {
-   "date": 1797984928720,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc g5 dmc|2@3076": {
-   "date": 1797985751510,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony vendo maquina|2@3075": {
-   "date": 1797985815210,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -13111,6 +13090,27 @@
   },
   "modele:panasonic s5iix lumix|3@3075": {
    "date": 1798157020349,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak mini millenium|4@3075": {
+   "date": 1798157779713,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d5200 f 1 8g|1@3075": {
+   "date": 1798158410065,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon g7 powershot|3@3075": {
+   "date": 1798158537138,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -24671,8 +24671,8 @@
    "vu": 1796484878401
   },
   "209541960": {
-   "n": 35,
-   "vu": 1798070835666
+   "n": 36,
+   "vu": 1798158157292
   },
   "209598723": {
    "n": 4,
@@ -30243,8 +30243,8 @@
    "vu": 1797943548552
   },
   "3141779185": {
-   "n": 173,
-   "vu": 1798157714459
+   "n": 175,
+   "vu": 1798158600166
   },
   "3141801005": {
    "n": 2,
@@ -35399,8 +35399,8 @@
    "vu": 1796730664705
   },
   "3225317304": {
-   "n": 48,
-   "vu": 1798157272871
+   "n": 49,
+   "vu": 1798157779015
   },
   "3225401673": {
    "n": 2,
@@ -35821,9 +35821,9 @@
  },
  "bilan": {
   "depuis": 1798155248958,
-  "passages": 39,
-  "nouvelles": 15,
-  "marque": 3,
+  "passages": 54,
+  "nouvelles": 23,
+  "marque": 4,
   "etat": 0,
   "prix": 1,
   "accessoire": 0,
@@ -35831,8 +35831,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 4,
-  "sansCote": 7,
+  "vendeurSpecialise": 8,
+  "sansCote": 10,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

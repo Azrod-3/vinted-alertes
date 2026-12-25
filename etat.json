@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11308877545",
-  "11308876835",
-  "11308876638",
-  "11308877001",
-  "11308876140",
-  "11308875409",
-  "11308874818",
-  "11308874839",
   "11308874219",
   "11308865749",
   "11308895341",
@@ -3999,7 +3991,15 @@
   "11312095089",
   "11312094185",
   "11312092476",
-  "11312098369"
+  "11312098369",
+  "11312104481",
+  "11312102000",
+  "11312106409",
+  "11312113040",
+  "11312115921",
+  "11312115865",
+  "11312114004",
+  "11312116400"
  ],
  "cotes": {
   "marque:fossil": {
@@ -11368,6 +11368,13 @@
   },
   "modele:longines conquest qwartz|3": {
    "date": 1798164363508,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:citizen h504 s088429 eco|1": {
+   "date": 1798164749262,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -43564,8 +43571,8 @@
    "vu": 1798022445514
   },
   "122922118": {
-   "n": 40,
-   "vu": 1798135460056
+   "n": 41,
+   "vu": 1798165260322
   },
   "122965718": {
    "n": 11,
@@ -94899,6 +94906,10 @@
    "n": 3,
    "vu": 1797994760002
   },
+  "3208165766": {
+   "n": 2,
+   "vu": 1798164876707
+  },
   "3208167645": {
    "n": 3,
    "vu": 1797973842470
@@ -103634,18 +103645,18 @@
  },
  "bilan": {
   "depuis": 1798163424305,
-  "passages": 30,
-  "nouvelles": 17,
-  "marque": 10,
+  "passages": 52,
+  "nouvelles": 25,
+  "marque": 16,
   "etat": 0,
-  "prix": 1,
+  "prix": 2,
   "accessoire": 0,
   "lot": 0,
   "fausse": 1,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 1,
-  "sansCote": 2,
+  "sansCote": 3,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,
@@ -106930,7 +106941,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11312011432-montre-homme-harley-davidson-by-bulova-acier-massif-tete-de-mort-willie-g-skull-76a11",
    "date": 1798161330445,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1798164961861
   },
   {
    "id": 11312015225,
@@ -106940,7 +106952,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11312015225-relogio-tissot-f1",
    "date": 1798161330565,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1798164962452
   },
   {
    "id": 11312065403,

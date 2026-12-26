@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11314553766",
-  "11314554537",
-  "11314553623",
-  "11314552667",
-  "11314551743",
-  "11314548748",
   "11314547920",
   "11314546385",
   "11314546096",
@@ -3999,7 +3993,13 @@
   "11317784868",
   "11317783835",
   "11317787800",
-  "11317796770"
+  "11317796770",
+  "11314556038",
+  "11314556079",
+  "11314554588",
+  "11316730165",
+  "11317818487",
+  "11316733817"
  ],
  "cotes": {
   "marque:fossil": {
@@ -11165,6 +11165,20 @@
   },
   "modele:movado tank manual|1": {
    "date": 1798258065479,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "marque:saint honore": {
+   "date": 1798259216773,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "marque"
+  },
+  "modele:saint honore nieuw|4": {
+   "date": 1798259217213,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -74453,8 +74467,8 @@
    "vu": 1798061114660
   },
   "3125763984": {
-   "n": 45,
-   "vu": 1798236734988
+   "n": 46,
+   "vu": 1798259344952
   },
   "3125766087": {
    "n": 5,
@@ -103395,18 +103409,18 @@
  },
  "bilan": {
   "depuis": 1798258406331,
-  "passages": 5,
-  "nouvelles": 1,
-  "marque": 1,
+  "passages": 27,
+  "nouvelles": 4,
+  "marque": 2,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
-  "fausse": 0,
+  "fausse": 1,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

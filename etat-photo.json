@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11307808164",
-  "11307806388",
-  "11307813344",
-  "11307813368",
-  "11307811682",
-  "11307822252",
-  "11307825468",
-  "11307827925",
-  "11307834337",
-  "11307836840",
   "11307839259",
   "11307840668",
   "11307850066",
@@ -3999,7 +3989,17 @@
   "11307783920",
   "11307782528",
   "11307788554",
-  "11317860055"
+  "11317860055",
+  "11307793806",
+  "11307792489",
+  "11307791216",
+  "11307789712",
+  "11307795525",
+  "11307802687",
+  "11307801264",
+  "11317889199",
+  "11317896154",
+  "11317900744"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4087,7 +4087,7 @@
    "niveau": "marque"
   },
   "marque:olympus@3076": {
-   "date": 1798156449274,
+   "date": 1798262298306,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12835,6 +12835,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon 70w camara|2@3076": {
+   "date": 1798262035230,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon m10 f 2|2@3075": {
+   "date": 1798262099037,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus is 100|2@3076": {
+   "date": 1798262299039,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -15093,6 +15114,10 @@
   "31165493": {
    "n": 2,
    "vu": 1795771702936
+  },
+  "31171283": {
+   "n": 2,
+   "vu": 1798262098209
   },
   "31185192": {
    "n": 2,
@@ -35520,19 +35545,19 @@
   }
  },
  "bilan": {
-  "depuis": 1798254623220,
-  "passages": 110,
-  "nouvelles": 10,
-  "marque": 3,
+  "depuis": 1798261844270,
+  "passages": 11,
+  "nouvelles": 3,
+  "marque": 0,
   "etat": 0,
-  "prix": 2,
+  "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 3,
-  "sansCote": 2,
+  "vendeurSpecialise": 0,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

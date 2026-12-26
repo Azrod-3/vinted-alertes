@@ -1,18 +1,5 @@
 {
  "vues": [
-  "11307096893",
-  "11307096123",
-  "11307104484",
-  "11307108194",
-  "11307119932",
-  "11307130338",
-  "11307130539",
-  "11307140258",
-  "11307136187",
-  "11307141998",
-  "11307153025",
-  "11307166709",
-  "11307170214",
   "11307174417",
   "11307177965",
   "11307188594",
@@ -3999,7 +3986,20 @@
   "11317125655",
   "11317140190",
   "11317135665",
-  "11317140507"
+  "11317140507",
+  "11317154506",
+  "11317155227",
+  "11317158913",
+  "11317165116",
+  "11317168848",
+  "11317167938",
+  "11317152344",
+  "11317162570",
+  "11317176066",
+  "11317180869",
+  "11317188550",
+  "11317186779",
+  "11317183590"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4372,13 +4372,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:canon 6d eos|3@3075": {
-   "date": 1798069949409,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:canon 650d eos|2@3075": {
    "date": 1798126634550,
@@ -4809,20 +4802,6 @@
   },
   "modele:olympus af 10 super|2@3076": {
    "date": 1798196638484,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak camara|3@3075": {
-   "date": 1798069948513,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon bgm e6 battery|3@3075": {
-   "date": 1798070076166,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -7454,7 +7433,7 @@
    "niveau": "modèle"
   },
   "marque:fujica@3076": {
-   "date": 1798136845368,
+   "date": 1798243041235,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12747,6 +12726,62 @@
   },
   "modele:canon r100 maquina|2@3075": {
    "date": 1798242597260,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm xt4 300|2@3075": {
+   "date": 1798242977398,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujica stx 1n camara|2@3076": {
+   "date": 1798243041834,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d5200 24 1mp|2@3075": {
+   "date": 1798243105423,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d3500 camara|2@3075": {
+   "date": 1798243106342,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:carl zeiss camara sony|3@3075": {
+   "date": 1798243107165,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon f55 analogica|2@3076": {
+   "date": 1798243297387,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "marque:fuji@3075": {
+   "date": 1798243361147,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "marque"
+  },
+  "modele:fuji j10|2@3075": {
+   "date": 1798243361741,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -19818,6 +19853,10 @@
    "n": 5,
    "vu": 1797275410456
   },
+  "79634569": {
+   "n": 2,
+   "vu": 1798243296623
+  },
   "79639687": {
    "n": 6,
    "vu": 1798045816518
@@ -26031,8 +26070,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 987,
-   "vu": 1798242723129
+   "n": 989,
+   "vu": 1798243487713
   },
   "254775519": {
    "n": 7,
@@ -27953,10 +27992,6 @@
   "291105797": {
    "n": 2,
    "vu": 1796845116322
-  },
-  "291128684": {
-   "n": 4,
-   "vu": 1795651139715
   },
   "291178141": {
    "n": 2,
@@ -35003,8 +35038,8 @@
    "vu": 1796730664705
   },
   "3225317304": {
-   "n": 54,
-   "vu": 1798241203209
+   "n": 55,
+   "vu": 1798243487713
   },
   "3225401673": {
    "n": 2,
@@ -35449,9 +35484,9 @@
  },
  "bilan": {
   "depuis": 1798238726579,
-  "passages": 63,
-  "nouvelles": 80,
-  "marque": 26,
+  "passages": 78,
+  "nouvelles": 93,
+  "marque": 29,
   "etat": 2,
   "prix": 2,
   "accessoire": 1,
@@ -35459,8 +35494,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 23,
-  "sansCote": 26,
+  "vendeurSpecialise": 25,
+  "sansCote": 34,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

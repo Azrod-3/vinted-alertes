@@ -1,23 +1,5 @@
 {
  "vues": [
-  "11309973738",
-  "11309964971",
-  "11309955801",
-  "11309954246",
-  "11309955076",
-  "11309948911",
-  "11309946733",
-  "11309945574",
-  "11309943997",
-  "11309939066",
-  "11309935846",
-  "11309927207",
-  "11309923299",
-  "11309909557",
-  "11309922629",
-  "11309900360",
-  "11309894614",
-  "11309886484",
   "11309884043",
   "11309881881",
   "11309880701",
@@ -3999,7 +3981,25 @@
   "11325186092",
   "11325974188",
   "11325986386",
-  "11326005095"
+  "11326005095",
+  "11309340616",
+  "11309322031",
+  "11309995124",
+  "11309988840",
+  "11309985847",
+  "11309980982",
+  "11309975477",
+  "11309975129",
+  "11326029382",
+  "11326022918",
+  "11326036174",
+  "11326058909",
+  "11326097585",
+  "11326054575",
+  "11326090864",
+  "11326111680",
+  "11326055541",
+  "11326126410"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4806,20 +4806,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:sony dsc w180 cyber|2@3075": {
-   "date": 1798153350754,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:yashica uguali|1@3076": {
-   "date": 1798153540294,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:kodak charmera millennium|4@3075": {
    "date": 1798154614612,
@@ -15943,6 +15929,48 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:fujifilm 60w zoom|3@3076": {
+   "date": 1798326102772,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon l31 camara|2@3075": {
+   "date": 1798326229562,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s700 camara|3@3075": {
+   "date": 1798326735238,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 220hs ixus|2@3075": {
+   "date": 1798326736040,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fuji fz 5 camara|2@3076": {
+   "date": 1798326736825,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon a35|2@3076": {
+   "date": 1798326863608,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -17243,8 +17271,8 @@
    "vu": 1797886384827
   },
   "22240742": {
-   "n": 176,
-   "vu": 1798323555237
+   "n": 177,
+   "vu": 1798326862860
   },
   "22285599": {
    "n": 2,
@@ -31718,10 +31746,6 @@
    "n": 2,
    "vu": 1797701550608
   },
-  "307195057": {
-   "n": 5,
-   "vu": 1795734354500
-  },
   "307230215": {
    "n": 15,
    "vu": 1797755762513
@@ -38829,18 +38853,18 @@
  },
  "bilan": {
   "depuis": 1798321290953,
-  "passages": 74,
-  "nouvelles": 135,
-  "marque": 31,
+  "passages": 89,
+  "nouvelles": 145,
+  "marque": 32,
   "etat": 6,
-  "prix": 5,
+  "prix": 6,
   "accessoire": 2,
   "lot": 1,
-  "fausse": 0,
+  "fausse": 1,
   "imitation": 0,
-  "pro": 5,
+  "pro": 6,
   "vendeurSpecialise": 16,
-  "sansCote": 104,
+  "sansCote": 110,
   "chere": 5,
   "description": 1,
   "scoreFaible": 0,
@@ -39968,7 +39992,8 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11325633076-voigtlander-vito-automatic-1-kamera-analogkamera-foto",
    "date": 1798322916290,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1798326545233
   },
   {
    "id": 11325981915,

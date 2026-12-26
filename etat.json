@@ -1,16 +1,5 @@
 {
  "vues": [
-  "11314312909",
-  "11314335315",
-  "11314312126",
-  "11314334867",
-  "11314334594",
-  "11314329926",
-  "11314329090",
-  "11314104474",
-  "11314295965",
-  "11314330700",
-  "11314276732",
   "11314323468",
   "11314328695",
   "11314314481",
@@ -3999,7 +3988,18 @@
   "11317332038",
   "11317338010",
   "11317347755",
-  "11317292571"
+  "11317292571",
+  "11317352242",
+  "11317360023",
+  "11317356980",
+  "11317365332",
+  "11317361264",
+  "11317367634",
+  "11317380506",
+  "11317380500",
+  "11317382899",
+  "11317393806",
+  "11317390084"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4645,13 +4645,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:breil tutti funzionanti|1": {
-   "date": 1798074166180,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:raymond weil parsifal|1": {
    "date": 1798077510082,
@@ -11151,6 +11144,20 @@
   },
   "modele:daniel wellington para classic|4": {
    "date": 1798246538588,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:festina relogio|3": {
+   "date": 1798247692196,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:citizen dress eco|4": {
+   "date": 1798247820927,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -43015,8 +43022,8 @@
    "vu": 1798138303059
   },
   "121759473": {
-   "n": 2,
-   "vu": 1798246153114
+   "n": 4,
+   "vu": 1798247820450
   },
   "121785520": {
    "n": 10,
@@ -51139,8 +51146,8 @@
    "vu": 1798223239153
   },
   "174379025": {
-   "n": 103,
-   "vu": 1798083472012
+   "n": 104,
+   "vu": 1798247563832
   },
   "174400524": {
    "n": 2,
@@ -54305,6 +54312,10 @@
   "194663512": {
    "n": 3,
    "vu": 1797229674458
+  },
+  "194682738": {
+   "n": 2,
+   "vu": 1798246924280
   },
   "194692710": {
    "n": 14,
@@ -62939,8 +62950,8 @@
    "vu": 1798010119497
   },
   "254725373": {
-   "n": 35,
-   "vu": 1798231774005
+   "n": 36,
+   "vu": 1798247051782
   },
   "254748555": {
    "n": 2,
@@ -103356,24 +103367,24 @@
   }
  },
  "bilan": {
-  "depuis": 1798243966466,
-  "passages": 68,
-  "nouvelles": 113,
-  "marque": 75,
-  "etat": 5,
-  "prix": 6,
-  "accessoire": 2,
+  "depuis": 1798247606386,
+  "passages": 5,
+  "nouvelles": 3,
+  "marque": 1,
+  "etat": 0,
+  "prix": 0,
+  "accessoire": 0,
   "lot": 0,
-  "fausse": 6,
+  "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 12,
-  "sansCote": 3,
-  "chere": 3,
+  "vendeurSpecialise": 0,
+  "sansCote": 2,
+  "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 1
+  "alertes": 0
  },
  "panne": null,
  "panneDebut": null,

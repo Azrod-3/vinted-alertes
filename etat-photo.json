@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11317168848",
-  "11317167938",
-  "11317152344",
-  "11317162570",
-  "11317176066",
-  "11317180869",
-  "11317188550",
-  "11317186779",
   "11317183590",
   "11317199956",
   "11317206980",
@@ -3999,7 +3991,15 @@
   "11321988180",
   "11321993823",
   "11321975153",
-  "11321973835"
+  "11321973835",
+  "11322021802",
+  "11322002746",
+  "11321997185",
+  "11322020079",
+  "11321952171",
+  "11322010088",
+  "11322008181",
+  "11322007648"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4795,27 +4795,6 @@
   },
   "modele:olympus mju zoom|1@3076": {
    "date": 1798277146845,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony w800 cybershot|3@3075": {
-   "date": 1798128428311,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon s2900 coolpix|3@3075": {
-   "date": 1798128555092,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm a330 y2k|1@3075": {
-   "date": 1798128555850,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -14665,6 +14644,34 @@
   },
   "modele:yashica moviola|2@3076": {
    "date": 1798301190705,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon b500 40x|4@3075": {
+   "date": 1798301320306,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus om 10 analogica|2@3076": {
+   "date": 1798301321331,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak anni|2@3076": {
+   "date": 1798301322346,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak brownie holiday|2@3076": {
+   "date": 1798301322811,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -29325,8 +29332,8 @@
    "vu": 1797015223830
   },
   "279855475": {
-   "n": 6,
-   "vu": 1798300535643
+   "n": 7,
+   "vu": 1798301319366
   },
   "279951286": {
    "n": 2,
@@ -32792,10 +32799,6 @@
    "n": 6,
    "vu": 1797117924654
   },
-  "3158430157": {
-   "n": 17,
-   "vu": 1795709285311
-  },
   "3158447869": {
    "n": 2,
    "vu": 1797401467214
@@ -33251,6 +33254,10 @@
   "3166286511": {
    "n": 3,
    "vu": 1797721817072
+  },
+  "3166319182": {
+   "n": 2,
+   "vu": 1798301319366
   },
   "3166326877": {
    "n": 2,
@@ -37527,9 +37534,9 @@
  },
  "bilan": {
   "depuis": 1798294281819,
-  "passages": 107,
-  "nouvelles": 406,
-  "marque": 126,
+  "passages": 110,
+  "nouvelles": 414,
+  "marque": 129,
   "etat": 4,
   "prix": 6,
   "accessoire": 1,
@@ -37537,8 +37544,8 @@
   "fausse": 2,
   "imitation": 0,
   "pro": 12,
-  "vendeurSpecialise": 46,
-  "sansCote": 198,
+  "vendeurSpecialise": 47,
+  "sansCote": 202,
   "chere": 5,
   "description": 2,
   "scoreFaible": 0,

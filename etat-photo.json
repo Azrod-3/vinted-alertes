@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11307586126",
-  "11307594522",
-  "11307601780",
-  "11307603620",
-  "11307615819",
-  "11307617547",
   "11307617288",
   "11307625321",
   "11307632591",
@@ -3999,7 +3993,13 @@
   "11317524888",
   "11317531035",
   "11317550849",
-  "11317560186"
+  "11317560186",
+  "11317569439",
+  "11317589801",
+  "11317597942",
+  "11317597170",
+  "11317606005",
+  "11317604756"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -8133,7 +8133,7 @@
    "niveau": "modèle"
   },
   "modele:sony 6700 alpha|2@3075": {
-   "date": 1798159547541,
+   "date": 1798252592331,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12838,6 +12838,20 @@
   },
   "modele:kodak 110 ektar|2@3076": {
    "date": 1798251007888,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony zv 1 mark|2@3075": {
+   "date": 1798252845800,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s510 y2k|1@3075": {
+   "date": 1798252972698,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -26122,8 +26136,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 1008,
-   "vu": 1798251956483
+   "n": 1010,
+   "vu": 1798252844995
   },
   "254775519": {
    "n": 7,
@@ -30454,8 +30468,8 @@
    "vu": 1797962822747
   },
   "3151781267": {
-   "n": 5,
-   "vu": 1798230002386
+   "n": 7,
+   "vu": 1798252971981
   },
   "3151814325": {
    "n": 2,
@@ -35532,18 +35546,18 @@
  },
  "bilan": {
   "depuis": 1798247396846,
-  "passages": 74,
-  "nouvelles": 22,
+  "passages": 89,
+  "nouvelles": 28,
   "marque": 6,
-  "etat": 3,
+  "etat": 4,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 7,
-  "sansCote": 6,
+  "vendeurSpecialise": 9,
+  "sansCote": 9,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

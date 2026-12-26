@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11307269891",
-  "11307279812",
-  "11307290015",
-  "11307304117",
-  "11307300127",
-  "11307310313",
-  "11307312605",
-  "11307320540",
-  "11307329769",
-  "11307339638",
   "11307359044",
   "11307363980",
   "11307368080",
@@ -3999,7 +3989,17 @@
   "11317234357",
   "11317235000",
   "11317241366",
-  "11317238328"
+  "11317238328",
+  "11317245469",
+  "11317257263",
+  "11317251399",
+  "11317262966",
+  "11317274303",
+  "11317276502",
+  "11317286117",
+  "11317282074",
+  "11317286639",
+  "11317285773"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4059,7 +4059,7 @@
    "niveau": "marque"
   },
   "marque:minolta@3076": {
-   "date": 1798156321791,
+   "date": 1798244690803,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4809,13 +4809,6 @@
   },
   "modele:lomography diana complet|2@3076": {
    "date": 1798214984636,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm a850 zilver|2@3075": {
-   "date": 1798072734930,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12800,6 +12793,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:minolta 300si dynax|1@3076": {
+   "date": 1798244691503,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dslr a200 alpha|1@3075": {
+   "date": 1798244880835,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon f 2 5 nera|1@3076": {
+   "date": 1798245322738,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -13920,8 +13934,8 @@
    "vu": 1795682428254
   },
   "20427460": {
-   "n": 102,
-   "vu": 1798244057402
+   "n": 104,
+   "vu": 1798245511350
   },
   "20439737": {
    "n": 2,
@@ -26084,8 +26098,8 @@
    "vu": 1796510868243
   },
   "254725373": {
-   "n": 992,
-   "vu": 1798244624844
+   "n": 994,
+   "vu": 1798245006713
   },
   "254775519": {
    "n": 7,
@@ -26306,10 +26320,6 @@
   "259343826": {
    "n": 5,
    "vu": 1797793517964
-  },
-  "259603673": {
-   "n": 2,
-   "vu": 1795653169262
   },
   "259642684": {
    "n": 4,
@@ -26854,6 +26864,10 @@
   "270126022": {
    "n": 2,
    "vu": 1796633553379
+  },
+  "270251307": {
+   "n": 2,
+   "vu": 1798244689881
   },
   "270503138": {
    "n": 2,
@@ -35498,18 +35512,18 @@
  },
  "bilan": {
   "depuis": 1798238726579,
-  "passages": 93,
-  "nouvelles": 106,
-  "marque": 30,
+  "passages": 108,
+  "nouvelles": 116,
+  "marque": 32,
   "etat": 2,
-  "prix": 3,
-  "accessoire": 1,
+  "prix": 4,
+  "accessoire": 2,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 1,
-  "vendeurSpecialise": 30,
-  "sansCote": 39,
+  "pro": 3,
+  "vendeurSpecialise": 31,
+  "sansCote": 42,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

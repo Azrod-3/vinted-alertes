@@ -1,6 +1,5 @@
 {
  "vues": [
-  "11336489353",
   "11336483609",
   "11336476819",
   "11336499123",
@@ -3999,7 +3998,8 @@
   "11353777009",
   "11353788897",
   "11353804949",
-  "11353820478"
+  "11353820478",
+  "11353877409"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -18270,6 +18270,13 @@
   },
   "modele:sony a7c|2@3075": {
    "date": 1798518114605,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus megapixel|3@3075": {
+   "date": 1798520274779,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -41532,8 +41539,8 @@
  },
  "bilan": {
   "depuis": 1798515014195,
-  "passages": 80,
-  "nouvelles": 10,
+  "passages": 95,
+  "nouvelles": 11,
   "marque": 2,
   "etat": 5,
   "prix": 0,
@@ -41543,7 +41550,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 1,
-  "sansCote": 2,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,23 +1,5 @@
 {
  "vues": [
-  "11347300740",
-  "11347299061",
-  "11347292361",
-  "11347275732",
-  "11346723833",
-  "11347292450",
-  "11347283105",
-  "11347265009",
-  "11347283800",
-  "11347250755",
-  "11347268370",
-  "11347264078",
-  "11347259036",
-  "11347257007",
-  "11347250514",
-  "11347228230",
-  "11346622779",
-  "11346546254",
   "11347232423",
   "11347245291",
   "11347197887",
@@ -3999,7 +3981,25 @@
   "11365611428",
   "11365597584",
   "11365637889",
-  "11365648979"
+  "11365648979",
+  "11365661507",
+  "11365673840",
+  "11365667565",
+  "11365674352",
+  "11365691812",
+  "11365689731",
+  "11365685456",
+  "11365695056",
+  "11365699500",
+  "11365702049",
+  "11365714726",
+  "11365728985",
+  "11365729914",
+  "11365708573",
+  "11365769137",
+  "11365760603",
+  "11365772678",
+  "11365756403"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5383,41 +5383,6 @@
   },
   "modele:canon 4000d eos|1@3075": {
    "date": 1798541029011,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 2000d camara|2@3075": {
-   "date": 1798414345653,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony a6700|3@3075": {
-   "date": 1798414472786,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon r50 bague|3@3075": {
-   "date": 1798414978182,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon l23 digitalkamera|2@3075": {
-   "date": 1798415107468,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon eos500n maquina|1@3076": {
-   "date": 1798415108319,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17238,6 +17203,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon m10 eos|2@3075": {
+   "date": 1798587367651,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak az528 camara|4@3075": {
+   "date": 1798587239964,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minolta 125 riva|2@3076": {
+   "date": 1798587240721,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak 155x instamatic|2@3076": {
+   "date": 1798587494666,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony zv1f|3@3075": {
+   "date": 1798588000672,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -18630,8 +18630,8 @@
    "vu": 1796732612742
   },
   "23120357": {
-   "n": 2,
-   "vu": 1796076330048
+   "n": 3,
+   "vu": 1798587747213
   },
   "23125217": {
    "n": 2,
@@ -25898,8 +25898,8 @@
    "vu": 1796586950580
   },
   "116201074": {
-   "n": 3,
-   "vu": 1798571592553
+   "n": 4,
+   "vu": 1798587239367
   },
   "116213845": {
    "n": 2,
@@ -25914,8 +25914,8 @@
    "vu": 1796071703568
   },
   "116489990": {
-   "n": 4,
-   "vu": 1798586731339
+   "n": 8,
+   "vu": 1798587999935
   },
   "116757037": {
    "n": 3,
@@ -32314,8 +32314,8 @@
    "vu": 1797896206002
   },
   "282232565": {
-   "n": 74,
-   "vu": 1798583274519
+   "n": 75,
+   "vu": 1798587873585
   },
   "282393599": {
    "n": 4,
@@ -38322,8 +38322,8 @@
    "vu": 1798192155635
   },
   "3205117872": {
-   "n": 118,
-   "vu": 1798585454242
+   "n": 119,
+   "vu": 1798587112878
   },
   "3205135346": {
    "n": 2,
@@ -39802,8 +39802,8 @@
    "vu": 1796730664705
   },
   "3225317304": {
-   "n": 61,
-   "vu": 1798495669037
+   "n": 63,
+   "vu": 1798587999934
   },
   "3225401673": {
    "n": 2,
@@ -40444,18 +40444,18 @@
  },
  "bilan": {
   "depuis": 1798584561576,
-  "passages": 39,
-  "nouvelles": 51,
-  "marque": 19,
+  "passages": 54,
+  "nouvelles": 69,
+  "marque": 24,
   "etat": 4,
   "prix": 1,
   "accessoire": 0,
-  "lot": 0,
+  "lot": 1,
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 5,
-  "sansCote": 20,
+  "vendeurSpecialise": 11,
+  "sansCote": 26,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

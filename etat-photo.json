@@ -1,18 +1,5 @@
 {
  "vues": [
-  "11347385796",
-  "11347365635",
-  "11347379386",
-  "11347371624",
-  "11347353088",
-  "11347346414",
-  "11347332777",
-  "11347309069",
-  "11347328502",
-  "11347322153",
-  "11347323903",
-  "11347312650",
-  "11347311686",
   "11347300740",
   "11347299061",
   "11347292361",
@@ -3999,7 +3986,20 @@
   "11365508857",
   "11365506262",
   "11365501872",
-  "11365521436"
+  "11365521436",
+  "11365539002",
+  "11365546325",
+  "11365534584",
+  "11365558009",
+  "11365565346",
+  "11365573496",
+  "11365565034",
+  "11365590491",
+  "11365592900",
+  "11365611428",
+  "11365597584",
+  "11365637889",
+  "11365648979"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4465,7 +4465,7 @@
    "niveau": "modèle"
   },
   "marque:chinon@3076": {
-   "date": 1798498350939,
+   "date": 1798586221947,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4641,13 +4641,6 @@
   },
   "modele:canon 105 prima|2@3076": {
    "date": 1798564207180,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon p7100 coolpix|2@3075": {
-   "date": 1798413455333,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5390,48 +5383,6 @@
   },
   "modele:canon 4000d eos|1@3075": {
    "date": 1798541029011,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax 140 iqzoom|2@3076": {
-   "date": 1798413328579,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax pelicule|1@3076": {
-   "date": 1798413456368,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon af 35mm|2@3076": {
-   "date": 1798413583317,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon av 1|1@3076": {
-   "date": 1798413962522,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony np bx1 akku|3@3075": {
-   "date": 1798414091379,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak fz55 pro|3@3075": {
-   "date": 1798414218557,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17259,6 +17210,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony a6000 alpha|1@3075": {
+   "date": 1798586221009,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc h50 een|2@3075": {
+   "date": 1798586476700,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon camara|1@3076": {
+   "date": 1798586604856,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fuji clear shot|2@3076": {
+   "date": 1798586732092,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -25934,6 +25913,10 @@
    "n": 5,
    "vu": 1796071703568
   },
+  "116489990": {
+   "n": 4,
+   "vu": 1798586731339
+  },
   "116757037": {
    "n": 3,
    "vu": 1796551116954
@@ -30859,8 +30842,8 @@
    "vu": 1798497453199
   },
   "254725373": {
-   "n": 1149,
-   "vu": 1798585199119
+   "n": 1150,
+   "vu": 1798586349649
   },
   "254775519": {
    "n": 7,
@@ -31699,8 +31682,12 @@
    "vu": 1797722389288
   },
   "270532107": {
-   "n": 66,
-   "vu": 1798562880956
+   "n": 67,
+   "vu": 1798586984756
+  },
+  "270536434": {
+   "n": 2,
+   "vu": 1798586220191
   },
   "270572555": {
    "n": 10,
@@ -35311,8 +35298,8 @@
    "vu": 1796559075102
   },
   "3153149450": {
-   "n": 110,
-   "vu": 1798562880956
+   "n": 111,
+   "vu": 1798586475877
   },
   "3153166877": {
    "n": 9,
@@ -37871,8 +37858,8 @@
    "vu": 1796901202878
   },
   "3197839101": {
-   "n": 2,
-   "vu": 1798585834846
+   "n": 5,
+   "vu": 1798586984756
   },
   "3197842190": {
    "n": 2,
@@ -40449,22 +40436,26 @@
   "3233789993": {
    "n": 2,
    "vu": 1798550073485
+  },
+  "3234003451": {
+   "n": 2,
+   "vu": 1798586220191
   }
  },
  "bilan": {
   "depuis": 1798584561576,
-  "passages": 24,
-  "nouvelles": 38,
-  "marque": 15,
-  "etat": 2,
+  "passages": 39,
+  "nouvelles": 51,
+  "marque": 19,
+  "etat": 4,
   "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 3,
-  "sansCote": 15,
+  "vendeurSpecialise": 5,
+  "sansCote": 20,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

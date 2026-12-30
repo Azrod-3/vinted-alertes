@@ -1,18 +1,5 @@
 {
  "vues": [
-  "11344456926",
-  "11346634488",
-  "11344614388",
-  "11346632839",
-  "11346578678",
-  "11346608170",
-  "11346615254",
-  "11346336121",
-  "11346456727",
-  "11346598408",
-  "11346422514",
-  "11346553497",
-  "11346414527",
   "11346590099",
   "11346594415",
   "11346562721",
@@ -3999,7 +3986,20 @@
   "11367726645",
   "11367734085",
   "11361670483",
-  "11367734757"
+  "11367734757",
+  "11367738989",
+  "11367738953",
+  "11367741238",
+  "11367751071",
+  "11361699842",
+  "11367742881",
+  "11367752523",
+  "11367752156",
+  "11367765973",
+  "11367771737",
+  "11367772262",
+  "11367776286",
+  "11367775817"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4387,15 +4387,8 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:polaroid ie090 18mp|1@3075": {
-   "date": 1798441166064,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:canon 4000d eos|2@3075": {
-   "date": 1798490543684,
+   "date": 1798613779754,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5401,27 +5394,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:minolta gx 2 vectis|2@3076": {
-   "date": 1798440976275,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak fz45 camara|3@3075": {
-   "date": 1798441293427,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:yashica 108 multiprogram|2@3076": {
-   "date": 1798441611546,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:sony 3103 alpha|3@3075": {
    "date": 1798442308509,
@@ -17315,6 +17287,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:rollei 6000 powerflex|1@3075": {
+   "date": 1798613651655,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm z35 camara|1@3075": {
+   "date": 1798613906396,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:zeiss 6000 sony|2@3075": {
+   "date": 1798613907252,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minolta 500si 3500xi|1@3076": {
+   "date": 1798614033941,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus s 2 trip|3@3076": {
+   "date": 1798614538822,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20643,8 +20650,8 @@
    "vu": 1798396520477
   },
   "42137300": {
-   "n": 196,
-   "vu": 1798613271068
+   "n": 198,
+   "vu": 1798614286321
   },
   "42138668": {
    "n": 2,
@@ -38107,8 +38114,8 @@
    "vu": 1798134937079
   },
   "3200420330": {
-   "n": 4,
-   "vu": 1798265391070
+   "n": 5,
+   "vu": 1798614033182
   },
   "3200455584": {
    "n": 3,
@@ -40521,20 +40528,20 @@
  },
  "bilan": {
   "depuis": 1798608468127,
-  "passages": 81,
-  "nouvelles": 36,
-  "marque": 11,
-  "etat": 0,
+  "passages": 96,
+  "nouvelles": 49,
+  "marque": 15,
+  "etat": 1,
   "prix": 3,
   "accessoire": 2,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 6,
-  "vendeurSpecialise": 7,
-  "sansCote": 6,
+  "vendeurSpecialise": 8,
+  "sansCote": 12,
   "chere": 0,
-  "description": 0,
+  "description": 1,
   "scoreFaible": 0,
   "blocages": 0,
   "alertes": 1
@@ -40542,17 +40549,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11300977733,
-   "titre": "Voigtländer Vito CLR analoge Kamera mit Color-Skopar 2.8/50",
-   "prix": 40,
-   "cote": null,
-   "score": 22,
-   "lien": "https://www.vinted.fr/items/11300977733-voigtlander-vito-clr-analoge-kamera-mit-color-skopar-2850",
-   "date": 1798009070283,
-   "statut": "en vente",
-   "verifieA": 1798012684931
-  },
   {
    "id": 11302015268,
    "titre": "Cámara analógica Mamiya ZE-2 Quartz",
@@ -41837,7 +41833,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11367606177-rollei-sportsline-90-digitalkamera-unterwasserkamera-91-mp-mit-tasche-und-speicherkartr",
    "date": 1798610615031,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1798614223382
   }
  ],
  "dernierRecap": "2026-12-29"

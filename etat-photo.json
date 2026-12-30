@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11346080838",
-  "11347791948",
-  "11347757633",
-  "11347759290",
-  "11347759507",
-  "11347755895",
-  "11347754508",
-  "11347750672",
   "11347735030",
   "11347737490",
   "11347724219",
@@ -3999,7 +3991,15 @@
   "11366282822",
   "11366276343",
   "11366291673",
-  "11366265335"
+  "11366265335",
+  "11366300730",
+  "11366305271",
+  "11366317569",
+  "11366359165",
+  "11366350658",
+  "11366371984",
+  "11366383666",
+  "11366380014"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -17371,6 +17371,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony rx100vii cyber|2@3075": {
+   "date": 1798592838518,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon r5 eos|2@3075": {
+   "date": 1798593471175,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20695,8 +20709,8 @@
    "vu": 1798396520477
   },
   "42137300": {
-   "n": 168,
-   "vu": 1798592581372
+   "n": 171,
+   "vu": 1798593597595
   },
   "42138668": {
    "n": 2,
@@ -26675,8 +26689,8 @@
    "vu": 1796031072496
   },
   "133741471": {
-   "n": 9,
-   "vu": 1798579046238
+   "n": 11,
+   "vu": 1798593344242
   },
   "133769125": {
    "n": 2,
@@ -40565,18 +40579,18 @@
  },
  "bilan": {
   "depuis": 1798591820546,
-  "passages": 15,
-  "nouvelles": 11,
-  "marque": 3,
-  "etat": 2,
+  "passages": 30,
+  "nouvelles": 19,
+  "marque": 4,
+  "etat": 5,
   "prix": 0,
   "accessoire": 1,
   "lot": 0,
   "fausse": 1,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 0,
-  "sansCote": 3,
+  "vendeurSpecialise": 2,
+  "sansCote": 5,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
@@ -41837,7 +41851,8 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11366002386-appareil-photo-argentique-zeiss-ikon-voigtlander",
    "date": 1798590043347,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1798593661325
   },
   {
    "id": 11366276343,

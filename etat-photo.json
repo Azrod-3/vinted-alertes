@@ -1,12 +1,5 @@
 {
  "vues": [
-  "11347080764",
-  "11347002368",
-  "11345632116",
-  "11347075951",
-  "11346905203",
-  "11347075312",
-  "11347070306",
   "11346855590",
   "11347061020",
   "11347052503",
@@ -3999,7 +3992,14 @@
   "11367458597",
   "11367507549",
   "11367503708",
-  "11367510345"
+  "11367510345",
+  "11367573549",
+  "11367579735",
+  "11367587023",
+  "11367591709",
+  "11367596657",
+  "11367606177",
+  "11367606042"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -17322,6 +17322,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:rollei sportsline digitalkamera|2@3075": {
+   "date": 1798610614345,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic tz10 lumix|2@3075": {
+   "date": 1798610741602,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20650,8 +20664,8 @@
    "vu": 1798396520477
   },
   "42137300": {
-   "n": 190,
-   "vu": 1798607203681
+   "n": 191,
+   "vu": 1798610487502
   },
   "42138668": {
    "n": 2,
@@ -21428,6 +21442,10 @@
   "48915454": {
    "n": 13,
    "vu": 1797974576969
+  },
+  "48917045": {
+   "n": 2,
+   "vu": 1798610361577
   },
   "48917669": {
    "n": 2,
@@ -40520,23 +40538,23 @@
  },
  "bilan": {
   "depuis": 1798608468127,
-  "passages": 21,
-  "nouvelles": 0,
-  "marque": 0,
+  "passages": 36,
+  "nouvelles": 7,
+  "marque": 3,
   "etat": 0,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "vendeurSpecialise": 1,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -41825,6 +41843,16 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11367510345-appareil-photo-voigtlander",
    "date": 1798608468126,
+   "statut": null
+  },
+  {
+   "id": 11367606177,
+   "titre": "Rollei Sportsline 90 - Digitalkamera/ Unterwasserkamera - 9,1 MP - mit Tasche un",
+   "prix": 29,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11367606177-rollei-sportsline-90-digitalkamera-unterwasserkamera-91-mp-mit-tasche-und-speicherkartr",
+   "date": 1798610615031,
    "statut": null
   }
  ],

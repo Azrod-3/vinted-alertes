@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11359612748",
-  "11359613330",
-  "11359612693",
-  "11359612008",
-  "11359609599",
-  "11359609588",
-  "11359608450",
-  "11359609036",
   "11359484098",
   "11359605117",
   "11359603490",
@@ -3999,7 +3991,15 @@
   "11367444402",
   "11367443471",
   "11367442467",
-  "11367439712"
+  "11367439712",
+  "11367451100",
+  "11367448223",
+  "11367454300",
+  "11367452465",
+  "11367461718",
+  "11367475072",
+  "11367472001",
+  "11365620841"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4521,7 +4521,7 @@
    "niveau": "marque"
   },
   "marque:squale": {
-   "date": 1798497532882,
+   "date": 1798607372832,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12845,6 +12845,20 @@
   },
   "modele:christopher ward the twelve|2": {
    "date": 1798604286435,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:citizen chronograph|1": {
+   "date": 1798607243481,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:squale 1545 black|2": {
+   "date": 1798607373323,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -91065,8 +91079,8 @@
    "vu": 1797704117923
   },
   "3183674306": {
-   "n": 14,
-   "vu": 1798606984737
+   "n": 17,
+   "vu": 1798607242805
   },
   "3183726157": {
    "n": 2,
@@ -107567,9 +107581,9 @@
  },
  "bilan": {
   "depuis": 1798605699211,
-  "passages": 30,
-  "nouvelles": 24,
-  "marque": 23,
+  "passages": 51,
+  "nouvelles": 32,
+  "marque": 29,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -107578,8 +107592,8 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 1,
-  "sansCote": 0,
-  "chere": 0,
+  "sansCote": 1,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

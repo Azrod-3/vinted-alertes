@@ -1,16 +1,5 @@
 {
  "vues": [
-  "11345736917",
-  "11346792886",
-  "11346732841",
-  "11346888416",
-  "11346457137",
-  "11346861629",
-  "11347886067",
-  "11347878439",
-  "11347879482",
-  "11347832933",
-  "11347809541",
   "11346080838",
   "11347791948",
   "11347757633",
@@ -3999,7 +3988,18 @@
   "11366165676",
   "11366173939",
   "11366180676",
-  "11366198797"
+  "11366198797",
+  "11366216667",
+  "11366215195",
+  "11366228708",
+  "11366228071",
+  "11366255226",
+  "11366249169",
+  "11366251412",
+  "11366282822",
+  "11366276343",
+  "11366291673",
+  "11366265335"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5418,13 +5418,6 @@
   },
   "modele:canon 500d micro|2@3075": {
    "date": 1798429199395,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak fz55 5x|3@3075": {
-   "date": 1798419037565,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17357,6 +17350,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony a7 ilce 7m2|1@3075": {
+   "date": 1798592075852,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:voigtlander vf135 retro|1@3076": {
+   "date": 1798592582026,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon 70w camara|2@3076": {
+   "date": 1798592709913,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20681,8 +20695,8 @@
    "vu": 1798396520477
   },
   "42137300": {
-   "n": 165,
-   "vu": 1798591694365
+   "n": 168,
+   "vu": 1798592581372
   },
   "42138668": {
    "n": 2,
@@ -23461,8 +23475,8 @@
    "vu": 1797949201100
   },
   "66997449": {
-   "n": 5,
-   "vu": 1798399350206
+   "n": 6,
+   "vu": 1798592709035
   },
   "67056261": {
    "n": 7,
@@ -25464,10 +25478,6 @@
    "n": 2,
    "vu": 1796424243915
   },
-  "100352095": {
-   "n": 5,
-   "vu": 1796000011069
-  },
   "100424868": {
    "n": 7,
    "vu": 1797168500323
@@ -27405,8 +27415,8 @@
    "vu": 1797970739526
   },
   "155450003": {
-   "n": 3,
-   "vu": 1798591313374
+   "n": 4,
+   "vu": 1798592328703
   },
   "155459418": {
    "n": 2,
@@ -40555,23 +40565,23 @@
  },
  "bilan": {
   "depuis": 1798591820546,
-  "passages": 0,
-  "nouvelles": 0,
-  "marque": 0,
-  "etat": 0,
+  "passages": 15,
+  "nouvelles": 11,
+  "marque": 3,
+  "etat": 2,
   "prix": 0,
-  "accessoire": 0,
+  "accessoire": 1,
   "lot": 0,
-  "fausse": 0,
+  "fausse": 1,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -41827,6 +41837,16 @@
    "score": 22,
    "lien": "https://www.vinted.fr/items/11366002386-appareil-photo-argentique-zeiss-ikon-voigtlander",
    "date": 1798590043347,
+   "statut": null
+  },
+  {
+   "id": 11366276343,
+   "titre": "Voigtländer VF135 Retro Filmkamera",
+   "prix": 60,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11366276343-voigtlander-vf135-retro-filmkamera",
+   "date": 1798592582977,
    "statut": null
   }
  ],

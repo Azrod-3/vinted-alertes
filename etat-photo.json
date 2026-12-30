@@ -1,22 +1,5 @@
 {
  "vues": [
-  "11347133497",
-  "11346918879",
-  "11347124808",
-  "11347117069",
-  "11347114346",
-  "11346159054",
-  "11347059567",
-  "11347084869",
-  "11347070693",
-  "11346777282",
-  "11347062288",
-  "11346903369",
-  "11347060687",
-  "11346842294",
-  "11347055498",
-  "11346790488",
-  "11347057855",
   "11347025248",
   "11346890937",
   "11347001998",
@@ -3999,7 +3982,24 @@
   "11365858013",
   "11365857098",
   "11365877292",
-  "11365872221"
+  "11365872221",
+  "11365883082",
+  "11365904609",
+  "11365901458",
+  "11365897623",
+  "11365915937",
+  "11365939679",
+  "11365935611",
+  "11365928632",
+  "11365953145",
+  "11365951295",
+  "11365938944",
+  "11365967503",
+  "11365964207",
+  "11365987102",
+  "11365989348",
+  "11365985959",
+  "11365905533"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4024,7 +4024,7 @@
    "niveau": "marque"
   },
   "marque:panasonic@3075": {
-   "date": 1798497964912,
+   "date": 1798589402640,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4038,7 +4038,7 @@
    "niveau": "marque"
   },
   "marque:fujifilm@3075": {
-   "date": 1798498347694,
+   "date": 1798589532203,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4808,7 +4808,7 @@
    "niveau": "modèle"
   },
   "modele:canon ae 1|2@3076": {
-   "date": 1798448453840,
+   "date": 1798589659996,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5123,7 +5123,7 @@
    "niveau": "modèle"
   },
   "modele:nikon camara|2@3075": {
-   "date": 1798495929367,
+   "date": 1798589913503,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5390,20 +5390,6 @@
   },
   "modele:canon 1300d eos|3@3075": {
    "date": 1798533870260,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:konica 110 super|1@3076": {
-   "date": 1798416375588,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony 350 ef 500|2@3075": {
-   "date": 1798417010007,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -17259,6 +17245,48 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon eos750d|2@3075": {
+   "date": 1798589148281,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d300s ensemble|2@3075": {
+   "date": 1798589149057,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic s9 lumix|2@3075": {
+   "date": 1798589403404,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a9 ilce 9|2@3075": {
+   "date": 1798589404154,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon w300 coolpix|1@3075": {
+   "date": 1798589531237,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm hs20 finepix|2@3075": {
+   "date": 1798589532847,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -25291,8 +25319,8 @@
    "vu": 1797265513804
   },
   "98767955": {
-   "n": 24,
-   "vu": 1797544775751
+   "n": 25,
+   "vu": 1798589659088
   },
   "98847570": {
    "n": 2,
@@ -30863,8 +30891,8 @@
    "vu": 1798497453199
   },
   "254725373": {
-   "n": 1150,
-   "vu": 1798586349649
+   "n": 1151,
+   "vu": 1798589275245
   },
   "254775519": {
    "n": 7,
@@ -33083,8 +33111,8 @@
    "vu": 1796634389129
   },
   "295555331": {
-   "n": 11,
-   "vu": 1798393623075
+   "n": 13,
+   "vu": 1798589912594
   },
   "295623772": {
    "n": 5,
@@ -40449,9 +40477,9 @@
  },
  "bilan": {
   "depuis": 1798584561576,
-  "passages": 69,
-  "nouvelles": 86,
-  "marque": 29,
+  "passages": 84,
+  "nouvelles": 103,
+  "marque": 32,
   "etat": 4,
   "prix": 1,
   "accessoire": 0,
@@ -40459,9 +40487,9 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 14,
-  "sansCote": 35,
-  "chere": 0,
+  "vendeurSpecialise": 18,
+  "sansCote": 44,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

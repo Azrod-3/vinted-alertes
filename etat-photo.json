@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11347297449",
-  "11347273053",
-  "11347268503",
   "11347259285",
   "11347269092",
   "11347241562",
@@ -3999,7 +3996,10 @@
   "11366853544",
   "11366872916",
   "11366934480",
-  "11367017586"
+  "11367017586",
+  "11367191376",
+  "11367190271",
+  "11367212405"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -17308,6 +17308,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon d3200 f 1 3 5 6gii|2@3075": {
+   "date": 1798602645674,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20632,8 +20639,8 @@
    "vu": 1798396520477
   },
   "42137300": {
-   "n": 184,
-   "vu": 1798601252233
+   "n": 186,
+   "vu": 1798603023354
   },
   "42138668": {
    "n": 2,
@@ -40502,10 +40509,10 @@
  },
  "bilan": {
   "depuis": 1798601252938,
-  "passages": 15,
-  "nouvelles": 0,
+  "passages": 30,
+  "nouvelles": 3,
   "marque": 0,
-  "etat": 0,
+  "etat": 2,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
@@ -40513,7 +40520,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

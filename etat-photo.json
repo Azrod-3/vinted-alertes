@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11347012252",
-  "11346982709",
-  "11347000179",
-  "11345118940",
-  "11346958068",
-  "11346886079",
-  "11346845613",
-  "11346702506",
-  "11346827258",
-  "11346822341",
   "11346786695",
   "11346760403",
   "11346749660",
@@ -3999,7 +3989,17 @@
   "11367633128",
   "11367633862",
   "11367639791",
-  "11367651261"
+  "11367651261",
+  "11367655780",
+  "11367654582",
+  "11367668670",
+  "11367673716",
+  "11367682627",
+  "11367682172",
+  "11367691209",
+  "11367688361",
+  "11367687755",
+  "11367696129"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5401,48 +5401,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:om system om 5 only|1@3075": {
-   "date": 1798439008472,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc fz20 bridge|3@3075": {
-   "date": 1798439009366,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony f4 5 6 3 teleobjetivo|2@3076": {
-   "date": 1798439073858,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon digitalkamera|1@3075": {
-   "date": 1798439137692,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus subacquea|1@3075": {
-   "date": 1798439264926,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:rollei completo rolleiflash|2@3076": {
-   "date": 1798439581411,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:panasonic dmc tz40 lumix|2@3075": {
    "date": 1798440786413,
@@ -17336,6 +17294,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:fujifilm retro tbe|2@3075": {
+   "date": 1798612134165,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dmc gx80 lumix|2@3075": {
+   "date": 1798612386843,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:ricoh singlex tls|1@3076": {
+   "date": 1798612513451,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20664,8 +20643,8 @@
    "vu": 1798396520477
   },
   "42137300": {
-   "n": 192,
-   "vu": 1798611626659
+   "n": 195,
+   "vu": 1798612639272
   },
   "42138668": {
    "n": 2,
@@ -30352,8 +30331,8 @@
    "vu": 1797954215204
   },
   "246009942": {
-   "n": 22,
-   "vu": 1798491053667
+   "n": 23,
+   "vu": 1798611754452
   },
   "246049307": {
    "n": 9,
@@ -40542,18 +40521,18 @@
  },
  "bilan": {
   "depuis": 1798608468127,
-  "passages": 51,
-  "nouvelles": 14,
-  "marque": 7,
+  "passages": 66,
+  "nouvelles": 24,
+  "marque": 9,
   "etat": 0,
   "prix": 1,
-  "accessoire": 0,
+  "accessoire": 2,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 3,
-  "sansCote": 2,
+  "vendeurSpecialise": 6,
+  "sansCote": 5,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
@@ -41847,7 +41826,8 @@
    "score": 20,
    "lien": "https://www.vinted.fr/items/11367510345-appareil-photo-voigtlander",
    "date": 1798608468126,
-   "statut": null
+   "statut": "en vente",
+   "verifieA": 1798612070539
   },
   {
    "id": 11367606177,

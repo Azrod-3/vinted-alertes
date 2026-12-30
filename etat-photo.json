@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11346590099",
-  "11346594415",
-  "11346562721",
-  "11346531996",
-  "11346539645",
-  "11346524931",
-  "11346521735",
-  "11346489787",
-  "11346130933",
-  "11346460826",
-  "11346449049",
-  "11346444752",
   "11346435133",
   "11346432304",
   "11346202774",
@@ -3999,7 +3987,19 @@
   "11367771737",
   "11367772262",
   "11367776286",
-  "11367775817"
+  "11367775817",
+  "11367786391",
+  "11367786406",
+  "11367783455",
+  "11367781238",
+  "11367788496",
+  "11367796541",
+  "11367793353",
+  "11367796725",
+  "11367815272",
+  "11367811768",
+  "11367822872",
+  "11367821475"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5394,13 +5394,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:sony 3103 alpha|3@3075": {
-   "date": 1798442308509,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:lumix s5iix|2@3075": {
    "date": 1798447218472,
@@ -17322,6 +17315,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:olympus y2k c 730|2@3075": {
+   "date": 1798614667228,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon zoom analogkamera|2@3076": {
+   "date": 1798614920074,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujica st 705 rullino|1@3076": {
+   "date": 1798615298485,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:ricoh r6 camara|2@3075": {
+   "date": 1798615425076,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20650,8 +20671,8 @@
    "vu": 1798396520477
   },
   "42137300": {
-   "n": 198,
-   "vu": 1798614286321
+   "n": 200,
+   "vu": 1798614919383
   },
   "42138668": {
    "n": 2,
@@ -27526,8 +27547,8 @@
    "vu": 1796028637066
   },
   "160004284": {
-   "n": 3,
-   "vu": 1798562880958
+   "n": 4,
+   "vu": 1798615297933
   },
   "160105441": {
    "n": 8,
@@ -35794,8 +35815,8 @@
    "vu": 1796562020451
   },
   "3159863001": {
-   "n": 24,
-   "vu": 1798480680674
+   "n": 26,
+   "vu": 1798615297933
   },
   "3159882298": {
    "n": 3,
@@ -40528,18 +40549,18 @@
  },
  "bilan": {
   "depuis": 1798608468127,
-  "passages": 96,
-  "nouvelles": 49,
-  "marque": 15,
+  "passages": 111,
+  "nouvelles": 61,
+  "marque": 17,
   "etat": 1,
   "prix": 3,
-  "accessoire": 2,
+  "accessoire": 3,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 6,
-  "vendeurSpecialise": 8,
-  "sansCote": 12,
+  "vendeurSpecialise": 12,
+  "sansCote": 17,
   "chere": 0,
   "description": 1,
   "scoreFaible": 0,

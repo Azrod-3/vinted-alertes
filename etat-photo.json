@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11347234492",
-  "11347223281",
-  "11347201603",
   "11347196612",
   "11347174271",
   "11347149355",
@@ -3999,7 +3996,10 @@
   "11367212405",
   "11367262575",
   "11367263030",
-  "11367263206"
+  "11367263206",
+  "11367353859",
+  "11367368634",
+  "11367372702"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -17315,6 +17315,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon g7x powershot|3@3075": {
+   "date": 1798605559668,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:rollei a26 retro|1@3076": {
+   "date": 1798605686254,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20639,8 +20653,8 @@
    "vu": 1798396520477
   },
   "42137300": {
-   "n": 186,
-   "vu": 1798603023354
+   "n": 187,
+   "vu": 1798605305147
   },
   "42138668": {
    "n": 2,
@@ -40509,10 +40523,10 @@
  },
  "bilan": {
   "depuis": 1798601252938,
-  "passages": 60,
-  "nouvelles": 6,
+  "passages": 75,
+  "nouvelles": 9,
   "marque": 2,
-  "etat": 2,
+  "etat": 3,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
@@ -40520,12 +40534,12 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
+  "sansCote": 2,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
@@ -41794,6 +41808,16 @@
    "date": 1798592582977,
    "statut": "en vente",
    "verifieA": 1798596226490
+  },
+  {
+   "id": 11367372702,
+   "titre": "Vintage Rollei A26 Kamera – Retro Fotoapparat – Sammlerstück",
+   "prix": 35,
+   "cote": null,
+   "score": 20,
+   "lien": "https://www.vinted.fr/items/11367372702-vintage-rollei-a26-kamera-retro-fotoapparat-sammlerstuck",
+   "date": 1798605687467,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-29"

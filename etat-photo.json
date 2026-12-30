@@ -1,12 +1,5 @@
 {
  "vues": [
-  "11347025248",
-  "11346890937",
-  "11347001998",
-  "11344420069",
-  "11347000863",
-  "11346993372",
-  "11346978242",
   "11347003049",
   "11347004662",
   "11346816453",
@@ -3999,7 +3992,14 @@
   "11365987102",
   "11365989348",
   "11365985959",
-  "11365905533"
+  "11365905533",
+  "11366002386",
+  "11366038643",
+  "11366030643",
+  "11366072694",
+  "11366070868",
+  "11366070067",
+  "11366084735"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -17287,6 +17287,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:voigtlander zeiss ikon|2@3076": {
+   "date": 1798590042566,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 200 eos|3@3075": {
+   "date": 1798590296903,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak 1934 1941 camara|1@3076": {
+   "date": 1798590676321,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak 1a camara|1@3076": {
+   "date": 1798590803199,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -27979,8 +28007,8 @@
    "vu": 1797061847777
   },
   "172894902": {
-   "n": 4,
-   "vu": 1798575319309
+   "n": 5,
+   "vu": 1798590296016
   },
   "172970876": {
    "n": 33,
@@ -39071,8 +39099,8 @@
    "vu": 1798100090015
   },
   "3215256515": {
-   "n": 4,
-   "vu": 1798241267173
+   "n": 6,
+   "vu": 1798590802433
   },
   "3215286003": {
    "n": 2,
@@ -40477,23 +40505,23 @@
  },
  "bilan": {
   "depuis": 1798584561576,
-  "passages": 84,
-  "nouvelles": 103,
-  "marque": 32,
+  "passages": 99,
+  "nouvelles": 110,
+  "marque": 34,
   "etat": 4,
   "prix": 1,
   "accessoire": 0,
-  "lot": 1,
+  "lot": 2,
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
   "vendeurSpecialise": 18,
-  "sansCote": 44,
+  "sansCote": 47,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 1
+  "alertes": 2
  },
  "panne": null,
  "panneDebut": null,
@@ -41740,6 +41768,16 @@
    "date": 1798585200789,
    "statut": "en vente",
    "verifieA": 1798588829441
+  },
+  {
+   "id": 11366002386,
+   "titre": "Appareil photo argentique Zeiss Ikon Voigtlander",
+   "prix": 40,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11366002386-appareil-photo-argentique-zeiss-ikon-voigtlander",
+   "date": 1798590043347,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-29"

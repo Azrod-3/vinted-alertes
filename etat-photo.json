@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11347149355",
-  "11347147773",
-  "11347134435",
-  "11347107725",
   "11347089897",
   "11345383797",
   "11347087398",
@@ -3999,7 +3995,11 @@
   "11367368634",
   "11367372702",
   "11367409501",
-  "11367435227"
+  "11367435227",
+  "11367445752",
+  "11367451204",
+  "11367451299",
+  "11367458597"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -17329,6 +17329,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:kodak fz45 pixpro|3@3075": {
+   "date": 1798607077671,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus professionnel|2@3075": {
+   "date": 1798607330439,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20653,8 +20667,8 @@
    "vu": 1798396520477
   },
   "42137300": {
-   "n": 189,
-   "vu": 1798606823420
+   "n": 190,
+   "vu": 1798607203681
   },
   "42138668": {
    "n": 2,
@@ -40523,9 +40537,9 @@
  },
  "bilan": {
   "depuis": 1798601252938,
-  "passages": 90,
-  "nouvelles": 11,
-  "marque": 2,
+  "passages": 105,
+  "nouvelles": 15,
+  "marque": 3,
   "etat": 4,
   "prix": 0,
   "accessoire": 0,
@@ -40533,8 +40547,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 1,
-  "sansCote": 2,
+  "vendeurSpecialise": 2,
+  "sansCote": 4,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

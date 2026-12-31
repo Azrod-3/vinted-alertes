@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11361467710",
-  "11361470286",
   "11361463569",
   "10939006579",
   "11361453931",
@@ -3999,7 +3997,9 @@
   "11380300987",
   "11380359164",
   "11380373430",
-  "11380383596"
+  "11380383596",
+  "11380433167",
+  "11380441505"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5306,13 +5306,6 @@
   },
   "modele:canon 155 ixus|2@3075": {
    "date": 1798632787606,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus megapixel|3@3075": {
-   "date": 1798520274779,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18242,6 +18235,13 @@
   },
   "modele:canon 930is ixus|2@3075": {
    "date": 1798692665499,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:lumix dmc fs5 dmc|2@3075": {
+   "date": 1798693930075,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -41584,8 +41584,8 @@
  },
  "bilan": {
   "depuis": 1798689185719,
-  "passages": 60,
-  "nouvelles": 6,
+  "passages": 75,
+  "nouvelles": 8,
   "marque": 1,
   "etat": 0,
   "prix": 0,
@@ -41595,7 +41595,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 5,
+  "sansCote": 7,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

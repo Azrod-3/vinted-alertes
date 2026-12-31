@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11361418014",
-  "11361415915",
-  "11361441726",
-  "11361280938",
-  "11361423956",
-  "11361479246",
   "11361460158",
   "11361455783",
   "11361451474",
@@ -3999,7 +3993,13 @@
   "11379901666",
   "11379933208",
   "11379963893",
-  "11379958605"
+  "11379958605",
+  "11379976880",
+  "11379997078",
+  "11380015699",
+  "11380026263",
+  "11380028736",
+  "11380049632"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4052,7 +4052,7 @@
    "niveau": "marque"
   },
   "marque:canon@3076": {
-   "date": 1798580844668,
+   "date": 1798687063867,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18225,6 +18225,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon ixy aps|2@3076": {
+   "date": 1798687064500,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -31845,8 +31852,8 @@
    "vu": 1798497453199
   },
   "254725373": {
-   "n": 1281,
-   "vu": 1798686178019
+   "n": 1284,
+   "vu": 1798686937056
   },
   "254994767": {
    "n": 5,
@@ -41563,18 +41570,18 @@
  },
  "bilan": {
   "depuis": 1798680738445,
-  "passages": 89,
-  "nouvelles": 34,
-  "marque": 10,
-  "etat": 7,
+  "passages": 104,
+  "nouvelles": 40,
+  "marque": 11,
+  "etat": 8,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 0,
-  "vendeurSpecialise": 9,
-  "sansCote": 8,
+  "pro": 1,
+  "vendeurSpecialise": 11,
+  "sansCote": 9,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

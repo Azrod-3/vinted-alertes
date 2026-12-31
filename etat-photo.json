@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11370365123",
-  "11367618694",
-  "11370342963",
-  "11370376671",
-  "11370350723",
   "11370372143",
   "11370368512",
   "11370369971",
@@ -3999,7 +3994,12 @@
   "11387472816",
   "11387476879",
   "11387499186",
-  "11387503465"
+  "11387503465",
+  "11387533405",
+  "11387578840",
+  "11387587951",
+  "11387589417",
+  "11387602336"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5334,97 +5334,6 @@
   },
   "modele:olympus mju zoom|1@3076": {
    "date": 1798674142862,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc lumix|3@3075": {
-   "date": 1798578919302,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon w150 digitalkamera|1@3075": {
-   "date": 1798579046921,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus 105r superzoom|2@3076": {
-   "date": 1798579047781,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 400d 1mp|2@3075": {
-   "date": 1798579174722,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm x m1|2@3075": {
-   "date": 1798579175592,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:carl zeiss sony cyber|2@3075": {
-   "date": 1798579176540,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:minox cubminiaturkamera|1@3076": {
-   "date": 1798579177115,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony dsc w310 cybershot|1@3075": {
-   "date": 1798579303938,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon 3100|1@3075": {
-   "date": 1798579304908,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc fz45 camara|2@3075": {
-   "date": 1798579433183,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon 7600 coolpix|1@3075": {
-   "date": 1798579434114,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon pronea|1@3076": {
-   "date": 1798579435854,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:minolta af35ex riva|1@3076": {
-   "date": 1798579436381,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16566,6 +16475,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon 450 eos|2@3075": {
+   "date": 1798751988315,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak c643|2@3075": {
+   "date": 1798752115493,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak karrete|2@3076": {
+   "date": 1798752242571,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -23820,6 +23750,10 @@
   "78399222": {
    "n": 2,
    "vu": 1798281577224
+  },
+  "78512333": {
+   "n": 2,
+   "vu": 1798752114786
   },
   "78519536": {
    "n": 2,
@@ -40080,18 +40014,18 @@
  },
  "bilan": {
   "depuis": 1798748170736,
-  "passages": 50,
-  "nouvelles": 51,
-  "marque": 12,
+  "passages": 65,
+  "nouvelles": 56,
+  "marque": 13,
   "etat": 0,
-  "prix": 11,
+  "prix": 12,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
   "vendeurSpecialise": 10,
-  "sansCote": 14,
+  "sansCote": 17,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,

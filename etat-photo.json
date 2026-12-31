@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11370372143",
-  "11370368512",
-  "11370369971",
-  "11370362333",
-  "11370357008",
-  "11362090149",
-  "11370381422",
-  "11370371775",
-  "11370402874",
-  "11370402788",
   "11370400582",
   "11370399813",
   "11370393834",
@@ -3999,7 +3989,17 @@
   "11387578840",
   "11387587951",
   "11387589417",
-  "11387602336"
+  "11387602336",
+  "11387635930",
+  "11387633867",
+  "11387632750",
+  "11387631050",
+  "11387663820",
+  "11387659273",
+  "11387674141",
+  "11387687554",
+  "11387684698",
+  "11387720666"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4269,7 +4269,7 @@
    "niveau": "marque"
   },
   "modele:canon camara|2@3075": {
-   "date": 1798639497688,
+   "date": 1798752499525,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5339,92 +5339,8 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:nikon s6300 coolpix|3@3075": {
-   "date": 1798579691421,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony 6000|3@3075": {
-   "date": 1798579692276,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon s550 y2k|1@3075": {
-   "date": 1798579692915,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon sx220 14x|2@3075": {
-   "date": 1798579819956,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak 1f retina|2@3076": {
-   "date": 1798579820644,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon r50|3@3075": {
-   "date": 1798579947632,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 70d f 1 8|2@3075": {
-   "date": 1798579948330,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 4000d f 3 5 5 6|2@3075": {
-   "date": 1798580075396,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony correo|2@3075": {
-   "date": 1798580202390,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony dsc w70 512mb|2@3075": {
-   "date": 1798580329375,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 7d eos|2@3075": {
-   "date": 1798580456765,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:minolta 500si dynax|2@3076": {
    "date": 1798725900206,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:yashica fx 3 super|2@3076": {
-   "date": 1798580458201,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16492,6 +16408,48 @@
   },
   "modele:kodak karrete|2@3076": {
    "date": 1798752242571,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d3000 ohne|1@3075": {
+   "date": 1798752498576,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak fz55 read|1@3075": {
+   "date": 1798752500145,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon eosm10|2@3075": {
+   "date": 1798752754404,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minolta riva zoom|2@3076": {
+   "date": 1798752755394,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon v2 camara|2@3075": {
+   "date": 1798752882839,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony numismatique|1@3075": {
+   "date": 1798753010628,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -30536,8 +30494,8 @@
    "vu": 1797707218785
   },
   "260797515": {
-   "n": 14,
-   "vu": 1798717863588
+   "n": 15,
+   "vu": 1798753009992
   },
   "260825273": {
    "n": 23,
@@ -36664,8 +36622,8 @@
    "vu": 1797770028791
   },
   "3186729686": {
-   "n": 24,
-   "vu": 1798492464150
+   "n": 25,
+   "vu": 1798753263782
   },
   "3186757841": {
    "n": 3,
@@ -40014,18 +39972,18 @@
  },
  "bilan": {
   "depuis": 1798748170736,
-  "passages": 65,
-  "nouvelles": 56,
+  "passages": 80,
+  "nouvelles": 66,
   "marque": 13,
   "etat": 0,
   "prix": 12,
-  "accessoire": 0,
+  "accessoire": 1,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 10,
-  "sansCote": 17,
+  "vendeurSpecialise": 12,
+  "sansCote": 24,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,

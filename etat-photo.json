@@ -1,21 +1,5 @@
 {
  "vues": [
-  "11361088113",
-  "11361079727",
-  "11361072205",
-  "11361067128",
-  "11361068668",
-  "11361087458",
-  "11361089633",
-  "11361117777",
-  "11361117955",
-  "11361117815",
-  "11361114701",
-  "11361114296",
-  "11361111236",
-  "11361128377",
-  "11361125449",
-  "11361112606",
   "11343148840",
   "11361155920",
   "11361157531",
@@ -3999,7 +3983,23 @@
   "11378974025",
   "11378996677",
   "11378991832",
-  "11379016322"
+  "11379016322",
+  "11379025787",
+  "11379043245",
+  "11379032635",
+  "11379054895",
+  "11379055211",
+  "11379053119",
+  "11379062953",
+  "11379061652",
+  "11379079846",
+  "11379072431",
+  "11379091005",
+  "11379110975",
+  "11379105764",
+  "11379104478",
+  "11379104123",
+  "11379100399"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4066,7 +4066,7 @@
    "niveau": "marque"
   },
   "marque:yashica@3076": {
-   "date": 1798575839079,
+   "date": 1798676174051,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18386,6 +18386,69 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon l16 7 1mp|1@3075": {
+   "date": 1798676046285,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 1200d lote|2@3075": {
+   "date": 1798676173004,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica analog objektiv|2@3076": {
+   "date": 1798676174786,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a7r|2@3075": {
+   "date": 1798676301620,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon p5000 coolpix|2@3075": {
+   "date": 1798676302257,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus d 745|2@3075": {
+   "date": 1798676555131,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus vg 150 camara|2@3075": {
+   "date": 1798676807942,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc p200 7 2mp|1@3075": {
+   "date": 1798676808773,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony zv 1 influencer|2@3075": {
+   "date": 1798676809663,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20525,6 +20588,10 @@
    "n": 22,
    "vu": 1798574934346
   },
+  "29870268": {
+   "n": 2,
+   "vu": 1798676172286
+  },
   "29879903": {
    "n": 2,
    "vu": 1798577510859
@@ -20908,6 +20975,10 @@
   "33535823": {
    "n": 7,
    "vu": 1798661799304
+  },
+  "33538587": {
+   "n": 3,
+   "vu": 1798676807329
   },
   "33564732": {
    "n": 4,
@@ -31994,8 +32065,8 @@
    "vu": 1798497453199
   },
   "254725373": {
-   "n": 1256,
-   "vu": 1798675664068
+   "n": 1257,
+   "vu": 1798676554406
   },
   "254994767": {
    "n": 5,
@@ -32382,8 +32453,8 @@
    "vu": 1798227764091
   },
   "262732977": {
-   "n": 42,
-   "vu": 1798675410332
+   "n": 44,
+   "vu": 1798676807329
   },
   "262766202": {
    "n": 2,
@@ -37050,8 +37121,8 @@
    "vu": 1798182490019
   },
   "3162059257": {
-   "n": 241,
-   "vu": 1798655691629
+   "n": 242,
+   "vu": 1798676807329
   },
   "3162065982": {
    "n": 2,
@@ -40742,8 +40813,8 @@
    "vu": 1796117659324
   },
   "3222554660": {
-   "n": 2,
-   "vu": 1796401460235
+   "n": 3,
+   "vu": 1798676172286
   },
   "3222567158": {
    "n": 2,
@@ -41708,18 +41779,18 @@
  },
  "bilan": {
   "depuis": 1798673508089,
-  "passages": 38,
-  "nouvelles": 41,
-  "marque": 13,
+  "passages": 53,
+  "nouvelles": 57,
+  "marque": 15,
   "etat": 3,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 1,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 0,
-  "vendeurSpecialise": 10,
-  "sansCote": 14,
+  "pro": 1,
+  "vendeurSpecialise": 13,
+  "sansCote": 23,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

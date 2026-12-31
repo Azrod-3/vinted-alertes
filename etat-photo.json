@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11361446735",
-  "11361475174",
-  "11361470239",
   "11361467710",
   "11361470286",
   "11361463569",
@@ -3999,7 +3996,10 @@
   "11380049632",
   "11380183347",
   "11380297552",
-  "11380300987"
+  "11380300987",
+  "11380359164",
+  "11380373430",
+  "11380383596"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -18228,6 +18228,20 @@
   },
   "modele:canon maquina rolo|1@3075": {
    "date": 1798691017896,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony zv e10 f 2 8|2@3075": {
+   "date": 1798692285860,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 930is ixus|2@3075": {
+   "date": 1798692665499,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -41570,9 +41584,9 @@
  },
  "bilan": {
   "depuis": 1798689185719,
-  "passages": 45,
-  "nouvelles": 3,
-  "marque": 0,
+  "passages": 60,
+  "nouvelles": 6,
+  "marque": 1,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -41581,7 +41595,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 3,
+  "sansCote": 5,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

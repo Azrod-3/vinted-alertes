@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11370408083",
-  "11370409388",
-  "11370450932",
-  "11370447779",
-  "11370446077",
-  "11370446255",
-  "11370445573",
-  "11370444444",
   "11370434388",
   "11370457029",
   "11370476049",
@@ -3999,7 +3991,15 @@
   "11387785825",
   "11387781879",
   "11387799181",
-  "11382419711"
+  "11382419711",
+  "11387849470",
+  "11387874332",
+  "11387889173",
+  "11387886872",
+  "11387902889",
+  "11387894786",
+  "11387897518",
+  "11387897454"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -6355,7 +6355,7 @@
    "niveau": "modèle"
   },
   "modele:panasonic dmc zs6 lumix|1@3075": {
-   "date": 1798624888069,
+   "date": 1798754535067,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16464,6 +16464,20 @@
   },
   "modele:panasonic fs16 digitalkamera|2@3075": {
    "date": 1798753521596,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon 3500 coolpix|2@3075": {
+   "date": 1798754915821,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony 5000 alpha|2@3075": {
+   "date": 1798754916678,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -27812,8 +27826,8 @@
    "vu": 1797678292800
   },
   "187974125": {
-   "n": 28,
-   "vu": 1798747662863
+   "n": 29,
+   "vu": 1798755042896
   },
   "187980598": {
    "n": 14,
@@ -32500,8 +32514,8 @@
    "vu": 1798314752394
   },
   "296326324": {
-   "n": 2,
-   "vu": 1798636528752
+   "n": 3,
+   "vu": 1798754534293
   },
   "296376700": {
    "n": 3,
@@ -39994,9 +40008,9 @@
  },
  "bilan": {
   "depuis": 1798748170736,
-  "passages": 95,
-  "nouvelles": 80,
-  "marque": 19,
+  "passages": 110,
+  "nouvelles": 88,
+  "marque": 22,
   "etat": 0,
   "prix": 13,
   "accessoire": 1,
@@ -40004,8 +40018,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 12,
-  "sansCote": 31,
+  "vendeurSpecialise": 13,
+  "sansCote": 35,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,

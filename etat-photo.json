@@ -1,6 +1,5 @@
 {
  "vues": [
-  "11361460158",
   "11361455783",
   "11361451474",
   "11361446735",
@@ -3999,7 +3998,8 @@
   "11380015699",
   "11380026263",
   "11380028736",
-  "11380049632"
+  "11380049632",
+  "11380183347"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4052,7 +4052,7 @@
    "niveau": "marque"
   },
   "marque:canon@3076": {
-   "date": 1798687063867,
+   "date": 1798689184701,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18227,7 +18227,14 @@
    "niveau": "modèle"
   },
   "modele:canon ixy aps|2@3076": {
-   "date": 1798687064500,
+   "date": 1798689185313,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc s75 dsc|2@3075": {
+   "date": 1798689249435,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -31853,7 +31860,7 @@
   },
   "254725373": {
    "n": 1284,
-   "vu": 1798686937056
+   "vu": 1798689183802
   },
   "254994767": {
    "n": 5,
@@ -41569,9 +41576,9 @@
   }
  },
  "bilan": {
-  "depuis": 1798687949340,
-  "passages": 19,
-  "nouvelles": 0,
+  "depuis": 1798689185719,
+  "passages": 15,
+  "nouvelles": 1,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -41581,7 +41588,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

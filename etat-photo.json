@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11370549835",
-  "11370574691",
-  "11370450559",
-  "11370567326",
-  "11370558074",
-  "11370614064",
-  "11370610131",
-  "11370600844",
-  "11370598926",
-  "11370597547",
-  "11370593313",
-  "11370590554",
   "11370589690",
   "11370593104",
   "11370591216",
@@ -3999,7 +3987,19 @@
   "11388070532",
   "11388075541",
   "11388083994",
-  "11388087165"
+  "11388087165",
+  "11388092085",
+  "11388098844",
+  "11388117682",
+  "11388130816",
+  "11388127012",
+  "11388141977",
+  "11388143078",
+  "11388140744",
+  "11388147900",
+  "11388164926",
+  "11388162693",
+  "11388152241"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4379,13 +4379,6 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "marque"
-  },
-  "modele:kodak m35|2@3076": {
-   "date": 1798584307686,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
   },
   "modele:canon ixus|1@3075": {
    "date": 1798653494462,
@@ -5332,43 +5325,8 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:fujifilm s8300 finepix|2@3075": {
-   "date": 1798584306825,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony 6100 vendo|3@3075": {
-   "date": 1798584434668,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon l330 coolpix|2@3075": {
-   "date": 1798584814903,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax 738s espio|1@3076": {
-   "date": 1798584942727,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:canon sx30 powershot|2@3075": {
    "date": 1798725512993,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:zeiss ikon contina|2@3076": {
-   "date": 1798585199910,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16377,6 +16335,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:yashica camara digimate|4@3075": {
+   "date": 1798757587602,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak az251 plxpro|2@3075": {
+   "date": 1798757715829,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon a2600 5x|2@3075": {
+   "date": 1798757970055,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -17701,8 +17680,8 @@
    "vu": 1798663074001
   },
   "22240742": {
-   "n": 194,
-   "vu": 1798757077915
+   "n": 196,
+   "vu": 1798757968639
   },
   "22285599": {
    "n": 2,
@@ -19917,8 +19896,8 @@
    "vu": 1798429190728
   },
   "42951497": {
-   "n": 72,
-   "vu": 1798756951295
+   "n": 74,
+   "vu": 1798757206026
   },
   "43031355": {
    "n": 9,
@@ -31073,8 +31052,8 @@
    "vu": 1796887930997
   },
   "272261250": {
-   "n": 17,
-   "vu": 1798755551342
+   "n": 18,
+   "vu": 1798757714378
   },
   "272363596": {
    "n": 2,
@@ -39645,8 +39624,8 @@
    "vu": 1797945736525
   },
   "3231312976": {
-   "n": 6,
-   "vu": 1798659032544
+   "n": 8,
+   "vu": 1798757714378
   },
   "3231376782": {
    "n": 3,
@@ -39911,18 +39890,18 @@
  },
  "bilan": {
   "depuis": 1798755424921,
-  "passages": 26,
-  "nouvelles": 22,
-  "marque": 6,
+  "passages": 41,
+  "nouvelles": 34,
+  "marque": 7,
   "etat": 0,
   "prix": 0,
   "accessoire": 1,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 1,
-  "vendeurSpecialise": 6,
-  "sansCote": 8,
+  "pro": 3,
+  "vendeurSpecialise": 11,
+  "sansCote": 12,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

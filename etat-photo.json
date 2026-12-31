@@ -1,20 +1,5 @@
 {
  "vues": [
-  "11361911278",
-  "11361291623",
-  "11361911664",
-  "11361908184",
-  "11361907008",
-  "11361902026",
-  "11361898619",
-  "11361892326",
-  "11361918617",
-  "11361911471",
-  "11361727242",
-  "11361892455",
-  "11361950422",
-  "11361942823",
-  "11361930986",
   "11361925819",
   "11361937899",
   "11361932018",
@@ -3999,7 +3984,22 @@
   "11380941364",
   "11380940519",
   "11380910849",
-  "11380923363"
+  "11380923363",
+  "11380944545",
+  "11380944958",
+  "11380956189",
+  "11380966661",
+  "11380967244",
+  "11380970301",
+  "11380986037",
+  "11380985942",
+  "11380978669",
+  "11380986103",
+  "11381002938",
+  "11381003591",
+  "11381000850",
+  "11380997266",
+  "11372656225"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4374,7 +4374,7 @@
    "niveau": "modèle"
   },
   "marque:fujica@3076": {
-   "date": 1798578025575,
+   "date": 1798706235521,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12095,7 +12095,7 @@
    "niveau": "modèle"
   },
   "modele:panasonic lumix mega|1@3075": {
-   "date": 1798617456415,
+   "date": 1798705727790,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18456,6 +18456,48 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:sony ciber shot|2@3075": {
+   "date": 1798705473907,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak degli anni|2@3076": {
+   "date": 1798705600918,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon z6|2@3075": {
+   "date": 1798705854770,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic dmc fz72 60x|2@3075": {
+   "date": 1798705981552,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 300d eos|1@3075": {
+   "date": 1798705982404,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujica ma 1 sacoche|2@3076": {
+   "date": 1798706236223,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -22808,8 +22850,8 @@
    "vu": 1798278047276
   },
   "50146895": {
-   "n": 2,
-   "vu": 1798702167557
+   "n": 3,
+   "vu": 1798705600044
   },
   "50157774": {
    "n": 3,
@@ -31268,8 +31310,8 @@
    "vu": 1797073767181
   },
   "240932778": {
-   "n": 4,
-   "vu": 1798704960779
+   "n": 5,
+   "vu": 1798705726953
   },
   "240983235": {
    "n": 3,
@@ -32270,6 +32312,10 @@
   "257799464": {
    "n": 4,
    "vu": 1797212991170
+  },
+  "257894563": {
+   "n": 2,
+   "vu": 1798705726954
   },
   "257911245": {
    "n": 3,
@@ -35300,8 +35346,8 @@
    "vu": 1798129701439
   },
   "3129752273": {
-   "n": 7,
-   "vu": 1798382882882
+   "n": 8,
+   "vu": 1798706234748
   },
   "3129799724": {
    "n": 3,
@@ -41818,18 +41864,18 @@
  },
  "bilan": {
   "depuis": 1798703629624,
-  "passages": 27,
-  "nouvelles": 28,
-  "marque": 5,
+  "passages": 42,
+  "nouvelles": 43,
+  "marque": 9,
   "etat": 1,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 1,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 6,
-  "sansCote": 14,
+  "vendeurSpecialise": 7,
+  "sansCote": 23,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

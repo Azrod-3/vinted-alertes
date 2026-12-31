@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11361508326",
-  "11361481470",
   "11361508822",
   "11361504521",
   "11361497488",
@@ -3999,7 +3997,9 @@
   "11380445511",
   "11380444367",
   "11380465230",
-  "11380519657"
+  "11380519657",
+  "11380537290",
+  "11380544205"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4927,7 +4927,7 @@
    "niveau": "modèle"
   },
   "modele:sony a6000|2@3075": {
-   "date": 1798565638259,
+   "date": 1798696336888,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5306,13 +5306,6 @@
   },
   "modele:canon 155 ixus|2@3075": {
    "date": 1798632787606,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony 7d dynax|1@3075": {
-   "date": 1798523561876,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18256,6 +18249,13 @@
   },
   "modele:lumix dmc fx50 dmc|2@3075": {
    "date": 1798695828857,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d3200 spiegelreflexkamera|1@3075": {
+   "date": 1798696209958,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -41597,10 +41597,10 @@
   }
  },
  "bilan": {
-  "depuis": 1798689185719,
-  "passages": 105,
-  "nouvelles": 12,
-  "marque": 1,
+  "depuis": 1798696400240,
+  "passages": 6,
+  "nouvelles": 0,
+  "marque": 0,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -41608,8 +41608,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 1,
-  "sansCote": 10,
+  "vendeurSpecialise": 0,
+  "sansCote": 0,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11370589690",
-  "11370593104",
-  "11370591216",
-  "11370628344",
   "11370630983",
   "11370616738",
   "11370669109",
@@ -3999,7 +3995,11 @@
   "11388147900",
   "11388164926",
   "11388162693",
-  "11388152241"
+  "11388152241",
+  "11388185976",
+  "11388202651",
+  "11388218382",
+  "11388216618"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4765,13 +4765,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:lomography diana|2@3076": {
-   "date": 1798585582183,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:minolta vectis analoge|1@3076": {
    "date": 1798628209803,
    "mediane": null,
@@ -5327,55 +5320,6 @@
   },
   "modele:canon sx30 powershot|2@3075": {
    "date": 1798725512993,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax ws80 optio|1@3075": {
-   "date": 1798585327831,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 185 20mp|2@3075": {
-   "date": 1798585581214,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony 3500|1@3075": {
-   "date": 1798585835688,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony a6000 alpha|4@3075": {
-   "date": 1798585836605,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon microfone tripe|4@3075": {
-   "date": 1798585963362,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 1000d|2@3075": {
-   "date": 1798585964401,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak instamatic|2@3076": {
-   "date": 1798585965275,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16352,6 +16296,13 @@
   },
   "modele:canon a2600 5x|2@3075": {
    "date": 1798757970055,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony w570 camara|2@3075": {
+   "date": 1798758731021,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -28356,8 +28307,8 @@
    "vu": 1796383401820
   },
   "211067397": {
-   "n": 18,
-   "vu": 1798725510623
+   "n": 19,
+   "vu": 1798758350992
   },
   "211068322": {
    "n": 2,
@@ -30844,8 +30795,8 @@
    "vu": 1797535279085
   },
   "268562769": {
-   "n": 62,
-   "vu": 1798713978122
+   "n": 63,
+   "vu": 1798758730369
   },
   "268714143": {
    "n": 3,
@@ -39890,10 +39841,10 @@
  },
  "bilan": {
   "depuis": 1798755424921,
-  "passages": 41,
-  "nouvelles": 34,
-  "marque": 7,
-  "etat": 0,
+  "passages": 54,
+  "nouvelles": 38,
+  "marque": 8,
+  "etat": 1,
   "prix": 0,
   "accessoire": 1,
   "lot": 0,
@@ -39901,7 +39852,7 @@
   "imitation": 0,
   "pro": 3,
   "vendeurSpecialise": 11,
-  "sansCote": 12,
+  "sansCote": 14,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

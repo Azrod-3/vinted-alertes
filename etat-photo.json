@@ -1,19 +1,5 @@
 {
  "vues": [
-  "11370400582",
-  "11370399813",
-  "11370393834",
-  "11370390146",
-  "11362070410",
-  "11370413583",
-  "11370409872",
-  "11370427045",
-  "11370427068",
-  "11370421258",
-  "11370418590",
-  "11370417926",
-  "11370418418",
-  "11370416038",
   "11370408083",
   "11370409388",
   "11370450932",
@@ -3999,7 +3985,21 @@
   "11387674141",
   "11387687554",
   "11387684698",
-  "11387720666"
+  "11387720666",
+  "11386869243",
+  "11379748072",
+  "11379759206",
+  "11386842689",
+  "11386998431",
+  "11387034047",
+  "11387758141",
+  "11387753359",
+  "11387774485",
+  "11387766281",
+  "11387785825",
+  "11387781879",
+  "11387799181",
+  "11382419711"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4599,13 +4599,6 @@
   },
   "modele:canon a470 powershot|2@3075": {
    "date": 1798632915452,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:rollei silver non|2@3076": {
-   "date": 1798580587040,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5341,13 +5334,6 @@
   },
   "modele:minolta 500si dynax|2@3076": {
    "date": 1798725900206,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon mh 23 obiettivo|2@3075": {
-   "date": 1798580715666,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16454,6 +16440,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:panasonic tz71 digitalkamera|2@3075": {
+   "date": 1798753519181,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic tz58 digitalkamera|2@3075": {
+   "date": 1798753519974,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon a10 digitalkamera|2@3075": {
+   "date": 1798753520789,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic fs16 digitalkamera|2@3075": {
+   "date": 1798753521596,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -26265,6 +26279,10 @@
    "n": 2,
    "vu": 1797117924649
   },
+  "143665900": {
+   "n": 6,
+   "vu": 1798753518543
+  },
   "143689711": {
    "n": 21,
    "vu": 1798641437275
@@ -35125,6 +35143,10 @@
    "n": 24,
    "vu": 1798545167169
   },
+  "3159543936": {
+   "n": 2,
+   "vu": 1798753647987
+  },
   "3159677049": {
    "n": 2,
    "vu": 1796401723169
@@ -39972,18 +39994,18 @@
  },
  "bilan": {
   "depuis": 1798748170736,
-  "passages": 80,
-  "nouvelles": 66,
-  "marque": 13,
+  "passages": 95,
+  "nouvelles": 80,
+  "marque": 19,
   "etat": 0,
-  "prix": 12,
+  "prix": 13,
   "accessoire": 1,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
   "vendeurSpecialise": 12,
-  "sansCote": 24,
+  "sansCote": 31,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,

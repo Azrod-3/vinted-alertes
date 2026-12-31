@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11370310589",
-  "11370301981",
-  "11370301647",
-  "11370321989",
-  "11370316437",
-  "11370311837",
-  "11370290174",
-  "11370318372",
-  "11370348383",
-  "11370346946",
-  "11370347624",
-  "11370335193",
   "11370365123",
   "11367618694",
   "11370342963",
@@ -3999,7 +3987,19 @@
   "11387360485",
   "11387358979",
   "11387381431",
-  "11387378323"
+  "11387378323",
+  "11387408635",
+  "11387402598",
+  "11387404116",
+  "11387417905",
+  "11387417778",
+  "11387414983",
+  "11387454903",
+  "11382825328",
+  "11387472816",
+  "11387476879",
+  "11387499186",
+  "11387503465"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4513,13 +4513,6 @@
    "dispersion": null,
    "niveau": "marque"
   },
-  "modele:nikon d40 camara|2@3075": {
-   "date": 1798578153975,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:canon 250d eos|2@3075": {
    "date": 1798705343503,
    "mediane": null,
@@ -4591,7 +4584,7 @@
    "niveau": "modèle"
   },
   "modele:sony cyber shot|2@3075": {
-   "date": 1798654533778,
+   "date": 1798750591490,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4732,13 +4725,6 @@
   },
   "modele:canon 400d eos|1@3075": {
    "date": 1798717864466,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 5d classic|2@3075": {
-   "date": 1798578282742,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5348,55 +5334,6 @@
   },
   "modele:olympus mju zoom|1@3076": {
    "date": 1798674142862,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:sony dsc t70 cyber|3@3075": {
-   "date": 1798577642839,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon d800 f 1 8|2@3075": {
-   "date": 1798578024611,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujica ax 3 f 1 6|2@3076": {
-   "date": 1798578026788,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon a100 coolpix|1@3075": {
-   "date": 1798578154988,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:lumix fz45|1@3075": {
-   "date": 1798578282073,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus md3 trip|2@3076": {
-   "date": 1798578283687,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon d850 f 2 8|2@3075": {
-   "date": 1798578411305,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16622,6 +16559,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:pentax k200d|2@3075": {
+   "date": 1798750590565,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -17946,8 +17890,8 @@
    "vu": 1798663074001
   },
   "22240742": {
-   "n": 191,
-   "vu": 1798721463428
+   "n": 192,
+   "vu": 1798750462131
   },
   "22285599": {
    "n": 2,
@@ -27366,8 +27310,8 @@
    "vu": 1796474540227
   },
   "169948594": {
-   "n": 4,
-   "vu": 1798375242290
+   "n": 5,
+   "vu": 1798750462131
   },
   "170170286": {
    "n": 3,
@@ -34286,8 +34230,8 @@
    "vu": 1798719404281
   },
   "3141779185": {
-   "n": 211,
-   "vu": 1798749698310
+   "n": 212,
+   "vu": 1798750589877
   },
   "3141841718": {
    "n": 3,
@@ -35458,8 +35402,8 @@
    "vu": 1797683701749
   },
   "3162009653": {
-   "n": 61,
-   "vu": 1798403511786
+   "n": 62,
+   "vu": 1798751224849
   },
   "3162028329": {
    "n": 6,
@@ -39370,8 +39314,8 @@
    "vu": 1797159132571
   },
   "3225229093": {
-   "n": 22,
-   "vu": 1798721463428
+   "n": 23,
+   "vu": 1798750844013
   },
   "3225258334": {
    "n": 6,
@@ -40136,18 +40080,18 @@
  },
  "bilan": {
   "depuis": 1798748170736,
-  "passages": 35,
-  "nouvelles": 39,
-  "marque": 6,
+  "passages": 50,
+  "nouvelles": 51,
+  "marque": 12,
   "etat": 0,
   "prix": 11,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 1,
-  "vendeurSpecialise": 8,
-  "sansCote": 11,
+  "pro": 2,
+  "vendeurSpecialise": 10,
+  "sansCote": 14,
   "chere": 2,
   "description": 0,
   "scoreFaible": 0,

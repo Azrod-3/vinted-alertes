@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11361178778",
-  "11361180046",
-  "11361173291",
-  "11361164471",
-  "11361146547",
-  "11361042568",
-  "11361181246",
-  "11361173416",
-  "11361175832",
-  "11361166093",
   "11361217687",
   "11361213851",
   "11361207295",
@@ -3999,7 +3989,17 @@
   "11379194283",
   "11379199177",
   "11379195053",
-  "11379203786"
+  "11379203786",
+  "11379224931",
+  "11379216973",
+  "11379239936",
+  "11379235625",
+  "11379243944",
+  "11379248220",
+  "11379256633",
+  "11379268107",
+  "11379286665",
+  "11379290900"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4038,7 +4038,7 @@
    "niveau": "marque"
   },
   "marque:fujifilm@3075": {
-   "date": 1798589532203,
+   "date": 1798677954191,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18470,6 +18470,34 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:fujifilm s2950 18x|2@3075": {
+   "date": 1798677954845,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus c 740 camedia|1@3075": {
+   "date": 1798678081533,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony digitalkamera|2@3075": {
+   "date": 1798678082496,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 6d camara|2@3075": {
+   "date": 1798678713824,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -32086,8 +32114,8 @@
    "vu": 1798497453199
   },
   "254725373": {
-   "n": 1259,
-   "vu": 1798677696528
+   "n": 1262,
+   "vu": 1798678460930
   },
   "254994767": {
    "n": 5,
@@ -41800,18 +41828,18 @@
  },
  "bilan": {
   "depuis": 1798673508089,
-  "passages": 68,
-  "nouvelles": 65,
-  "marque": 15,
-  "etat": 3,
+  "passages": 83,
+  "nouvelles": 75,
+  "marque": 18,
+  "etat": 5,
   "prix": 1,
   "accessoire": 1,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 15,
-  "sansCote": 28,
+  "vendeurSpecialise": 16,
+  "sansCote": 32,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

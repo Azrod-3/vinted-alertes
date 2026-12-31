@@ -1,15 +1,5 @@
 {
  "vues": [
-  "11361505392",
-  "11361665956",
-  "11361666515",
-  "11361666309",
-  "11361662741",
-  "11361660697",
-  "11361653332",
-  "11361690341",
-  "11361674781",
-  "11361676745",
   "11361675056",
   "11361717677",
   "11361718857",
@@ -3999,7 +3989,17 @@
   "11380741555",
   "11380740431",
   "11380742883",
-  "11380746460"
+  "11380746460",
+  "11380751198",
+  "11380748714",
+  "11380722691",
+  "11380755417",
+  "11380760399",
+  "11380767008",
+  "11380763817",
+  "11380772243",
+  "11380744993",
+  "11380785505"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -18302,6 +18302,55 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:kodak 20 hawkeye six|1@3076": {
+   "date": 1798701659853,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 120 multi|1@3076": {
+   "date": 1798701786878,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak etanche|3@3075": {
+   "date": 1798701913661,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc w290 cybershot|1@3075": {
+   "date": 1798702040679,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon a80 dc900|2@3075": {
+   "date": 1798702041471,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm clear shot|1@3076": {
+   "date": 1798702168343,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minolta pocket autopak|2@3076": {
+   "date": 1798702169110,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -20402,8 +20451,8 @@
    "vu": 1797339246849
   },
   "29385950": {
-   "n": 2,
-   "vu": 1798701530661
+   "n": 3,
+   "vu": 1798701659100
   },
   "29407636": {
    "n": 3,
@@ -22422,8 +22471,8 @@
    "vu": 1797710033127
   },
   "48703694": {
-   "n": 4,
-   "vu": 1797873367525
+   "n": 5,
+   "vu": 1798701912911
   },
   "48738085": {
    "n": 3,
@@ -22648,6 +22697,10 @@
   "50136527": {
    "n": 2,
    "vu": 1798278047276
+  },
+  "50146895": {
+   "n": 2,
+   "vu": 1798702167557
   },
   "50157774": {
    "n": 3,
@@ -34745,6 +34798,10 @@
    "n": 4,
    "vu": 1798213581724
   },
+  "315476023": {
+   "n": 3,
+   "vu": 1798702167557
+  },
   "315501496": {
    "n": 6,
    "vu": 1798289390335
@@ -39862,8 +39919,8 @@
    "vu": 1797670574766
   },
   "3210651466": {
-   "n": 6,
-   "vu": 1797864992083
+   "n": 7,
+   "vu": 1798702421722
   },
   "3210654651": {
    "n": 9,
@@ -41652,18 +41709,18 @@
  },
  "bilan": {
   "depuis": 1798696400240,
-  "passages": 81,
-  "nouvelles": 60,
-  "marque": 19,
-  "etat": 2,
+  "passages": 96,
+  "nouvelles": 70,
+  "marque": 20,
+  "etat": 3,
   "prix": 3,
   "accessoire": 2,
   "lot": 1,
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 11,
-  "sansCote": 20,
+  "vendeurSpecialise": 12,
+  "sansCote": 27,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

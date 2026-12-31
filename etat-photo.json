@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11343148840",
-  "11361155920",
-  "11361157531",
-  "11361134959",
-  "11361153204",
-  "11361135039",
-  "11361185195",
-  "11361186568",
   "11361178778",
   "11361180046",
   "11361173291",
@@ -3999,7 +3991,15 @@
   "11379105764",
   "11379104478",
   "11379104123",
-  "11379100399"
+  "11379100399",
+  "11379113839",
+  "11379142567",
+  "11379153763",
+  "11379185982",
+  "11379194283",
+  "11379199177",
+  "11379195053",
+  "11379203786"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -9673,7 +9673,7 @@
    "niveau": "modèle"
   },
   "modele:canon 700d eos|1@3075": {
-   "date": 1798564992660,
+   "date": 1798677825018,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -10898,7 +10898,7 @@
    "niveau": "modèle"
   },
   "marque:rolleiflex@3076": {
-   "date": 1798572878458,
+   "date": 1798677569948,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18445,6 +18445,27 @@
   },
   "modele:sony zv 1 influencer|2@3075": {
    "date": 1798676809663,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak fz55 128gb|4@3075": {
+   "date": 1798677316541,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc h300 20 1mp|1@3075": {
+   "date": 1798677697206,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 1300d camara|2@3075": {
+   "date": 1798677698169,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -32065,8 +32086,8 @@
    "vu": 1798497453199
   },
   "254725373": {
-   "n": 1257,
-   "vu": 1798676554406
+   "n": 1259,
+   "vu": 1798677696528
   },
   "254994767": {
    "n": 5,
@@ -41779,8 +41800,8 @@
  },
  "bilan": {
   "depuis": 1798673508089,
-  "passages": 53,
-  "nouvelles": 57,
+  "passages": 68,
+  "nouvelles": 65,
   "marque": 15,
   "etat": 3,
   "prix": 1,
@@ -41789,9 +41810,9 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 13,
-  "sansCote": 23,
-  "chere": 0,
+  "vendeurSpecialise": 15,
+  "sansCote": 28,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

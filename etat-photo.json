@@ -1,19 +1,5 @@
 {
  "vues": [
-  "11361814405",
-  "11361796947",
-  "11069210730",
-  "11361853496",
-  "11361828771",
-  "11361844478",
-  "11361838198",
-  "11361830489",
-  "11361886417",
-  "11361868954",
-  "11361858140",
-  "11361875571",
-  "11361918502",
-  "11361915465",
   "11361911278",
   "11361291623",
   "11361911664",
@@ -3999,7 +3985,21 @@
   "11380873294",
   "11380869137",
   "11380881674",
-  "11380875965"
+  "11380875965",
+  "11380764366",
+  "11380891840",
+  "11380904564",
+  "11380899741",
+  "11380904347",
+  "11380919429",
+  "11380914501",
+  "11380921805",
+  "11380931699",
+  "11380929161",
+  "11380941364",
+  "11380940519",
+  "11380910849",
+  "11380923363"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4584,7 +4584,7 @@
    "niveau": "modèle"
   },
   "modele:canon 250d eos|2@3075": {
-   "date": 1798562978116,
+   "date": 1798705343503,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -7587,7 +7587,7 @@
    "niveau": "modèle"
   },
   "modele:fujifilm s2950 finepix|2@3075": {
-   "date": 1798548455813,
+   "date": 1798704834680,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -18407,6 +18407,55 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:praktica f 1 8 super|1@3076": {
+   "date": 1798704455032,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon 885 coolpix|1@3075": {
+   "date": 1798704707801,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 520 foto|2@3075": {
+   "date": 1798704961470,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus mega pixel|1@3075": {
+   "date": 1798704962417,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony 6000|2@3075": {
+   "date": 1798705089566,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon b500|2@3075": {
+   "date": 1798705216639,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:panasonic sz10 lumix|2@3075": {
+   "date": 1798705344308,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -18461,6 +18510,10 @@
   "1194596": {
    "n": 2,
    "vu": 1798655047556
+  },
+  "1200528": {
+   "n": 2,
+   "vu": 1798705342728
   },
   "1322384": {
    "n": 14,
@@ -24123,8 +24176,8 @@
    "vu": 1798287460185
   },
   "62290873": {
-   "n": 7,
-   "vu": 1798187436936
+   "n": 8,
+   "vu": 1798704581047
   },
   "62299699": {
    "n": 3,
@@ -29195,8 +29248,8 @@
    "vu": 1797539747388
   },
   "173940122": {
-   "n": 4,
-   "vu": 1796759192350
+   "n": 5,
+   "vu": 1798704833906
   },
   "174187951": {
    "n": 7,
@@ -31215,8 +31268,8 @@
    "vu": 1797073767181
   },
   "240932778": {
-   "n": 3,
-   "vu": 1798617455450
+   "n": 4,
+   "vu": 1798704960779
   },
   "240983235": {
    "n": 3,
@@ -32927,8 +32980,8 @@
    "vu": 1797451222652
   },
   "271180411": {
-   "n": 66,
-   "vu": 1798651809799
+   "n": 67,
+   "vu": 1798704707026
   },
   "271607801": {
    "n": 32,
@@ -41765,18 +41818,18 @@
  },
  "bilan": {
   "depuis": 1798703629624,
-  "passages": 12,
-  "nouvelles": 14,
-  "marque": 4,
-  "etat": 0,
+  "passages": 27,
+  "nouvelles": 28,
+  "marque": 5,
+  "etat": 1,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
   "fausse": 1,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 4,
-  "sansCote": 4,
+  "vendeurSpecialise": 6,
+  "sansCote": 14,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11370761767",
-  "11370755344",
-  "11370752354",
-  "11370749161",
   "11370768441",
   "11370765458",
   "11370801618",
@@ -3999,7 +3995,11 @@
   "11388503878",
   "11388496516",
   "11388511073",
-  "11388517219"
+  "11388517219",
+  "11388525732",
+  "11388546759",
+  "11388560658",
+  "11388579783"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5313,48 +5313,6 @@
   },
   "modele:canon m10 eos|2@3075": {
    "date": 1798760366729,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak 1934 1941 camara|1@3076": {
-   "date": 1798590676321,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak 1a camara|1@3076": {
-   "date": 1798590803199,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc lx2 lumix|2@3075": {
-   "date": 1798591058234,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon s33 coolpix|3@3075": {
-   "date": 1798591059065,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon digicam|2@3075": {
-   "date": 1798591061008,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujica st605 f 2 2|1@3076": {
-   "date": 1798591314242,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16181,6 +16139,13 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon d3300 255|2@3075": {
+   "date": 1798763280602,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -25993,8 +25958,8 @@
    "vu": 1797117924649
   },
   "143665900": {
-   "n": 11,
-   "vu": 1798763152098
+   "n": 14,
+   "vu": 1798764165126
   },
   "143689711": {
    "n": 21,
@@ -39715,9 +39680,9 @@
  },
  "bilan": {
   "depuis": 1798762647289,
-  "passages": 9,
-  "nouvelles": 5,
-  "marque": 1,
+  "passages": 24,
+  "nouvelles": 9,
+  "marque": 2,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -39725,8 +39690,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 1,
-  "vendeurSpecialise": 3,
-  "sansCote": 0,
+  "vendeurSpecialise": 5,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

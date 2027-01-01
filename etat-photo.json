@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11370845744",
-  "11370847421",
-  "11370844012",
-  "11370840096",
-  "11370841886",
   "11370835203",
   "11370826865",
   "11370856977",
@@ -3999,7 +3994,12 @@
   "11388711392",
   "11388728230",
   "11388726465",
-  "11388747696"
+  "11388747696",
+  "11388753256",
+  "11388760802",
+  "11388774156",
+  "11388780284",
+  "11388793046"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16107,6 +16107,27 @@
   },
   "modele:minolta freedom family|1@3076": {
    "date": 1798766576212,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak m853 camara|2@3075": {
+   "date": 1798767209867,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony 20 1 camara|2@3075": {
+   "date": 1798767463252,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc w810 camara|2@3075": {
+   "date": 1798767716318,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -37715,8 +37736,8 @@
    "vu": 1798061384634
   },
   "3209169424": {
-   "n": 3,
-   "vu": 1796437627910
+   "n": 4,
+   "vu": 1798767715469
   },
   "3209170652": {
    "n": 2,
@@ -39653,9 +39674,9 @@
  },
  "bilan": {
   "depuis": 1798762647289,
-  "passages": 69,
-  "nouvelles": 25,
-  "marque": 8,
+  "passages": 84,
+  "nouvelles": 30,
+  "marque": 9,
   "etat": 0,
   "prix": 2,
   "accessoire": 0,
@@ -39664,7 +39685,7 @@
   "imitation": 0,
   "pro": 2,
   "vendeurSpecialise": 5,
-  "sansCote": 8,
+  "sansCote": 12,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

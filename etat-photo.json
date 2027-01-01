@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11370835203",
-  "11370826865",
-  "11370856977",
-  "11370851439",
-  "11370852472",
-  "11370847757",
-  "11370843682",
-  "11370676301",
-  "11370841545",
   "11370812322",
   "11370875780",
   "11370874271",
@@ -3999,7 +3990,16 @@
   "11388760802",
   "11388774156",
   "11388780284",
-  "11388793046"
+  "11388793046",
+  "11388822805",
+  "11388833302",
+  "11388839748",
+  "11388840515",
+  "11388850965",
+  "11388846945",
+  "11388845278",
+  "11388840552",
+  "11388850952"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5313,20 +5313,6 @@
   },
   "modele:canon m10 eos|2@3075": {
    "date": 1798760366729,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm x t30 plata|2@3075": {
-   "date": 1798595498462,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:yashica fx 3 vendo|2@3076": {
-   "date": 1798595753803,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16128,6 +16114,20 @@
   },
   "modele:sony dsc w810 camara|2@3075": {
    "date": 1798767716318,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica j 5 f 1 8|2@3076": {
+   "date": 1798768475650,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon snappy autofocus|2@3076": {
+   "date": 1798768855462,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -27727,6 +27727,10 @@
    "n": 5,
    "vu": 1798481930245
   },
+  "195682433": {
+   "n": 2,
+   "vu": 1798768854572
+  },
   "195694670": {
    "n": 3,
    "vu": 1797633171629
@@ -34383,6 +34387,10 @@
    "n": 2,
    "vu": 1798376775095
   },
+  "3152850012": {
+   "n": 3,
+   "vu": 1798768854572
+  },
   "3152854418": {
    "n": 2,
    "vu": 1796204105949
@@ -38584,8 +38592,8 @@
    "vu": 1798377548291
   },
   "3221308330": {
-   "n": 2,
-   "vu": 1798766575531
+   "n": 3,
+   "vu": 1798768727912
   },
   "3221382632": {
    "n": 3,
@@ -39674,18 +39682,18 @@
  },
  "bilan": {
   "depuis": 1798762647289,
-  "passages": 84,
-  "nouvelles": 30,
-  "marque": 9,
-  "etat": 0,
+  "passages": 99,
+  "nouvelles": 39,
+  "marque": 12,
+  "etat": 1,
   "prix": 2,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 2,
+  "pro": 3,
   "vendeurSpecialise": 5,
-  "sansCote": 12,
+  "sansCote": 16,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11370954661",
-  "11370589260",
-  "11370990385",
   "11370984573",
   "11370978449",
   "11370971890",
@@ -3999,7 +3996,10 @@
   "11389429222",
   "11389435801",
   "11389447466",
-  "11389456084"
+  "11389456084",
+  "11389462135",
+  "11389465779",
+  "11389480404"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5306,20 +5306,6 @@
   },
   "modele:canon m10 eos|2@3075": {
    "date": 1798760366729,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic dmc gx80 lumix|2@3075": {
-   "date": 1798612386843,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:ricoh singlex tls|1@3076": {
-   "date": 1798612513451,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16128,6 +16114,13 @@
   },
   "modele:olympus mju analog|1@3076": {
    "date": 1798784833379,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc w270 cyber|1@3075": {
+   "date": 1798785912055,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -39689,10 +39682,10 @@
   }
  },
  "bilan": {
-  "depuis": 1798778384313,
-  "passages": 105,
-  "nouvelles": 15,
-  "marque": 10,
+  "depuis": 1798785596109,
+  "passages": 6,
+  "nouvelles": 1,
+  "marque": 0,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -39701,8 +39694,8 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 3,
-  "chere": 2,
+  "sansCote": 1,
+  "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

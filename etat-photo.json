@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11370777338",
-  "11370828275",
-  "11370817334",
-  "11370813399",
-  "11370828492",
-  "11370825289",
   "11370845744",
   "11370847421",
   "11370844012",
@@ -3999,7 +3993,13 @@
   "11388630535",
   "11388637474",
   "11388631335",
-  "11388659616"
+  "11388659616",
+  "11388700693",
+  "11388699778",
+  "11388711392",
+  "11388728230",
+  "11388726465",
+  "11388747696"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4066,7 +4066,7 @@
    "niveau": "marque"
   },
   "marque:yashica@3076": {
-   "date": 1798676174051,
+   "date": 1798766196396,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5313,27 +5313,6 @@
   },
   "modele:canon m10 eos|2@3075": {
    "date": 1798760366729,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon r5 eos|2@3075": {
-   "date": 1798593471175,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus fe 5020 camara|2@3075": {
-   "date": 1798594105478,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus om 2n f 1 4|1@3076": {
-   "date": 1798594106289,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16114,6 +16093,20 @@
   },
   "modele:sony dsc h300 cyber|2@3075": {
    "date": 1798765052753,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:yashica fx 2 flash|3@3076": {
+   "date": 1798766197020,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:minolta freedom family|1@3076": {
+   "date": 1798766576212,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -38569,6 +38562,10 @@
    "n": 30,
    "vu": 1798377548291
   },
+  "3221308330": {
+   "n": 2,
+   "vu": 1798766575531
+  },
   "3221382632": {
    "n": 3,
    "vu": 1797538986339
@@ -39656,9 +39653,9 @@
  },
  "bilan": {
   "depuis": 1798762647289,
-  "passages": 54,
-  "nouvelles": 19,
-  "marque": 5,
+  "passages": 69,
+  "nouvelles": 25,
+  "marque": 8,
   "etat": 0,
   "prix": 2,
   "accessoire": 0,
@@ -39667,7 +39664,7 @@
   "imitation": 0,
   "pro": 2,
   "vendeurSpecialise": 5,
-  "sansCote": 5,
+  "sansCote": 8,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

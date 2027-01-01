@@ -1,6 +1,5 @@
 {
  "vues": [
-  "11370884897",
   "11370884107",
   "11370880660",
   "11370903010",
@@ -3999,7 +3998,8 @@
   "11388969036",
   "11389003146",
   "11389015792",
-  "11389183136"
+  "11389183136",
+  "11389279258"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16149,6 +16149,13 @@
   },
   "modele:fujifilm camara instax|1@3076": {
    "date": 1798771961637,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus naranja|1@3075": {
+   "date": 1798778352412,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -37769,8 +37776,8 @@
    "vu": 1798061384634
   },
   "3209169424": {
-   "n": 4,
-   "vu": 1798767715469
+   "n": 5,
+   "vu": 1798778351639
   },
   "3209170652": {
    "n": 2,
@@ -39707,8 +39714,8 @@
  },
  "bilan": {
   "depuis": 1798777085278,
-  "passages": 6,
-  "nouvelles": 0,
+  "passages": 20,
+  "nouvelles": 1,
   "marque": 0,
   "etat": 0,
   "prix": 0,
@@ -39718,7 +39725,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

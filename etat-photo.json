@@ -1,17 +1,5 @@
 {
  "vues": [
-  "11371112400",
-  "11371128467",
-  "11371127672",
-  "11371122800",
-  "11371110731",
-  "11371103505",
-  "11371156554",
-  "11371150592",
-  "11371142780",
-  "11371144176",
-  "11371136936",
-  "11371136791",
   "11371134225",
   "11371134612",
   "11371153063",
@@ -3999,7 +3987,19 @@
   "11389604446",
   "11389610873",
   "11376654048",
-  "11389610612"
+  "11389610612",
+  "11389614817",
+  "11389619661",
+  "11389614435",
+  "11389628157",
+  "11389629428",
+  "11389634554",
+  "11389633172",
+  "11389631972",
+  "11389635094",
+  "11389632100",
+  "11389644242",
+  "11389640853"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4779,13 +4779,6 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:canon g7 powershot|2@3075": {
-   "date": 1798617963826,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:konica z2 camara|3@3076": {
    "date": 1798632210561,
    "mediane": null,
@@ -5292,41 +5285,6 @@
   },
   "modele:panasonic lumix mega|1@3075": {
    "date": 1798705727790,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon camara fotos|2@3076": {
-   "date": 1798617964594,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic tz99 brand|3@3075": {
-   "date": 1798618343396,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:zeiss flash|2@3076": {
-   "date": 1798618472156,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 100d maquina|3@3075": {
-   "date": 1798618598858,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon ef400sv analoge|2@3076": {
-   "date": 1798618599583,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16041,6 +15999,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:olympus professionnel|2@3075": {
+   "date": 1798791366106,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon 100 coolpix|1@3075": {
+   "date": 1798791174393,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 400 eos|2@3075": {
+   "date": 1798791364499,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony dsc w810 20 1|1@3075": {
+   "date": 1798791365216,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:kodak six 20 brownie|2@3076": {
+   "date": 1798791366811,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -25205,8 +25198,8 @@
    "vu": 1798618279732
   },
   "126690167": {
-   "n": 119,
-   "vu": 1797525055470
+   "n": 120,
+   "vu": 1798791619172
   },
   "126758291": {
    "n": 15,
@@ -27905,8 +27898,8 @@
    "vu": 1798225402540
   },
   "206744994": {
-   "n": 42,
-   "vu": 1798727565947
+   "n": 43,
+   "vu": 1798790984493
   },
   "206943477": {
    "n": 5,
@@ -29749,8 +29742,8 @@
    "vu": 1798720300348
   },
   "254725373": {
-   "n": 1293,
-   "vu": 1798790666489
+   "n": 1296,
+   "vu": 1798791619172
   },
   "254994767": {
    "n": 5,
@@ -30841,8 +30834,8 @@
    "vu": 1797454447846
   },
   "275049407": {
-   "n": 29,
-   "vu": 1798790729601
+   "n": 30,
+   "vu": 1798791237435
   },
   "275075698": {
    "n": 2,
@@ -31932,10 +31925,6 @@
    "n": 2,
    "vu": 1797158742776
   },
-  "294694858": {
-   "n": 2,
-   "vu": 1796198975205
-  },
   "294706389": {
    "n": 2,
    "vu": 1797776122366
@@ -32401,8 +32390,8 @@
    "vu": 1798543027869
   },
   "311390821": {
-   "n": 3,
-   "vu": 1797898005381
+   "n": 4,
+   "vu": 1798790984493
   },
   "311445305": {
    "n": 2,
@@ -35223,6 +35212,10 @@
   "3169100470": {
    "n": 2,
    "vu": 1796839452157
+  },
+  "3169130670": {
+   "n": 2,
+   "vu": 1798791363531
   },
   "3169179285": {
    "n": 2,
@@ -39507,9 +39500,9 @@
  },
  "bilan": {
   "depuis": 1798785596109,
-  "passages": 81,
-  "nouvelles": 43,
-  "marque": 11,
+  "passages": 96,
+  "nouvelles": 55,
+  "marque": 14,
   "etat": 0,
   "prix": 4,
   "accessoire": 0,
@@ -39517,8 +39510,8 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 3,
-  "vendeurSpecialise": 7,
-  "sansCote": 16,
+  "vendeurSpecialise": 11,
+  "sansCote": 21,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

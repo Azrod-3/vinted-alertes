@@ -1,7 +1,5 @@
 {
  "vues": [
-  "11370961126",
-  "11370958562",
   "11370954661",
   "11370589260",
   "11370990385",
@@ -3999,7 +3997,9 @@
   "11389426739",
   "11389424961",
   "11389429222",
-  "11389435801"
+  "11389435801",
+  "11389447466",
+  "11389456084"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5306,13 +5306,6 @@
   },
   "modele:canon m10 eos|2@3075": {
    "date": 1798760366729,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm retro tbe|2@3075": {
-   "date": 1798612134165,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16128,6 +16121,13 @@
   },
   "modele:canon 250d 1d|2@3075": {
    "date": 1798782996686,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus mju analog|1@3076": {
+   "date": 1798784833379,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -35272,8 +35272,8 @@
    "vu": 1798011415220
   },
   "3167000721": {
-   "n": 2,
-   "vu": 1798241773746
+   "n": 3,
+   "vu": 1798784517527
   },
   "3167065061": {
    "n": 41,
@@ -39690,9 +39690,9 @@
  },
  "bilan": {
   "depuis": 1798778384313,
-  "passages": 90,
-  "nouvelles": 13,
-  "marque": 9,
+  "passages": 105,
+  "nouvelles": 15,
+  "marque": 10,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -39702,7 +39702,7 @@
   "pro": 0,
   "vendeurSpecialise": 0,
   "sansCote": 3,
-  "chere": 1,
+  "chere": 2,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

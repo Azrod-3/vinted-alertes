@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11370903010",
-  "11370934579",
-  "11370915740",
   "11370913804",
   "11370918206",
   "11370962573",
@@ -3999,7 +3996,10 @@
   "11389183136",
   "11389279258",
   "11389363556",
-  "11389328425"
+  "11389328425",
+  "11321025771",
+  "11389408643",
+  "11389412064"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16135,6 +16135,20 @@
   },
   "modele:konica fr70 zoom|2@3076": {
    "date": 1798781795685,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon s3100 coolpix|2@3075": {
+   "date": 1798782996167,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 250d 1d|2@3075": {
+   "date": 1798782996686,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -39693,9 +39707,9 @@
  },
  "bilan": {
   "depuis": 1798778384313,
-  "passages": 60,
-  "nouvelles": 2,
-  "marque": 1,
+  "passages": 75,
+  "nouvelles": 5,
+  "marque": 2,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -39704,7 +39718,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

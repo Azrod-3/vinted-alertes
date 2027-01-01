@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11382941199",
-  "11382941048",
-  "11382940879",
-  "11382938710",
-  "11382939159",
-  "11382939775",
-  "11382937618",
-  "11382938115",
   "11375704183",
   "11382935082",
   "11382938391",
@@ -3999,7 +3991,15 @@
   "11388907931",
   "11388922475",
   "11388921741",
-  "11388918922"
+  "11388918922",
+  "11388934282",
+  "11388939394",
+  "11388947903",
+  "11388953827",
+  "11388950961",
+  "11388957822",
+  "11388964913",
+  "11388965350"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4360,7 +4360,7 @@
    "niveau": "modèle"
   },
   "modele:tissot prx|3": {
-   "date": 1798651648290,
+   "date": 1798770714136,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -12530,6 +12530,13 @@
   },
   "modele:citizen sportaw5005 12x urban|3": {
    "date": 1798770070800,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:citizen 699 eco|1": {
+   "date": 1798770971404,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -73638,8 +73645,8 @@
    "vu": 1798548917236
   },
   "287913123": {
-   "n": 56,
-   "vu": 1798769560304
+   "n": 57,
+   "vu": 1798770842727
   },
   "287920657": {
    "n": 2,
@@ -86446,8 +86453,8 @@
    "vu": 1796215427578
   },
   "3158577857": {
-   "n": 2,
-   "vu": 1798204141264
+   "n": 3,
+   "vu": 1798770457536
   },
   "3158590537": {
    "n": 5,
@@ -95852,6 +95859,10 @@
   "3196072214": {
    "n": 41,
    "vu": 1798552200899
+  },
+  "3196075879": {
+   "n": 2,
+   "vu": 1798770713448
   },
   "3196103891": {
    "n": 3,
@@ -109391,21 +109402,21 @@
   }
  },
  "bilan": {
-  "depuis": 1798767078184,
-  "passages": 70,
-  "nouvelles": 49,
-  "marque": 41,
-  "etat": 1,
+  "depuis": 1798770714989,
+  "passages": 7,
+  "nouvelles": 3,
+  "marque": 2,
+  "etat": 0,
   "prix": 0,
-  "accessoire": 2,
+  "accessoire": 0,
   "lot": 0,
-  "fausse": 1,
+  "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 2,
+  "sansCote": 1,
   "chere": 0,
-  "description": 2,
+  "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
   "alertes": 0
@@ -109413,17 +109424,6 @@
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11330666946,
-   "titre": "Montre Raketa vintage - calibre 2628.H - manuel (excellent état)",
-   "prix": 60,
-   "cote": null,
-   "score": 22,
-   "lien": "https://www.vinted.fr/items/11330666946-montre-raketa-vintage-calibre-2628h-manuel-excellent-etat",
-   "date": 1798376523319,
-   "statut": "en vente",
-   "verifieA": 1798380161553
-  },
   {
    "id": 11331075669,
    "titre": "Orologio cronografo al quarzo Citizen EcoDrive Panda",
@@ -112712,6 +112712,16 @@
    "date": 1798765711535,
    "statut": "en vente",
    "verifieA": 1798769347222
+  },
+  {
+   "id": 11388953827,
+   "titre": "Montre Tissot prx",
+   "prix": 90,
+   "cote": null,
+   "score": 24,
+   "lien": "https://www.vinted.fr/items/11388953827-montre-tissot-prx",
+   "date": 1798770714988,
+   "statut": null
   }
  ],
  "dernierRecap": "2026-12-31"

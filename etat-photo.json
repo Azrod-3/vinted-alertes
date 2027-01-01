@@ -1,22 +1,5 @@
 {
  "vues": [
-  "11382054992",
-  "11382053294",
-  "11382050582",
-  "11382045443",
-  "11382054114",
-  "11382051290",
-  "11382073241",
-  "11382072379",
-  "11382071191",
-  "11382071888",
-  "11382062385",
-  "11382061814",
-  "11382068595",
-  "11382063996",
-  "11382064299",
-  "11382059370",
-  "11382091149",
   "11382089601",
   "11382082412",
   "11382082598",
@@ -3999,7 +3982,24 @@
   "11399583279",
   "11399597441",
   "11399608997",
-  "11399604281"
+  "11399604281",
+  "11399634324",
+  "11399650797",
+  "11399642821",
+  "11399641485",
+  "11399638934",
+  "11399668538",
+  "11399681335",
+  "11399680486",
+  "11399672958",
+  "11399691077",
+  "11399720762",
+  "11399714144",
+  "11399733931",
+  "11399722734",
+  "11399747303",
+  "11399746636",
+  "11399748217"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4521,7 +4521,7 @@
    "niveau": "modèle"
   },
   "modele:canon 6d eos|2@3075": {
-   "date": 1798720566665,
+   "date": 1798845089652,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5061,34 +5061,6 @@
   },
   "modele:pentax 140 espio|2@3076": {
    "date": 1798813701585,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon sx730 powershot|2@3075": {
-   "date": 1798672236587,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm a400 y2k|2@3075": {
-   "date": 1798672237502,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:kodak camara|1@3075": {
-   "date": 1798672365936,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon d5100 spiegelreflex|1@3075": {
-   "date": 1798672871292,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -7251,7 +7223,7 @@
    "niveau": "modèle"
   },
   "modele:panasonic dmc fz72 lumix|3@3075": {
-   "date": 1798721724878,
+   "date": 1798844962026,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -15754,6 +15726,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon d3200 cuerpo|1@3075": {
+   "date": 1798845216538,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d7200 tamron|1@3075": {
+   "date": 1798845469893,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nikon d3200 pack|1@3075": {
+   "date": 1798845596894,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm xm5|2@3075": {
+   "date": 1798845723797,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus xa3 a16|2@3076": {
+   "date": 1798845724658,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -18260,6 +18267,10 @@
   "32002499": {
    "n": 2,
    "vu": 1797077393083
+  },
+  "32005914": {
+   "n": 2,
+   "vu": 1798845595999
   },
   "32009554": {
    "n": 8,
@@ -27978,8 +27989,8 @@
    "vu": 1796484878401
   },
   "209541960": {
-   "n": 45,
-   "vu": 1798747789204
+   "n": 46,
+   "vu": 1798845215817
   },
   "209598723": {
    "n": 4,
@@ -29790,8 +29801,8 @@
    "vu": 1798720300348
   },
   "254725373": {
-   "n": 1363,
-   "vu": 1798844579201
+   "n": 1364,
+   "vu": 1798845595999
   },
   "254994767": {
    "n": 5,
@@ -36986,8 +36997,8 @@
    "vu": 1796901202878
   },
   "3197839101": {
-   "n": 11,
-   "vu": 1798836928309
+   "n": 12,
+   "vu": 1798844961195
   },
   "3197842190": {
    "n": 2,
@@ -39744,18 +39755,18 @@
  },
  "bilan": {
   "depuis": 1798841630365,
-  "passages": 49,
-  "nouvelles": 82,
-  "marque": 23,
-  "etat": 5,
+  "passages": 64,
+  "nouvelles": 99,
+  "marque": 30,
+  "etat": 6,
   "prix": 3,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 3,
-  "vendeurSpecialise": 8,
-  "sansCote": 39,
+  "vendeurSpecialise": 9,
+  "sansCote": 47,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

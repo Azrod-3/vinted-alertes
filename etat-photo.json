@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11370906248",
-  "11370905179",
-  "11370903356",
   "11370898423",
   "11370889767",
   "11370884897",
@@ -3999,7 +3996,10 @@
   "11388910766",
   "11388916329",
   "11388913018",
-  "11388922993"
+  "11388922993",
+  "11388963149",
+  "11388969036",
+  "11389003146"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -16149,6 +16149,20 @@
   },
   "modele:canon 2000d t7|2@3075": {
    "date": 1798769999716,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "marque:cosina@3076": {
+   "date": 1798770885615,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "marque"
+  },
+  "modele:cosina f 1 8 lite|2@3076": {
+   "date": 1798770886400,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -34413,8 +34427,8 @@
    "vu": 1798376775095
   },
   "3152850012": {
-   "n": 5,
-   "vu": 1798770126020
+   "n": 7,
+   "vu": 1798771705878
   },
   "3152854418": {
    "n": 2,
@@ -39707,18 +39721,18 @@
  },
  "bilan": {
   "depuis": 1798769870299,
-  "passages": 15,
-  "nouvelles": 3,
-  "marque": 1,
+  "passages": 30,
+  "nouvelles": 6,
+  "marque": 2,
   "etat": 0,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 2,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

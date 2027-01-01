@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11383026022",
-  "11383025017",
-  "11383023990",
-  "11383023913",
-  "11383024122",
-  "11383022269",
-  "11383021080",
-  "11375868727",
   "11383021269",
   "11383020909",
   "11383019064",
@@ -3999,7 +3991,15 @@
   "11389381341",
   "11389381126",
   "11389384022",
-  "11389395091"
+  "11389395091",
+  "11389395855",
+  "11389401268",
+  "11389411039",
+  "11389408615",
+  "11389407212",
+  "11389412445",
+  "11389411111",
+  "11389418618"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4283,7 +4283,7 @@
    "niveau": "marque"
   },
   "marque:michel herbelin": {
-   "date": 1798660756967,
+   "date": 1798783157073,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4781,27 +4781,6 @@
   },
   "modele:citizen promaster|2": {
    "date": 1798730599248,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fossil fs 3027 arkitekt|2": {
-   "date": 1798609694133,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fossil armbanduhr commuter|2": {
-   "date": 1798610466795,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:breil sector expander|2": {
-   "date": 1798610595374,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -9309,7 +9288,7 @@
    "niveau": "modèle"
   },
   "modele:michel herbelin citadine|2": {
-   "date": 1798696242209,
+   "date": 1798783157578,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -22711,8 +22690,8 @@
    "vu": 1798393521968
   },
   "38699485": {
-   "n": 474,
-   "vu": 1798782129168
+   "n": 476,
+   "vu": 1798783027957
   },
   "38706512": {
    "n": 4,
@@ -70175,8 +70154,8 @@
    "vu": 1796482001129
   },
   "269715703": {
-   "n": 32,
-   "vu": 1798704716602
+   "n": 33,
+   "vu": 1798783156215
   },
   "269738285": {
    "n": 3,
@@ -85903,8 +85882,8 @@
    "vu": 1797846378730
   },
   "3156449939": {
-   "n": 11,
-   "vu": 1798781872567
+   "n": 12,
+   "vu": 1798783413684
   },
   "3156469442": {
    "n": 2,
@@ -102471,8 +102450,8 @@
    "vu": 1798730327493
   },
   "3218631706": {
-   "n": 67,
-   "vu": 1798715062892
+   "n": 68,
+   "vu": 1798782644043
   },
   "3218634687": {
    "n": 4,
@@ -109385,18 +109364,18 @@
  },
  "bilan": {
   "depuis": 1798781616259,
-  "passages": 20,
-  "nouvelles": 6,
-  "marque": 4,
+  "passages": 42,
+  "nouvelles": 14,
+  "marque": 8,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
-  "fausse": 0,
+  "fausse": 1,
   "imitation": 0,
-  "pro": 1,
+  "pro": 3,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

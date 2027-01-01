@@ -1,6 +1,5 @@
 {
  "vues": [
-  "11370898423",
   "11370889767",
   "11370884897",
   "11370884107",
@@ -3999,7 +3998,8 @@
   "11388922993",
   "11388963149",
   "11388969036",
-  "11389003146"
+  "11389003146",
+  "11389015792"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4073,7 +4073,7 @@
    "niveau": "marque"
   },
   "marque:fujifilm@3076": {
-   "date": 1798651996298,
+   "date": 1798771960987,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16163,6 +16163,13 @@
   },
   "modele:cosina f 1 8 lite|2@3076": {
    "date": 1798770886400,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:fujifilm camara instax|1@3076": {
+   "date": 1798771961637,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -39721,8 +39728,8 @@
  },
  "bilan": {
   "depuis": 1798769870299,
-  "passages": 30,
-  "nouvelles": 6,
+  "passages": 45,
+  "nouvelles": 7,
   "marque": 2,
   "etat": 0,
   "prix": 1,
@@ -39732,7 +39739,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 3,
+  "sansCote": 4,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

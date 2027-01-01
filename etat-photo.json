@@ -1,19 +1,5 @@
 {
  "vues": [
-  "11371025614",
-  "11371023704",
-  "11371074436",
-  "11371066026",
-  "11371061933",
-  "11371061193",
-  "11371055319",
-  "11360620891",
-  "11371066708",
-  "11371054846",
-  "11371104512",
-  "11371101917",
-  "11371099439",
-  "11371092589",
   "11371088139",
   "11371089594",
   "11371089622",
@@ -3999,7 +3985,21 @@
   "11389530321",
   "11389543316",
   "11389545605",
-  "11389555603"
+  "11389555603",
+  "11389556484",
+  "11389555706",
+  "11389558407",
+  "11389557363",
+  "11389560531",
+  "11386298858",
+  "11389557724",
+  "11389561249",
+  "11389484643",
+  "11389566702",
+  "11389565206",
+  "11389572145",
+  "11389580805",
+  "11389579000"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4024,7 +4024,7 @@
    "niveau": "marque"
   },
   "marque:panasonic@3075": {
-   "date": 1798682636507,
+   "date": 1798789022034,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -4437,7 +4437,7 @@
    "niveau": "modèle"
   },
   "modele:panasonic lumix|2@3075": {
-   "date": 1798652585686,
+   "date": 1798789022745,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5292,27 +5292,6 @@
   },
   "modele:canon m10 eos|2@3075": {
    "date": 1798760366729,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:nikon aw110 coolpix|2@3075": {
-   "date": 1798616185844,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:minolta mini 35 mini|1@3076": {
-   "date": 1798616438438,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:pentax 738 espio|2@3076": {
-   "date": 1798616945075,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16076,6 +16055,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon 500d eos|2@3075": {
+   "date": 1798788893545,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus e pm2 ibis|2@3075": {
+   "date": 1798788894191,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus 6000 tough|1@3075": {
+   "date": 1798789020958,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus sp 310 256|2@3075": {
+   "date": 1798789149652,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon m 1 ixus|1@3076": {
+   "date": 1798789717727,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -19660,8 +19674,8 @@
    "vu": 1797890232427
   },
   "43308342": {
-   "n": 32,
-   "vu": 1798357228849
+   "n": 33,
+   "vu": 1798788957249
   },
   "43373194": {
    "n": 3,
@@ -28155,10 +28169,6 @@
    "n": 3,
    "vu": 1797119806764
   },
-  "217297922": {
-   "n": 2,
-   "vu": 1796197577219
-  },
   "217325078": {
    "n": 2,
    "vu": 1797853760457
@@ -28454,10 +28464,6 @@
   "228762599": {
    "n": 2,
    "vu": 1797167715034
-  },
-  "229168817": {
-   "n": 2,
-   "vu": 1796196941600
   },
   "229410321": {
    "n": 14,
@@ -32620,8 +32626,8 @@
    "vu": 1798213581724
   },
   "315476023": {
-   "n": 4,
-   "vu": 1798788828038
+   "n": 6,
+   "vu": 1798789716970
   },
   "315501496": {
    "n": 7,
@@ -32674,6 +32680,10 @@
   "316415397": {
    "n": 2,
    "vu": 1797801590158
+  },
+  "316418503": {
+   "n": 3,
+   "vu": 1798789716970
   },
   "316510440": {
    "n": 4,
@@ -34412,8 +34422,8 @@
    "vu": 1797709140369
   },
   "3154888806": {
-   "n": 9,
-   "vu": 1797803569064
+   "n": 10,
+   "vu": 1798789275756
   },
   "3154925588": {
    "n": 9,
@@ -37540,8 +37550,8 @@
    "vu": 1798588764621
   },
   "3207735191": {
-   "n": 6,
-   "vu": 1797579118809
+   "n": 7,
+   "vu": 1798789020425
   },
   "3207850719": {
    "n": 6,
@@ -39546,18 +39556,18 @@
  },
  "bilan": {
   "depuis": 1798785596109,
-  "passages": 51,
-  "nouvelles": 20,
-  "marque": 6,
+  "passages": 66,
+  "nouvelles": 34,
+  "marque": 10,
   "etat": 0,
-  "prix": 2,
+  "prix": 4,
   "accessoire": 0,
   "lot": 1,
   "fausse": 0,
   "imitation": 0,
   "pro": 2,
-  "vendeurSpecialise": 1,
-  "sansCote": 7,
+  "vendeurSpecialise": 3,
+  "sansCote": 13,
   "chere": 1,
   "description": 0,
   "scoreFaible": 0,

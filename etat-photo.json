@@ -1,14 +1,5 @@
 {
  "vues": [
-  "11370984573",
-  "11370978449",
-  "11370971890",
-  "11370970410",
-  "11370992555",
-  "11370992838",
-  "11370981020",
-  "11370994666",
-  "11371009515",
   "11371006391",
   "11371002463",
   "11371000651",
@@ -3999,7 +3990,16 @@
   "11389456084",
   "11389462135",
   "11389465779",
-  "11389480404"
+  "11389480404",
+  "11389486252",
+  "11389487702",
+  "11389488714",
+  "11389491900",
+  "11389495433",
+  "11389499748",
+  "11389500209",
+  "11373664111",
+  "11389503542"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4347,13 +4347,6 @@
   },
   "modele:canon eos|2@3075": {
    "date": 1798740927908,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:canon 4000d eos|2@3075": {
-   "date": 1798613779754,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5306,41 +5299,6 @@
   },
   "modele:canon m10 eos|2@3075": {
    "date": 1798760366729,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic c 300ef analog|2@3076": {
-   "date": 1798613397576,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:rollei 6000 powerflex|1@3075": {
-   "date": 1798613651655,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm z35 camara|1@3075": {
-   "date": 1798613906396,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:zeiss 6000 sony|2@3075": {
-   "date": 1798613907252,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:minolta 500si 3500xi|1@3076": {
-   "date": 1798614033941,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -16125,6 +16083,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon nikkormat funzionante|1@3076": {
+   "date": 1798786609987,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:canon 450 d eos|1@3075": {
+   "date": 1798786799910,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -17719,6 +17691,10 @@
   "24836225": {
    "n": 2,
    "vu": 1796800828576
+  },
+  "24902387": {
+   "n": 3,
+   "vu": 1798786356483
   },
   "24911851": {
    "n": 5,
@@ -22457,8 +22433,8 @@
    "vu": 1797885098177
   },
   "67879777": {
-   "n": 13,
-   "vu": 1798625121660
+   "n": 15,
+   "vu": 1798786546134
   },
   "67943302": {
    "n": 6,
@@ -33409,8 +33385,8 @@
    "vu": 1798713978131
   },
   "3135470686": {
-   "n": 8,
-   "vu": 1798783819528
+   "n": 10,
+   "vu": 1798786863023
   },
   "3135591734": {
    "n": 2,
@@ -39683,18 +39659,18 @@
  },
  "bilan": {
   "depuis": 1798785596109,
-  "passages": 6,
-  "nouvelles": 1,
-  "marque": 0,
+  "passages": 21,
+  "nouvelles": 10,
+  "marque": 4,
   "etat": 0,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
-  "pro": 0,
+  "pro": 2,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
+  "sansCote": 3,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

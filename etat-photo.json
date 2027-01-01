@@ -1,13 +1,5 @@
 {
  "vues": [
-  "11370913804",
-  "11370918206",
-  "11370962573",
-  "11370950312",
-  "11370938232",
-  "11370939565",
-  "11370937780",
-  "11370961074",
   "11370961126",
   "11370958562",
   "11370954661",
@@ -3999,7 +3991,15 @@
   "11389328425",
   "11321025771",
   "11389408643",
-  "11389412064"
+  "11389412064",
+  "11389413491",
+  "11389419806",
+  "11389418518",
+  "11389421435",
+  "11389426739",
+  "11389424961",
+  "11389429222",
+  "11389435801"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -4402,7 +4402,7 @@
    "niveau": "marque"
   },
   "marque:mamiya@3076": {
-   "date": 1798638587439,
+   "date": 1798783946674,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -5306,27 +5306,6 @@
   },
   "modele:canon m10 eos|2@3075": {
    "date": 1798760366729,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:rollei sportsline digitalkamera|2@3075": {
-   "date": 1798610614345,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:panasonic tz10 lumix|2@3075": {
-   "date": 1798610741602,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus 780 mju|2@3075": {
-   "date": 1798610996856,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -33436,6 +33415,10 @@
    "n": 2,
    "vu": 1798713978131
   },
+  "3135470686": {
+   "n": 8,
+   "vu": 1798783819528
+  },
   "3135591734": {
    "n": 2,
    "vu": 1798575191623
@@ -39707,9 +39690,9 @@
  },
  "bilan": {
   "depuis": 1798778384313,
-  "passages": 75,
-  "nouvelles": 5,
-  "marque": 2,
+  "passages": 90,
+  "nouvelles": 13,
+  "marque": 9,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -39719,7 +39702,7 @@
   "pro": 0,
   "vendeurSpecialise": 0,
   "sansCote": 3,
-  "chere": 0,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

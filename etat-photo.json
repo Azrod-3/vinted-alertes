@@ -1,10 +1,5 @@
 {
  "vues": [
-  "11382374220",
-  "11382368556",
-  "11382399102",
-  "11382402657",
-  "11382400546",
   "11382397021",
   "11382394494",
   "11382388689",
@@ -3999,7 +3994,12 @@
   "11400585207",
   "11400589482",
   "11400607469",
-  "11400608076"
+  "11400608076",
+  "11400662250",
+  "11400663286",
+  "11400677941",
+  "11400685607",
+  "11400712530"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -15817,6 +15817,20 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:canon 1100d|2@3075": {
+   "date": 1798853768865,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:rolleiflex 6006 209560010|2@3076": {
+   "date": 1798853959121,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -26645,8 +26659,8 @@
    "vu": 1798822633784
   },
   "164694032": {
-   "n": 5,
-   "vu": 1798850298724
+   "n": 6,
+   "vu": 1798853958455
   },
   "164743925": {
    "n": 6,
@@ -29877,8 +29891,8 @@
    "vu": 1798720300348
   },
   "254725373": {
-   "n": 1384,
-   "vu": 1798853262205
+   "n": 1386,
+   "vu": 1798854022052
   },
   "254994767": {
    "n": 5,
@@ -39847,9 +39861,9 @@
  },
  "bilan": {
   "depuis": 1798848840649,
-  "passages": 71,
-  "nouvelles": 49,
-  "marque": 15,
+  "passages": 86,
+  "nouvelles": 54,
+  "marque": 16,
   "etat": 4,
   "prix": 3,
   "accessoire": 0,
@@ -39857,9 +39871,9 @@
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 6,
-  "sansCote": 20,
-  "chere": 0,
+  "vendeurSpecialise": 8,
+  "sansCote": 21,
+  "chere": 1,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,

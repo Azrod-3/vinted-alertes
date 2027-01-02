@@ -1,9 +1,5 @@
 {
  "vues": [
-  "11393557449",
-  "11393555772",
-  "11393555845",
-  "11393453338",
   "11393556320",
   "11393550665",
   "11393550108",
@@ -3999,7 +3995,11 @@
   "11401378175",
   "11401406366",
   "11401403316",
-  "11401413819"
+  "11401413819",
+  "11264308228",
+  "11401435162",
+  "11401462024",
+  "11401473124"
  ],
  "cotes": {
   "marque:fossil": {
@@ -11858,6 +11858,13 @@
   },
   "modele:festina dual time|3": {
    "date": 1798859814403,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:festina timeless chronograph|4": {
+   "date": 1798863540657,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -109940,9 +109947,9 @@
  },
  "bilan": {
   "depuis": 1798860627964,
-  "passages": 48,
-  "nouvelles": 9,
-  "marque": 9,
+  "passages": 70,
+  "nouvelles": 13,
+  "marque": 12,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -109951,7 +109958,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 0,
+  "sansCote": 1,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

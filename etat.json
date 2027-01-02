@@ -1,21 +1,5 @@
 {
  "vues": [
-  "11393573571",
-  "11393568227",
-  "11393572939",
-  "11385680261",
-  "11393571988",
-  "11393572325",
-  "11393568622",
-  "11393566782",
-  "11393566612",
-  "11393543062",
-  "11393625473",
-  "11393624430",
-  "11392806087",
-  "11393624234",
-  "11393622385",
-  "11393621914",
   "11393620270",
   "11393617657",
   "11393616300",
@@ -3999,7 +3983,23 @@
   "11401788451",
   "11401795916",
   "11401794690",
-  "11401804882"
+  "11401804882",
+  "11401813854",
+  "11401813103",
+  "11401810353",
+  "11401809909",
+  "11401818579",
+  "11401818440",
+  "11401817041",
+  "11401273042",
+  "11401275882",
+  "11399743417",
+  "11401838978",
+  "11399447750",
+  "11387989978",
+  "11401844539",
+  "11401844042",
+  "11401843286"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4802,20 +4802,6 @@
   },
   "modele:michel herbelin citadine|2": {
    "date": 1798783157578,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:longines hydroconquest cadran|2": {
-   "date": 1798697908446,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:oris carica manuale|2": {
-   "date": 1798698038199,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11869,6 +11855,41 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:locman montecristo automatico|3": {
+   "date": 1798870347385,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:citizen cronografo mov|3": {
+   "date": 1798870347868,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:nixon steelcat|2": {
+   "date": 1798870477147,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:ice watch sixty nine|2": {
+   "date": 1798871117259,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:tissot prx used|2": {
+   "date": 1798871117726,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -17853,8 +17874,8 @@
    "vu": 1798375864320
   },
   "25934894": {
-   "n": 120,
-   "vu": 1798704587527
+   "n": 121,
+   "vu": 1798870476380
   },
   "25953504": {
    "n": 2,
@@ -26253,8 +26274,8 @@
    "vu": 1797968407312
   },
   "49603281": {
-   "n": 6,
-   "vu": 1798620018856
+   "n": 7,
+   "vu": 1798871116624
   },
   "49604693": {
    "n": 2,
@@ -28205,8 +28226,8 @@
    "vu": 1797703205987
   },
   "52541753": {
-   "n": 4,
-   "vu": 1798869703786
+   "n": 5,
+   "vu": 1798870476380
   },
   "52558007": {
    "n": 4,
@@ -34205,8 +34226,8 @@
    "vu": 1797457038068
   },
   "67385135": {
-   "n": 6,
-   "vu": 1798846999523
+   "n": 7,
+   "vu": 1798870988776
   },
   "67406190": {
    "n": 6,
@@ -47861,8 +47882,8 @@
    "vu": 1798724029988
   },
   "132796221": {
-   "n": 48,
-   "vu": 1797602848236
+   "n": 49,
+   "vu": 1798870988776
   },
   "132812480": {
    "n": 8,
@@ -51537,8 +51558,8 @@
    "vu": 1798171012754
   },
   "157237796": {
-   "n": 2,
-   "vu": 1798869061331
+   "n": 3,
+   "vu": 1798870346772
   },
   "157251138": {
    "n": 5,
@@ -65273,8 +65294,8 @@
    "vu": 1798359485321
   },
   "248670101": {
-   "n": 3,
-   "vu": 1798842624280
+   "n": 4,
+   "vu": 1798870476380
   },
   "248695936": {
    "n": 2,
@@ -104209,8 +104230,8 @@
    "vu": 1798310006719
   },
   "3222200683": {
-   "n": 333,
-   "vu": 1798817371657
+   "n": 334,
+   "vu": 1798870988776
   },
   "3222223135": {
    "n": 9,
@@ -109955,38 +109976,27 @@
  },
  "bilan": {
   "depuis": 1798867907826,
-  "passages": 54,
-  "nouvelles": 21,
-  "marque": 19,
+  "passages": 75,
+  "nouvelles": 37,
+  "marque": 26,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
   "lot": 0,
-  "fausse": 0,
+  "fausse": 2,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 0,
-  "sansCote": 2,
+  "vendeurSpecialise": 1,
+  "sansCote": 7,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
   "blocages": 0,
-  "alertes": 0
+  "alertes": 1
  },
  "panne": null,
  "panneDebut": null,
  "suivi": [
-  {
-   "id": 11339264546,
-   "titre": "Reloj Certina Tank",
-   "prix": 59,
-   "cote": null,
-   "score": 18,
-   "lien": "https://www.vinted.fr/items/11339264546-reloj-certina-tank",
-   "date": 1798421994064,
-   "statut": "en vente",
-   "verifieA": 1798425618480
-  },
   {
    "id": 11339029848,
    "titre": "Eterna Quartz",
@@ -113275,6 +113285,16 @@
    "date": 1798855961604,
    "statut": "en vente",
    "verifieA": 1798859600175
+  },
+  {
+   "id": 11401843286,
+   "titre": "Tissot PRX used",
+   "prix": 100,
+   "cote": null,
+   "score": 22,
+   "lien": "https://www.vinted.fr/items/11401843286-tissot-prx-used",
+   "date": 1798871118680,
+   "statut": null
   }
  ],
  "dernierRecap": "2027-01-01"

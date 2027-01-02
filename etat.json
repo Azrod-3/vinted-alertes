@@ -1,11 +1,5 @@
 {
  "vues": [
-  "11393572675",
-  "11393574281",
-  "11393574535",
-  "11393574198",
-  "11393573853",
-  "11393573283",
   "11393573571",
   "11393568227",
   "11393572939",
@@ -3999,7 +3993,13 @@
   "11401754077",
   "11401752641",
   "11401759897",
-  "11401762503"
+  "11401762503",
+  "11401786578",
+  "11401782581",
+  "11401788451",
+  "11401795916",
+  "11401794690",
+  "11401804882"
  ],
  "cotes": {
   "marque:fossil": {
@@ -4564,13 +4564,6 @@
   },
   "modele:timex chronographe|2": {
    "date": 1798705358013,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:citizen promaster titanium|1": {
-   "date": 1798696753960,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -11865,6 +11858,13 @@
   },
   "modele:breil stupendo|2": {
    "date": 1798869190244,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:timex tw4b30000 expedition|4": {
+   "date": 1798869832401,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -28205,8 +28205,8 @@
    "vu": 1797703205987
   },
   "52541753": {
-   "n": 2,
-   "vu": 1798636128049
+   "n": 4,
+   "vu": 1798869703786
   },
   "52558007": {
    "n": 4,
@@ -109955,9 +109955,9 @@
  },
  "bilan": {
   "depuis": 1798867907826,
-  "passages": 32,
-  "nouvelles": 15,
-  "marque": 14,
+  "passages": 54,
+  "nouvelles": 21,
+  "marque": 19,
   "etat": 0,
   "prix": 0,
   "accessoire": 0,
@@ -109966,7 +109966,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 0,
-  "sansCote": 1,
+  "sansCote": 2,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

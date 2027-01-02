@@ -1,19 +1,5 @@
 {
  "vues": [
-  "11382290264",
-  "11382323557",
-  "11382320197",
-  "11382319518",
-  "11382316124",
-  "11382314752",
-  "11382313212",
-  "11382307299",
-  "11382300735",
-  "11382325424",
-  "11382312250",
-  "11382308614",
-  "11382329986",
-  "11382346779",
   "11382344413",
   "11382340266",
   "11382334275",
@@ -3999,7 +3985,21 @@
   "11400308896",
   "11400305227",
   "11400311562",
-  "11400314752"
+  "11400314752",
+  "11400339307",
+  "11400338797",
+  "11400328829",
+  "11400317714",
+  "11400348543",
+  "11400367026",
+  "11400355417",
+  "11400378278",
+  "11400402085",
+  "11400401385",
+  "11400405768",
+  "11400420286",
+  "11400419781",
+  "11400406267"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -5059,29 +5059,8 @@
    "dispersion": null,
    "niveau": "modèle"
   },
-  "modele:sony dsc h300 20 1mp|1@3075": {
-   "date": 1798677697206,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
   "modele:canon 1300d camara|2@3075": {
    "date": 1798842269505,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:fujifilm s2950 18x|2@3075": {
-   "date": 1798677954845,
-   "mediane": null,
-   "echantillon": 0,
-   "dispersion": null,
-   "niveau": "modèle"
-  },
-  "modele:olympus c 740 camedia|1@3075": {
-   "date": 1798678081533,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -15796,6 +15775,27 @@
    "echantillon": 0,
    "dispersion": null,
    "niveau": "modèle"
+  },
+  "modele:nikon d3000 sacoche|2@3075": {
+   "date": 1798850554587,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus om 2n zuiko|1@3076": {
+   "date": 1798850681410,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony a7 f 1 8|2@3075": {
+   "date": 1798850934444,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
   }
  },
  "vendeurs": {
@@ -25848,8 +25848,8 @@
    "vu": 1797117924649
   },
   "143665900": {
-   "n": 15,
-   "vu": 1798764419236
+   "n": 16,
+   "vu": 1798851313292
   },
   "143689711": {
    "n": 21,
@@ -29856,8 +29856,8 @@
    "vu": 1798720300348
   },
   "254725373": {
-   "n": 1375,
-   "vu": 1798849283983
+   "n": 1378,
+   "vu": 1798851313292
   },
   "254994767": {
    "n": 5,
@@ -30478,6 +30478,10 @@
   "266527153": {
    "n": 5,
    "vu": 1797340111773
+  },
+  "266550069": {
+   "n": 3,
+   "vu": 1798851250156
   },
   "266633330": {
    "n": 4,
@@ -36520,8 +36524,8 @@
    "vu": 1798576356565
   },
   "3188721013": {
-   "n": 2,
-   "vu": 1798823607329
+   "n": 3,
+   "vu": 1798850933744
   },
   "3188797283": {
    "n": 2,
@@ -39822,18 +39826,18 @@
  },
  "bilan": {
   "depuis": 1798848840649,
-  "passages": 26,
-  "nouvelles": 19,
-  "marque": 6,
+  "passages": 41,
+  "nouvelles": 33,
+  "marque": 11,
   "etat": 3,
-  "prix": 0,
+  "prix": 1,
   "accessoire": 0,
   "lot": 0,
   "fausse": 0,
   "imitation": 0,
   "pro": 0,
-  "vendeurSpecialise": 0,
-  "sansCote": 10,
+  "vendeurSpecialise": 3,
+  "sansCote": 15,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,

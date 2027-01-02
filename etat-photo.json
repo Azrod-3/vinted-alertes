@@ -1,8 +1,5 @@
 {
  "vues": [
-  "11382695695",
-  "11382691250",
-  "11382690754",
   "11382682561",
   "11382701818",
   "11382696788",
@@ -3999,7 +3996,10 @@
   "11401719165",
   "11401752442",
   "11401751918",
-  "11401763547"
+  "11401763547",
+  "11401791514",
+  "11401802377",
+  "11401810700"
  ],
  "cotes": {
   "marque:sony@3075": {
@@ -15799,6 +15799,20 @@
   },
   "modele:nikon nikkormat modello|1@3076": {
    "date": 1798867615114,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:olympus sz 31mr camara|2@3075": {
+   "date": 1798870081016,
+   "mediane": null,
+   "echantillon": 0,
+   "dispersion": null,
+   "niveau": "modèle"
+  },
+  "modele:sony zv e10 alpha|2@3075": {
+   "date": 1798870333738,
    "mediane": null,
    "echantillon": 0,
    "dispersion": null,
@@ -39837,9 +39851,9 @@
  },
  "bilan": {
   "depuis": 1798863253335,
-  "passages": 98,
-  "nouvelles": 33,
-  "marque": 9,
+  "passages": 112,
+  "nouvelles": 36,
+  "marque": 10,
   "etat": 1,
   "prix": 0,
   "accessoire": 0,
@@ -39848,7 +39862,7 @@
   "imitation": 0,
   "pro": 0,
   "vendeurSpecialise": 19,
-  "sansCote": 4,
+  "sansCote": 6,
   "chere": 0,
   "description": 0,
   "scoreFaible": 0,
